@@ -1206,7 +1206,7 @@ CertReady’s bank is original CDL test questions on those topics — space and 
 
 Start with a 10-question mixed set. Drill a weak category. Sit the timed mock (50 questions / 50 minutes) when category scores are **85%+**. A **CDL study practice test** is this same bank: one knowledge test, then the next. Getting a CDL in Texas adds Texas Commercial Rules before those federal tests: [Texas CDL](/exams/cdl/guides/texas).
 
-- [CDL General Knowledge test](/exams/cdl/general-knowledge) — usually 50 questions, 80% to pass
+- [CDL general knowledge practice test](/exams/cdl/general-knowledge) — usually 50 questions, 40 correct to pass
 - [Class B CDL test](/exams/cdl/guides/class-a-vs-class-b) — straight truck, no Combination test
 - [Class A CDL](/exams/cdl/guides/class-a-vs-class-b) — what it means (combination, GCWR 26,001 lb, trailer 10,001 lb or more), and how to get it
 - [How to study for the CDL permit test](/exams/cdl/guides/cdl-permit) — what the CLP knowledge tests consist of
@@ -1214,6 +1214,65 @@ Start with a 10-question mixed set. Drill a weak category. Sit the timed mock (5
 - [Passing score (80%)](/exams/cdl/guides/passing-score)
 - [California](/exams/cdl/guides/california) · [Texas](/exams/cdl/guides/texas) · [Ohio](/exams/cdl/guides/ohio) · [Florida](/exams/cdl/guides/florida) · [Georgia](/exams/cdl/guides/georgia)
 - [Pre-trip inspection checklist](/exams/cdl/guides/pre-trip) — skills test, not this written bank
+
+## CDL general knowledge practice test
+
+A **CDL general knowledge practice test** is the written test every class sits. It is not Air Brakes, not Combination Vehicles, and not the pre-trip. Most states use **50** multiple-choice questions and score that test alone at **80%**, which is **40 correct**. You can miss **10**. [Illinois](https://www.ilsos.gov/departments/drivers/drivers-license/cdl/cdl.html) uses **30** General Knowledge questions, so 80% is 24 correct. [Pennsylvania](https://www.pa.gov/agencies/dmv/faqs/driver-licensing-faqs/commercial-drivers-license-faqs) lists a longer Class A written set. The percentage stays 80% except Illinois school bus, which is a different test at 90%.
+
+The questions under this heading are original practice, not the form the clerk hands you. A score here does not print a [CDL permit](/exams/cdl/guides/cdl-permit). The scored General Knowledge test is still at your state office. The full free set is the [General Knowledge section](/exams/cdl/general-knowledge). Start ten of those questions at [practice by section](/practice/cdl/run?mode=CATEGORY&category=general-knowledge&count=10).
+
+What that sitting actually covers:
+
+- **Class lines.** Class A is a combination with a GCWR of 26,001 lb or more and a towed unit of 10,001 lb or more. Class B is a single vehicle of 26,001 lb or more. Class C is 16 or more passengers including the driver, or placarded hazmat, when the truck is not Class A or B by weight. [Class A vs Class B](/exams/cdl/guides/class-a-vs-class-b).
+- **Space.** Look **12 to 15 seconds** ahead. Under 40 mph, leave about one second of gap for every 10 feet of vehicle length, and add a second above 40 mph.
+- **Stopping.** Total stopping distance is perception distance plus reaction distance plus braking distance. Double the speed and braking distance is about **four times** as long.
+- **Cargo.** Check the load before you roll, again in the first **50 miles**, then every **3 hours or 150 miles**, whichever comes first.
+- **Hours of service** for property-carrying drivers: **11** hours of driving inside a **14**-hour window, a **30**-minute break before driving again once **8** hours of driving have accumulated, and a **60-hour / 7-day** or **70-hour / 8-day** on-duty cap.
+- **Railroad stops** that the rule requires: **15 to 50 feet** from the nearest rail. **Alcohol** on a CMV: **0.04%** BAC.
+
+Air-brake lag, spring brakes, and the leakage test are the [Air Brakes](/exams/cdl/air-brakes) test. Fifth-wheel and off-tracking questions are [Combination Vehicles](/exams/cdl/combination-vehicles), and only Class A sits that one. The walkaround is the skills test: [pre-trip inspection checklist](/exams/cdl/guides/pre-trip).
+
+### Four general-knowledge questions
+
+**1. How far ahead should you scan while driving a CMV?**
+
+- A. 2 to 3 seconds
+- B. 12 to 15 seconds
+- C. Only the vehicle directly in front of you
+- D. The length of your trailer
+
+**Answer: B.** A 12-to-15-second look-ahead is time to change lanes or slow down before a problem is on the bumper. Watching only the vehicle ahead leaves no plan.
+
+**2. Total stopping distance of a truck is:**
+
+- A. Braking distance only
+- B. Perception distance + reaction distance + braking distance
+- C. The length of the trailer
+- D. The same number of feet as a car at the same speed
+
+**Answer: B.** You have to see the hazard, move your foot, and then stop the truck. Air brakes add brake lag on top of that, which is why Air Brakes is its own test. A car’s distance is not the truck’s distance. Double the speed and the braking piece is about four times as long.
+
+**3. You score 45 out of 50 on General Knowledge and 15 out of 25 on Air Brakes. Which statement is true?**
+
+- A. The average is passing, so you get a full CDL
+- B. General Knowledge passed and Air Brakes failed. The tests are not averaged
+- C. Air Brakes passed because 15 is more than half
+- D. Neither score counts until the skills test
+
+**Answer: B.** 80% of 50 is **40**. 80% of 25 is **20**. 45/50 passes General Knowledge. 15/25 fails Air Brakes. States do not average the two. A failed Air Brakes test usually means an air-brake restriction, not a second chance counted from the General Knowledge score. The table is the [CDL permit passing score](/exams/cdl/guides/passing-score).
+
+**4. If your speed doubles, braking distance becomes about:**
+
+- A. The same
+- B. Twice as long
+- C. Four times as long
+- D. Half as long, because you are paying more attention
+
+**Answer: C.** Braking distance grows with the square of speed. Twice the speed is about four times the braking distance. That is why a little extra speed on a downgrade eats the gap you thought you had.
+
+### What this practice test is not
+
+It is not a PDF of the state exam, and it is not the skills-test score sheet. It does not replace Texas Commercial Rules, which DPS gives before General Knowledge: [Texas CDL](/exams/cdl/guides/texas). California, Ohio, Florida, and Georgia use the same federal topics and book the scored test at their own office.
 
 ## CDL knowledge test practice
 
@@ -1234,7 +1293,7 @@ export const CDL_GENERAL_KNOWLEDGE_COPY = `## What the CDL General Knowledge tes
 
 Every CDL class sits **General Knowledge**. Most states use **50** multiple-choice questions and score it at **80%**, which is **40 correct**. You can miss **10**. Illinois uses **30** questions at the same 80%. Pennsylvania’s Class A written set is longer. The percentage is the rule: [CDL permit passing score](/exams/cdl/guides/passing-score).
 
-The test covers the shared manual: class lines, following distance, cargo, hours of service, railroad crossings, and alcohol at **0.04**. What a Class A CDL means, and why Class D is not a CDL, is [Class A, B, and C](/exams/cdl/guides/class-a-vs-class-b). It does not replace [Air Brakes](/exams/cdl/air-brakes) or, for Class A, [Combination Vehicles](/exams/cdl/combination-vehicles).
+The test covers the shared manual: class lines, a 12-to-15-second look-ahead, cargo, hours of service, railroad crossings, and alcohol at **0.04**. Four worked questions — including a 45/50 and 15/25 score that does not average — are on the [CDL general knowledge practice test](/exams/cdl/practice-test). What a Class A CDL means, and why Class D is not a CDL, is [Class A, B, and C](/exams/cdl/guides/class-a-vs-class-b). It does not replace [Air Brakes](/exams/cdl/air-brakes) or, for Class A, [Combination Vehicles](/exams/cdl/combination-vehicles).
 
 New York, Texas, California, and Georgia use these same topics. The state page is where you book, not a second General Knowledge bank: [Texas](/exams/cdl/guides/texas) · [California](/exams/cdl/guides/california) · [Georgia](/exams/cdl/guides/georgia).
 

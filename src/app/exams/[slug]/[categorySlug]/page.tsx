@@ -17,10 +17,10 @@ export async function generateMetadata({ params }: PageProps<"/exams/[slug]/[cat
   return examMetadata(exam, {
     path: `/exams/${exam.slug}/${category.slug}`,
     title: isGeneralKnowledge
-      ? "CDL General Knowledge Test — Free Practice Questions"
+      ? "CDL General Knowledge Practice Test — 50 Questions, 40 to Pass"
       : (category.seoTitle ?? `${exam.shortTitle} ${category.name} Practice Questions`),
     description: isGeneralKnowledge
-      ? "The CDL General Knowledge test is usually 50 questions, 80% to pass, so you can miss 10. Free online practice with explanations. The scored test is at your state office, not a PDF answer key."
+      ? "CDL general knowledge practice test: usually 50 questions, 40 correct to pass, so you can miss 10. Free original questions with explanations. The scored test is at your state office."
       : (category.seoDescription ?? category.description ?? `${category.name} practice questions for the ${exam.title} exam.`),
   });
 }
@@ -39,10 +39,10 @@ export default async function ExamCategoryPage({ params }: PageProps<"/exams/[sl
         { name: exam.shortTitle, href: `/exams/${exam.slug}` },
         { name: category.name, href: `/exams/${exam.slug}/${category.slug}` },
       ]}
-      title={isGeneralKnowledge ? "CDL General Knowledge Test" : `${exam.shortTitle}: ${category.name}`}
+      title={isGeneralKnowledge ? "CDL General Knowledge Practice Test" : `${exam.shortTitle}: ${category.name}`}
       intro={
         isGeneralKnowledge
-          ? "The written test every CDL class takes. Most states use 50 questions at 80%. Practice here is online. The scored test is still at your state office."
+          ? "The written test every CDL class takes. Most states use 50 questions, and 40 correct is the pass. Practice here is online. The scored test is still at your state office."
           : (category.description ?? undefined)
       }
       aside={

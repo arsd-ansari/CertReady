@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: PageProps<"/exams/[slug]/prac
       ? "CDL Practice Test — Free Test Questions and Answers"
       : `Free ${exam.shortTitle} Practice Test — ${exam._count.questions} Questions with Answers`,
     description: isCdl
-      ? "Free CDL test questions with answers for General Knowledge, Air Brakes, Combination, Hazmat, Tanker and Passenger. Original practice. 80% to pass each knowledge test."
+      ? "CDL general knowledge practice test: usually 50 questions, 40 correct to pass. Free original questions for General Knowledge, Air Brakes, Combination, and endorsements."
       : `Take a free ${exam.title} practice test online. ${exam._count.questions} original questions with detailed explanations, timed mock exams and topic scores.`,
   });
 }

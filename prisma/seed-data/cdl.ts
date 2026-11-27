@@ -58,9 +58,9 @@ Topics that show up on almost every sitting:
 
 Start here, then add [Air Brakes](/exams/cdl/air-brakes) and [Combination Vehicles](/exams/cdl/combination-vehicles) if you are going for Class A. Compare classes in [Class A vs Class B](/exams/cdl/guides/class-a-vs-class-b).`,
     weight: 40,
-    seoTitle: "CDL General Knowledge Test — Free Practice Questions",
+    seoTitle: "CDL General Knowledge Practice Test — 50 Questions, 40 to Pass",
     seoDescription:
-      "The CDL General Knowledge test is usually 50 questions, 80% to pass, so you can miss 10. Free online practice with explanations. The scored test is at your state office, not a PDF answer key.",
+      "CDL general knowledge practice test: usually 50 questions, 40 correct to pass, so you can miss 10. Free original questions with explanations. The scored test is at your state office.",
   },
   {
     slug: "air-brakes",
@@ -558,6 +558,48 @@ const questions: SeedQuestion[] = [
     1,
     "Refusing a lawful alcohol or drug test is not a workaround. It is treated as a positive and can disqualify the CDL the same way a DUI does.",
     { tags: ["alcohol"] },
+  ),
+  q(
+    G,
+    "How far ahead should you scan while driving a CMV?",
+    ["2 to 3 seconds", "12 to 15 seconds", "Only the vehicle directly in front of you", "The length of your trailer"],
+    1,
+    "A 12-to-15-second look-ahead is time to change lanes or slow down before a problem is on the bumper. Watching only the vehicle ahead leaves no plan.",
+    { difficulty: "EASY", tags: ["space"], source: "fmcsa-cdl" },
+  ),
+  q(
+    G,
+    "Total stopping distance of a truck is:",
+    [
+      "Braking distance only",
+      "Perception distance plus reaction distance plus braking distance",
+      "The length of the trailer",
+      "The same number of feet as a car at the same speed",
+    ],
+    1,
+    "You have to see the hazard, move your foot, and then stop the truck. Air brakes add brake lag on top of that, which is why Air Brakes is its own test. A car's distance is not the truck's distance.",
+    { tags: ["space"], source: "fmcsa-cdl" },
+  ),
+  q(
+    G,
+    "You score 45 out of 50 on General Knowledge and 15 out of 25 on Air Brakes. Which statement is true?",
+    [
+      "The average is passing, so you get a full CDL",
+      "General Knowledge passed and Air Brakes failed. The tests are not averaged",
+      "Air Brakes passed because 15 is more than half",
+      "Neither score counts until the skills test",
+    ],
+    1,
+    "80% of 50 is 40. 80% of 25 is 20. 45/50 passes General Knowledge. 15/25 fails Air Brakes. States do not average the two. A failed Air Brakes test usually means an air-brake restriction, not a second chance counted from the General Knowledge score.",
+    { tags: ["scoring"], source: "fmcsa-cdl" },
+  ),
+  q(
+    G,
+    "If your speed doubles, braking distance becomes about:",
+    ["The same", "Twice as long", "Four times as long", "Half as long, because you are paying more attention"],
+    2,
+    "Braking distance grows with the square of speed. Twice the speed is about four times the braking distance. A little extra speed on a downgrade eats the gap you thought you had.",
+    { tags: ["space"], source: "fmcsa-cdl" },
   ),
   q(
     G,
