@@ -427,15 +427,15 @@ CertReady does not issue permits. Only your state DMV / DPS / DHSMV / DDS does.`
   },
   {
     slug: "passing-score",
-    title: "CDL Permit Passing Score (80%)",
-    seoTitle: "CDL Permit Passing Score — 80% (Miss 10 of 50)",
+    title: "What Percentage to Pass CDL Permit Test",
+    seoTitle: "What Percentage to Pass CDL Permit Test? 80% (Miss 10)",
     seoDescription:
-      "The CDL permit passing score is 80% on each knowledge test. That is 40 of 50 on General Knowledge, so you can miss 10. Air Brakes is 20 of 25. Scores are not averaged.",
+      "80%. You can miss 10 of 50. What percentage to pass CDL permit test is 80% on each knowledge test. What is the passing score for CDL permit: 40 of 50.",
     intro:
-      "The CDL permit passing score is 80% on each knowledge test. On a 50-question General Knowledge test you need 40 correct, so you can miss 10. A high score on one test does not cover a fail on another.",
-    markdown: `## The short answer
+      "What percentage to pass CDL permit test, and what is the passing score for CDL permit, are the same number: 80% on each knowledge test, so you can miss 10 of 50.",
+    markdown: `## What percentage to pass CDL permit test
 
-**80% on each knowledge test.** The permit tests are these knowledge tests. There is no second percentage called “permit.”
+**80%. You can miss 10 of 50** on the usual General Knowledge test (40 correct). What is the passing score for CDL permit: 40 of 50 on General Knowledge, 20 of 25 on Air Brakes, and 16 of 20 on Combination. There is no second percentage called “permit.”
 
 | Test | Typical questions | Need correct (80%) | You can miss |
 | --- | --- | --- | --- |
@@ -457,6 +457,14 @@ A few states change the **count**, not the idea of a per-test pass:
 | [Pennsylvania](https://www.pa.gov/agencies/dmv/faqs/driver-licensing-faqs/commercial-drivers-license-faqs) | PennDOT’s table lists **70** knowledge questions for Class A and **50** for Class B and Class C. The skills test waits **15 days** after the permit, not 14. | **80%** |
 
 Confirm the count on your state's handout before you walk in. [Texas](/exams/cdl/guides/texas) adds a separate Texas Commercial Rules test before General Knowledge. [Ohio](/exams/cdl/guides/ohio) uses the federal topics at a driver exam station.
+
+## Score one DMV visit
+
+General Knowledge and Air Brakes are separate scores the same morning. Apply 80% to each one.
+
+- **40 of 50 and 20 of 25** — both pass. That visit can produce the permit.
+- **39 of 50 and 25 of 25** — General Knowledge is short by one. No CLP from that visit, even with a perfect Air Brakes score.
+- **45 of 50 and 19 of 25** — General Knowledge passes. Air Brakes fails, so you retake Air Brakes or accept an air-brake restriction later. The 45 does not lend a point to the 19.
 
 ## Restrictions vs full fail
 
@@ -483,14 +491,14 @@ The written tests are not the [pre-trip inspection checklist](/exams/cdl/guides/
 Related: [Class A vs Class B](/exams/cdl/guides/class-a-vs-class-b) · [CDL permit](/exams/cdl/guides/cdl-permit) · [Texas](/exams/cdl/guides/texas) · [Ohio](/exams/cdl/guides/ohio)`,
     faq: [
       {
-        question: "What is the passing score for the CDL permit?",
+        question: "What percentage to pass CDL permit test?",
         answer:
-          "80% on each knowledge test you need for that permit. On the usual 50-question General Knowledge test that is 40 correct, so you can miss 10. Air Brakes is 20 of 25. Combination is 16 of 20. The tests are not averaged.",
+          "80%. You can miss 10 of 50 on General Knowledge (40 correct). Air Brakes is 20 of 25. Combination is 16 of 20. 79% on one test fails that test even if another was perfect. Illinois school bus is 90%.",
       },
       {
-        question: "What percentage do you need to pass the CDL permit test?",
+        question: "What is the passing score for CDL permit?",
         answer:
-          "80% on every knowledge test, scored separately. 79% on Air Brakes is a fail on Air Brakes even if General Knowledge was perfect. Illinois uses 90% on the school bus knowledge test.",
+          "80% on each knowledge test, scored alone. On the usual 50-question General Knowledge test that is 40 correct, so you can miss 10. A high score on one test does not cover a fail on another.",
       },
       {
         question: "How many questions can you miss on the CDL general knowledge test?",
