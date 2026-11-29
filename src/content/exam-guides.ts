@@ -121,7 +121,7 @@ You can add a type later. Credit for sections you already passed is kept; you re
 
 Each official section is 25 questions, **18 correct (72%)** to pass. CertReady’s mock exam is a 25-question timed mix so you practice that pacing. Drill one type until you are consistently above 80% on that category, then sit a [full mock](/mock/epa-608).
 
-See the [passing score guide](/exams/epa-608/guides/passing-score), [EPA universal certification](/exams/epa-608/guides/universal), [EPA Section 608](/exams/epa-608/guides/who-needs-certification) and [taking the exam online](/exams/epa-608/guides/certification-online).`,
+See the [EPA 608 passing score](/exams/epa-608/guides/passing-score), [EPA universal certification](/exams/epa-608/guides/universal), [EPA Section 608](/exams/epa-608/guides/who-needs-certification) and [taking the exam online](/exams/epa-608/guides/certification-online).`,
       faq: [
         {
           question: "Is Type 1 easier than Type 2?",
@@ -157,17 +157,17 @@ See the [passing score guide](/exams/epa-608/guides/passing-score), [EPA univers
     },
     {
       slug: "passing-score",
-      title: "EPA 608 Passing Score (18 of 25)",
-      seoTitle: "EPA 608 Passing Score — 72% (Miss 7 of 25)",
+      title: "EPA 608 Passing Score",
+      seoTitle: "EPA 608 Passing Score? 18 of 25 (Miss 7)",
       seoDescription:
-        "A passing EPA 608 score is 18 of 25 (72%) on each section. You can miss 7. 17 fails that section even if the others are perfect. Universal is four separate bars.",
+        "18 of 25. The EPA 608 passing score is 18 correct on each section, so you can miss 7. 17 of 25 fails that section. Universal is four separate scores.",
       intro:
-        "A passing EPA score is 18 of 25 correct, which is 72%, on every section you sit. You can miss 7 questions. 17 of 25 fails that section even when another section is perfect.",
-      markdown: `## The number
+        "The EPA 608 passing score is 18 of 25 on each section you sit. You can miss 7. 17 of 25 fails that section even when every other section is perfect.",
+      markdown: `## EPA 608 passing score
 
-**18 correct out of 25 questions = 72%**, on **each** section you sit. You can miss **7**. 17 is a fail on that section.
+**18 of 25.** That is 72% on each section you sit, so you can miss 7. 17 of 25 fails that section.
 
-On a four-choice item, the line is **18 out of 25**. **15 out of 25** is short of 72%. **20 out of 25** and **21 out of 25** are stricter than the rule. The proctored exam does not use those cutoffs.
+On the proctored exam the line is **18 out of 25**. **15 out of 25** fails. **20 out of 25** and **21 out of 25** are stricter than the rule. The exam does not use those cutoffs.
 
 | Section | Questions | Correct to pass | Fail |
 | --- | --- | --- | --- |
@@ -177,6 +177,15 @@ On a four-choice item, the line is **18 out of 25**. **15 out of 25** is short o
 | Type III | 25 | 18 | 17 or fewer |
 
 Universal is not a fifth exam. It is Core + I + II + III, each at 18/25. That is 100 questions and **four** independent bars.
+
+## Score one sitting
+
+Write the four scores in order: Core, Type I, Type II, Type III. The EPA 608 passing score applies to each one. It is not an average of the morning.
+
+- **18, 18, 18, and 18** — every section passes. That sitting can produce Universal.
+- **25, 25, 17, and 25** — Type II is one short. You keep Core, Type I, and Type III, and you retake Type II. The three perfect scores do not move the 17 up to 18.
+- **17, 25, 25, and 25** — Core is one short. No type is awarded from that sitting, even with three perfect type scores.
+- **15 out of 25** is the choice people mark on the four-choice item. It is three short of 18, so that section fails. **20 out of 25** and **21 out of 25** pass, and the proctored exam does not require them.
 
 ## What happens if you fail one section
 
@@ -226,14 +235,15 @@ All CertReady items are original practice questions, not the live exam. The live
 Read [Type 1 vs Type 2 vs Type 3](/exams/epa-608/guides/type-1-vs-type-2) if you are still deciding how many sections to book, or [EPA universal certification](/exams/epa-608/guides/universal) and the [online exam](/exams/epa-608/guides/certification-online) guide.`,
       faq: [
         {
-          question: "What is a passing EPA score?",
+          question: "What is the EPA 608 passing score?",
           answer:
-            "For Section 608, 18 of 25 on each section you sit. That is 72%, so you can miss 7. There is no overall average. Universal is Core plus Type I, II, and III, each at 18.",
+            "18 of 25 on each section. You can miss 7. 17 of 25 fails that section even if another section was perfect. Universal is four separate 18-of-25 scores, not an average.",
         },
         {
-          question: "How many questions must you answer correctly in each EPA 608 certification section to pass?",
+          question:
+            "How many questions must you answer correctly in each EPA 608 certification section to pass the proctored exam?",
           answer:
-            "18 out of 25 on that section. 15 out of 25 is below the line. 20 out of 25 and 21 out of 25 are higher than the rule requires. 17 fails the section even if another section was perfect. Universal is four separate 18-out-of-25 scores, not one average.",
+            "18 out of 25. Not 15 out of 25, and not 20 or 21 out of 25. 18 is the line on the proctored exam. 17 fails that section even if another section was perfect.",
         },
         {
           question: "Is the EPA 608 passing score 70% or 72%?",

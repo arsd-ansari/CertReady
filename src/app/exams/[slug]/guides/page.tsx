@@ -94,11 +94,11 @@ export default async function ExamGuidesIndexPage({ params }: GuideIndexParams) 
           <Link href="/exams/epa-608/guides/universal" className="font-medium text-brand hover:underline">
             Universal EPA certification
           </Link>{" "}
-          is its own guide. The score is{" "}
+          is its own guide. The{" "}
           <Link href="/exams/epa-608/guides/passing-score" className="font-medium text-brand hover:underline">
-            18 of 25
-          </Link>
-          .
+            EPA 608 passing score
+          </Link>{" "}
+          is 18 of 25.
         </p>
       )}
       <ul className="grid gap-4">

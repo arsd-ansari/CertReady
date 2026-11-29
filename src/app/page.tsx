@@ -130,8 +130,8 @@ export default async function HomePage() {
           />
           <GuideLink
             href="/exams/epa-608/guides/passing-score"
-            title="Passing score: 72%"
-            text="18 of 25 on each section — not an overall average. Fail Core and you take home nothing."
+            title="EPA 608 passing score"
+            text="18 of 25 on each section. You can miss 7. A 17 fails that section, and the other scores do not cover it."
           />
           <GuideLink
             href="/exams/epa-608/guides/who-needs-certification"
