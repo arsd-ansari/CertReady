@@ -10,13 +10,40 @@ export const EXAM_GUIDES: Record<string, ExamGuide[]> = {
   "epa-608": [
     {
       slug: "type-1-vs-type-2",
-      title: "EPA 608 Type 1 vs Type 2 vs Type 3",
-      seoTitle: "EPA 608 Type 1 vs Type 2 vs Type 3 — Which Certification Do You Need?",
+      title: "What Is the Definition of a Type II Appliance?",
+      seoTitle: "What Is the Definition of a Type II Appliance? High-Pressure",
       seoDescription:
-        "A Type II appliance is high-pressure equipment, not a small appliance: splits, rooftops, walk-ins, and racks. Type I is 5 lb or less. Type III is a low-pressure chiller.",
+        "A medium-, high-, or very-high-pressure appliance, not a small appliance and not car A/C. What is the definition of a Type II appliance: splits, rooftops, walk-ins, and racks. Five pounds or less and factory-sealed is Type I.",
       intro:
-        "The EPA 608 types are not four versions of the same test. Type I, Type II and Type III cover different equipment. Pick the wrong type and you are not legal to open the system.",
-      markdown: `## The short answer
+        "What is the definition of a Type II appliance: a medium-, high-, or very-high-pressure appliance that is not a small appliance and not motor-vehicle air conditioning.",
+      markdown: `## What is the definition of a Type II appliance?
+
+**A medium-, high-, or very-high-pressure appliance that is not a small appliance and not motor-vehicle air conditioning.** Splits, rooftops, walk-ins, and supermarket racks are the usual machines. A factory-sealed unit with **5 lb or less** is Type I even when the refrigerant is R-410A. A passenger car is **Section 609**.
+
+That assignment is [40 CFR 82.161](https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.161): anyone who maintains, services, repairs, or disposes of those appliances (except small appliances, MVACs, and MVAC-like appliances) must be a Type II technician. EPA’s public pages often shorten the same line to high- and very-high-pressure. The machines do not change.
+
+Pressure class is a number at 104°F, from [40 CFR 82.152](https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.152), not a guess about how the system feels:
+
+| Class | Liquid saturation pressure at 104°F | Refrigerant examples | Card, if you open it |
+| --- | --- | --- | --- |
+| Medium | 45 to 170 psia | R-134a, R-12, R-500 | Type II, unless it is a small appliance |
+| High | 170 to 355 psia | R-22, R-410A, R-407C, R-502 | Type II, unless it is a small appliance |
+| Very high | Above 355 psia, or a critical temperature below 104°F | R-13, R-23, R-503 | Type II |
+| Low | Below 45 psia | R-11, R-123, R-113 | Type III |
+
+## Name the machine
+
+- **Window unit**, factory sealed, 2 lb of R-410A → **Type I**. The gas is high-pressure. The factory seal and the charge under 5 lb win.
+- **3-ton split**, field charged with R-410A → **Type II**.
+- **Walk-in cooler** or a **supermarket rack** → **Type II**.
+- **Reach-in charged in the field**, even under 5 lb → **Type II**. Field-charged equipment is never a small appliance.
+- **Centrifugal chiller** on R-123 → **Type III**.
+- **Passenger-car A/C** → Section 609, not Type II.
+- **A bus that uses R-22** → Type II. EPA treats that as high-pressure equipment, not as passenger-car A/C.
+
+The card that adds Type I and Type III on top of this appliance is [universal 608](/exams/epa-608/guides/universal). Practice the section itself on the [Type II practice test](/exams/epa-608/type-2). Who has to hold any 608 card is [EPA Section 608 certification](/exams/epa-608/guides/who-needs-certification).
+
+## The short answer
 
 | Certification | Equipment you may service | Typical job |
 | --- | --- | --- |
@@ -29,15 +56,7 @@ Core is required for every type. Passing Core plus one type earns that type. Pas
 
 Motor vehicle air conditioning is **Section 609**, not 608. A Type II card does not let you empty a car's A/C system.
 
-Type I, Type II, and Type III are the **EPA 608 types**. The card that covers every type is not a fourth equipment category. The question count and the names shops use for that card are on the [universal EPA certification](/exams/epa-608/guides/universal) page. This page is which single type matches the equipment you open.
-
-## What is a Type II appliance?
-
-Type II is the certification for **medium-, high-, and very-high-pressure appliances**, except small appliances and motor-vehicle air conditioning. That wording is in 40 CFR 82.161. EPA’s public pages often shorten it to high- and very-high-pressure. The equipment is the same either way: splits, rooftops, walk-ins, and racks that were not factory-sealed as small appliances.
-
-A Type II appliance is not “whatever refrigerant feels high.” A factory-sealed refrigerator with **5 lb or less** is Type I even if the gas is R-410A. A car’s A/C is **Section 609**, not Type II. EPA treats a bus that uses R-22 as high-pressure equipment under Type II, not as motor-vehicle A/C.
-
-Practice [Type II](/exams/epa-608/type-2). Who has to hold the card at all is covered in [EPA Section 608 certification](/exams/epa-608/guides/who-needs-certification).
+Type I, Type II, and Type III are the **EPA 608 types**. The card that covers every type is not a fourth equipment category. Shops call that card [universal 608](/exams/epa-608/guides/universal). This page is which single type matches the equipment you open.
 
 ## EPA Type 1 certification is required for
 
@@ -124,6 +143,16 @@ Each official section is 25 questions, **18 correct (72%)** to pass. CertReady�
 See the [EPA 608 passing score](/exams/epa-608/guides/passing-score), [EPA universal certification](/exams/epa-608/guides/universal), [EPA Section 608](/exams/epa-608/guides/who-needs-certification) and [taking the exam online](/exams/epa-608/guides/certification-online).`,
       faq: [
         {
+          question: "What is the definition of a Type II appliance?",
+          answer:
+            "A medium-, high-, or very-high-pressure appliance that is not a small appliance and not motor-vehicle air conditioning. Splits, rooftops, walk-ins, and racks are the common cases. A factory-sealed unit with 5 lb or less is Type I. A passenger car is Section 609.",
+        },
+        {
+          question: "What is universal 608?",
+          answer:
+            "Universal 608 is Core plus Type I, Type II, and Type III. It is not a separate kind of appliance. A Type II appliance is one of the three equipment classes on that card.",
+        },
+        {
           question: "Is Type 1 easier than Type 2?",
           answer:
             "Type I is shorter on leak-rate tables, but it still tests exact recovery percentages and the small-appliance definition. Type II is heavier on evacuation levels and the 50 lb leak-repair rule. Technicians fail both by mixing the numbers across types.",
@@ -137,11 +166,6 @@ See the [EPA 608 passing score](/exams/epa-608/guides/passing-score), [EPA unive
           question: "Can I take Type II without Core?",
           answer:
             "No. Core is required for every 608 type. Most providers sit you for Core and the types you selected in one appointment.",
-        },
-        {
-          question: "What is the definition of a Type II appliance?",
-          answer:
-            "A medium-, high-, or very-high-pressure appliance that is not a small appliance and not motor-vehicle air conditioning. Splits, rooftops, walk-ins, and racks are the common cases. A factory-sealed unit with 5 lb or less is Type I. A passenger car is Section 609.",
         },
         {
           question: "Type I certification is required for which equipment?",
@@ -232,7 +256,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 
 All CertReady items are original practice questions, not the live exam. The live exam is administered by an EPA-approved organization, not by EPA and not by CertReady.
 
-Read [Type 1 vs Type 2 vs Type 3](/exams/epa-608/guides/type-1-vs-type-2) if you are still deciding how many sections to book, or [EPA universal certification](/exams/epa-608/guides/universal) and the [online exam](/exams/epa-608/guides/certification-online) guide.`,
+Read [what is the definition of a Type II appliance](/exams/epa-608/guides/type-1-vs-type-2) if you are still deciding how many sections to book, or [EPA universal certification](/exams/epa-608/guides/universal) and the [online exam](/exams/epa-608/guides/certification-online) guide.`,
       faq: [
         {
           question: "What is the EPA 608 passing score?",

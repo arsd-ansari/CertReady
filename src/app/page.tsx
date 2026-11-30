@@ -125,8 +125,8 @@ export default async function HomePage() {
           />
           <GuideLink
             href="/exams/epa-608/guides/type-1-vs-type-2"
-            title="Type 1 vs Type 2 vs Type 3"
-            text="Small appliances, splits and chillers are three different cards. Universal is all three plus Core."
+            title="What is the definition of a Type II appliance?"
+            text="A medium-, high-, or very-high-pressure appliance, not a small appliance and not car A/C. A factory-sealed unit with 5 lb or less is Type I."
           />
           <GuideLink
             href="/exams/epa-608/guides/passing-score"

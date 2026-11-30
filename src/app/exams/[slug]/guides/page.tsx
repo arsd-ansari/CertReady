@@ -86,11 +86,10 @@ export default async function ExamGuidesIndexPage({ params }: GuideIndexParams) 
           <Link href="/exams/epa-608/guides/who-needs-certification" className="font-medium text-brand hover:underline">
             EPA Section 608 certification
           </Link>
-          . Type II appliances and chiller leak categories are in{" "}
-          <Link href="/exams/epa-608/guides/type-1-vs-type-2" className="font-medium text-brand hover:underline">
-            Type 1 vs Type 2 vs Type 3
-          </Link>
           .{" "}
+          <Link href="/exams/epa-608/guides/type-1-vs-type-2" className="font-medium text-brand hover:underline">
+            What is the definition of a Type II appliance
+          </Link>{": a medium-, high-, or very-high-pressure appliance, not a small appliance. "}
           <Link href="/exams/epa-608/guides/universal" className="font-medium text-brand hover:underline">
             Universal EPA certification
           </Link>{" "}
