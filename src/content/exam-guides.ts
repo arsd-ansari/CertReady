@@ -41,7 +41,7 @@ Pressure class is a number at 104°F, from [40 CFR 82.152](https://www.ecfr.gov/
 - **Passenger-car A/C** → Section 609, not Type II.
 - **A bus that uses R-22** → Type II. EPA treats that as high-pressure equipment, not as passenger-car A/C.
 
-The card that adds Type I and Type III on top of this appliance is [universal 608](/exams/epa-608/guides/universal). Practice the section itself on the [Type II practice test](/exams/epa-608/type-2). Who has to hold any 608 card is [EPA Section 608 certification](/exams/epa-608/guides/who-needs-certification).
+The card that adds Type I and Type III on top of this appliance is [universal 608](/exams/epa-608/guides/universal). Practice the section itself on the [Type II practice test](/exams/epa-608/type-2). The four-section drill is the [EPA 608 practice test](/exams/epa-608/practice-test). [EPA 608 certification](/exams/epa-608/practice-test) is the card that drill is for. Who has to hold any 608 card is [EPA Section 608 certification](/exams/epa-608/guides/who-needs-certification).
 
 ## The short answer
 
@@ -233,7 +233,7 @@ Questions are multiple choice. The traps are the numbers: 80 vs 90, 10 vs 15 in.
 
 It is a short closed-book quiz, not a multi-hour trade exam. Each section is 25 questions and you need 18 right. People who fail are usually not "bad at HVAC." They mixed a Type 1 recovery percentage with a Type 2 vacuum, or they treated Universal as one average score.
 
-If you can fill the [numbers table](/exams/epa-608/study-guide) from memory and hold **80%+** on the [practice test](/exams/epa-608/practice-test), the live sitting is manageable. If you are still guessing 80 versus 90, or 10 versus 15 in. Hg, it will feel hard — those are the questions.
+If you can fill the [numbers table](/exams/epa-608/study-guide) from memory and hold **80%+** on the [EPA 608 practice test](/exams/epa-608/practice-test), the live sitting is manageable. If you are still guessing 80 versus 90, or 10 versus 15 in. Hg, it will feel hard — those are the questions.
 
 Core, Type II, Type III and Universal are **closed book**. Some organizations still offer a Type I-only exam that is open book. Booking [EPA universal certification](/exams/epa-608/guides/universal) means closed book for the whole sitting. Taking it [online with a live proctor](/exams/epa-608/guides/certification-online) does not open the book.
 
@@ -250,7 +250,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%.
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). [EPA 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section.
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -803,30 +803,100 @@ Study until each section is above 80% here or on the provider’s Spanish practi
   ],
 };
 
-export const EPA_608_PRACTICE_COPY = `## How this practice test is set up
+export const EPA_608_PRACTICE_FAQ = [
+  {
+    question: "What is an EPA 608 practice test?",
+    answer:
+      "An EPA 608 practice test is original questions for the proctored Section 608 exam. Each section is 25 questions, and 18 correct passes it. You can miss 7. A score on this page does not print the card.",
+  },
+  {
+    question: "What is EPA 608 certification?",
+    answer:
+      "EPA 608 certification is the Section 608 card: Core plus each type you pass, every section at 18 of 25. Universal is Core plus Type I, Type II, and Type III. The card does not expire, and this practice test does not print it.",
+  },
+  {
+    question: "How many questions are on each EPA 608 section?",
+    answer:
+      "25 multiple-choice questions. 18 correct is the pass. 17 fails that section even if another section was perfect. Universal is four separate scores, not an average.",
+  },
+  {
+    question: "Is there a free EPA 608 practice test PDF?",
+    answer:
+      "No. This site does not publish a PDF of the live exam or an answer key. The free questions are on this page, each with an explanation.",
+  },
+];
 
-The live EPA 608 exam is **25 multiple-choice questions per section**, **18 correct (72%)** to pass each one. CertReady’s bank covers the same topics with original questions — ozone and the venting rule in Core, 80/90% recovery in Type I, leak rates and evacuation levels in Type II, vacuum operation and 25 mm Hg in Type III.
+export const EPA_608_PRACTICE_COPY = `## EPA 608 practice test
 
-Start with a 10-question mixed set if you have ten minutes. Switch to one type when a mock shows a weak section. Sit the timed mock when you can hit **80%+** on each category; passing is 72%, and you want margin.
+An **EPA 608 practice test** is a drill for the proctored Section 608 exam, not the exam itself. Each section on the real sitting is **25** multiple-choice questions. **18 correct** passes that section. You can miss **7**. **17 of 25** fails it, even when the other sections are perfect. Universal is four separate scores, not an average.
 
-- [Type I vs Type II vs Type III](/exams/epa-608/guides/type-1-vs-type-2)
-- [EPA universal certification](/exams/epa-608/guides/universal) — 608 universal, Core plus all three types
-- [Take EPA 608 online](/exams/epa-608/guides/certification-online)
-- [Passing score (72%)](/exams/epa-608/guides/passing-score)
-- [EPA Section 608 certification](/exams/epa-608/guides/who-needs-certification) — who needs the card, what it costs, and how you get it
-- [EPA 608 in Spanish](/exams/epa-608/guides/spanish)
+The questions under this heading are original. They are not ESCO’s 2026 bank, not the 2018 bank, and not a PDF of the live form. A score here does not print the card. The organization that proctors you does.
 
-CertReady is not ESCO’s practice exam. ESCO’s 2026 test bank and its 2018 bank are theirs. The rules those sittings still test — 18 of 25, recovery percentages, leak rates — are what this bank drills.
+What that sitting covers:
 
-## EPA practice test
+- **Core.** Chlorine in CFCs and HCFCs destroys ozone. Recover, recycle, and reclaim are three different jobs. A recovery cylinder stops at **80%** of its water capacity. Oxygen is never the gas you use to pressurize a system.
+- **Type I.** Factory-sealed appliances with **5 lb or less**. With a working compressor, recover **90%** of the charge or pull **4 in. Hg**. With a compressor that will not run, recover **80%**.
+- **Type II.** High-pressure equipment that is not a small appliance: splits, rooftops, walk-ins, racks. Once the charge is **50 lb** or more, the annual leak-rate thresholds are comfort cooling **10%**, commercial refrigeration **20%**, and industrial process refrigeration **30%**.
+- **Type III.** Low-pressure chillers. Before a major repair, evacuate to **25 mm Hg absolute** when the recovery equipment was made after November 15, 1993. Do not leak-test above **10 psig**. The rupture disc opens at **15 psig**.
 
-An **EPA practice test** on this page is the Section 608 bank: Core, Type I, Type II, and Type III. People also search that sitting as **EPA test practice** or an **EPA 608 certification practice test**. The proctored exam is a different event. An approved organization gives it and prints the [608 certification](/exams/epa-608/guides/who-needs-certification) card. A score here does not.
+Start ten Core questions at [practice by section](/practice/epa-608/run?mode=CATEGORY&category=core&count=10). The line on test day is the [EPA 608 passing score](/exams/epa-608/guides/passing-score). Which machine is which type is [what is the definition of a Type II appliance](/exams/epa-608/guides/type-1-vs-type-2).
 
-This is not Section 609 for cars and trucks, and it is not a PDF of the live form. The employment card most shops want is [EPA universal certification](/exams/epa-608/guides/universal). The equipment split is [Type I vs Type II vs Type III](/exams/epa-608/guides/type-1-vs-type-2). The line on test day is still [18 of 25](/exams/epa-608/guides/passing-score) on every section.
+### Four EPA 608 practice questions
+
+**1. A recovery cylinder used for Section 608 refrigerant may be filled to what fraction of its water capacity?**
+
+- A. 100%, so nothing is wasted
+- B. 80%
+- C. 50%
+- D. There is no fill limit if the cylinder is gray and yellow
+
+**Answer: B.** Stop at **80%**. The rest of the cylinder is vapor space. A liquid-full cylinder can vent through the relief device when the shop warms up. The gray-and-yellow paint does not raise the limit.
+
+**2. A household refrigerator compressor is running. The Type I recovery requirement is at least:**
+
+- A. 80% of the charge
+- B. 90% of the charge, or 4 in. Hg vacuum
+- C. 25 mm Hg absolute
+- D. 10 psig
+
+**Answer: B.** A running compressor on a small appliance is the **90%** path (or **4 in. Hg**). **80%** is the path when the compressor will not run. **25 mm Hg absolute** and the **10 psig** leak-test cap are Type III numbers. Using them on a refrigerator is how a Type I section dies at 17.
+
+**3. An 80-pound comfort-cooling rooftop is leaking. Which annual leak rate requires repair?**
+
+- A. 10%
+- B. 20%
+- C. 30%
+- D. No threshold applies under 200 lb
+
+**Answer: A.** Comfort cooling is **10%** once the charge is **50 lb** or more. Eighty pounds clears that floor. **20%** is commercial refrigeration. **30%** is industrial process refrigeration. The category follows how the machine is used, not the brand on the curb.
+
+**4. You score 20 on Core, 18 on Type I, 17 on Type II, and 25 on Type III. Which statement is true?**
+
+- A. The average is above 18, so the sitting is Universal
+- B. Type II failed. Core, Type I, and Type III stand. Universal waits on a Type II retake
+- C. 17 is passing because it is more than half of 25
+- D. Core failed, so none of the type scores count
+
+**Answer: B.** The line is **18** on each section. 20, 18, and 25 pass. **17** fails Type II. The four scores are not averaged, and a perfect Type III does not lend a point to Type II. Core passed, so the types that passed can be awarded. Universal is all four at 18. The table is the [EPA 608 passing score](/exams/epa-608/guides/passing-score).
+
+## EPA 608 certification
+
+**EPA 608 certification** is the Section 608 card. It is what you need before you maintain, service, repair, or dispose of stationary air-conditioning or refrigeration equipment that could release refrigerant, and before you buy most regulated refrigerants. An EPA-approved organization gives the exam and prints the card. EPA does not sit you, and CertReady does not print the card either.
+
+| Card | What you passed | Questions on that sitting |
+| --- | --- | --- |
+| Type I | Core + Type I | 50 |
+| Type II | Core + Type II | 50 |
+| Type III | Core + Type III | 50 |
+| Universal | Core + Type I + Type II + Type III | 100 |
+
+Each of those sections is still 25 questions and still **18 correct**. The card does not expire. Motor-vehicle air conditioning is Section 609, a different exam. Who the Clean Air Act puts the duty on, and what the card lets you buy, is [EPA Section 608 certification](/exams/epa-608/guides/who-needs-certification). The employment default is [universal 608](/exams/epa-608/guides/universal).
+
+This page is the practice for that card. Book the proctored exam with the organization that will print it. Many techs sit it [online with a live proctor](/exams/epa-608/guides/certification-online). Closed book still applies to Core, Type II, Type III, and Universal.
 
 ## Is there a free EPA 608 practice test PDF?
 
-No. This site does not publish a PDF of the live exam or a free answer key. A download titled “EPA 608 test answers PDF” is not the proctored test, and it is often an old bank with the wrong numbers. The free questions are on this page, each with an explanation. The passing line is still [18 of 25](/exams/epa-608/guides/passing-score) on every section.
+No. This site does not publish a PDF of the live exam or a free answer key. A download titled “EPA 608 test answers PDF” is not the proctored test, and it is often an old bank with the wrong numbers. The four questions above are the short set. The full bank is the practice buttons on this page. The passing line is still [18 of 25](/exams/epa-608/guides/passing-score) on every section.
 `;
 
 export function getExamGuides(examSlug: string): ExamGuide[] {

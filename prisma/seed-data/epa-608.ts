@@ -767,6 +767,53 @@ const questions: SeedQuestion[] = [
     "Disposal evacuation for low-pressure appliances is the same as the requirement for opening the appliance for a major repair: 25 mm Hg absolute with equipment manufactured after November 15, 1993, or 25 in. Hg vacuum with older equipment.",
     { tags: ["evacuation", "disposal"], isFree: false },
   ),
+  q(
+    C,
+    "A recovery cylinder used for Section 608 refrigerant may be filled to what fraction of its water capacity?",
+    [
+      "100%, so nothing is wasted",
+      "80%",
+      "50%",
+      "There is no fill limit if the cylinder is gray and yellow",
+    ],
+    1,
+    "Stop at 80% of the water capacity. The rest of the cylinder is vapor space. A liquid-full cylinder can vent through the relief device when the shop warms up. Gray-and-yellow paint does not raise the limit.",
+    { difficulty: "EASY", tags: ["recovery-cylinder"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T1,
+    "A household refrigerator compressor is running. The Type I recovery requirement is at least:",
+    [
+      "80% of the charge",
+      "90% of the charge, or 4 in. Hg vacuum",
+      "25 mm Hg absolute",
+      "10 psig",
+    ],
+    1,
+    "A running compressor on a small appliance is the 90% path, or 4 in. Hg vacuum. 80% is the path when the compressor will not run. 25 mm Hg absolute and the 10 psig leak-test cap are Type III numbers.",
+    { difficulty: "EASY", tags: ["recovery-level"], source: "epa-608-overview" },
+  ),
+  q(
+    T2,
+    "An 80-pound comfort-cooling rooftop is leaking. Which annual leak rate requires repair?",
+    ["10%", "20%", "30%", "No threshold applies under 200 lb"],
+    0,
+    "Comfort cooling is 10% once the charge is 50 lb or more. Eighty pounds clears that floor. 20% is commercial refrigeration. 30% is industrial process refrigeration. The category follows how the machine is used.",
+    { tags: ["leak-repair"], source: "epa-leak-repair" },
+  ),
+  q(
+    C,
+    "You score 20 on Core, 18 on Type I, 17 on Type II, and 25 on Type III. Which statement is true?",
+    [
+      "The average is above 18, so the sitting is Universal",
+      "Type II failed. Core, Type I, and Type III stand. Universal waits on a Type II retake",
+      "17 is passing because it is more than half of 25",
+      "Core failed, so none of the type scores count",
+    ],
+    1,
+    "The line is 18 on each section. 20, 18, and 25 pass. 17 fails Type II. The four scores are not averaged. Core passed, so the types that passed can be awarded. Universal is all four sections at 18.",
+    { tags: ["scoring"], source: "epa-608-overview" },
+  ),
 ];
 
 export const epa608: SeedExam = {

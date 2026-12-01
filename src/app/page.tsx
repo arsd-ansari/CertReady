@@ -114,6 +114,11 @@ export default async function HomePage() {
         </p>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <GuideLink
+            href="/exams/epa-608/practice-test"
+            title="EPA 608 practice test"
+            text="25 questions a section, 18 to pass. Original questions for EPA 608 certification. A score here does not print the card."
+          />
+          <GuideLink
             href="/exams/epa-608/guides/universal"
             title="EPA universal certification"
             text="608 universal is Core plus Type I, II, and III. 100 questions, 72% on each section."
