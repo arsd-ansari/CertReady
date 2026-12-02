@@ -41,7 +41,7 @@ Pressure class is a number at 104°F, from [40 CFR 82.152](https://www.ecfr.gov/
 - **Passenger-car A/C** → Section 609, not Type II.
 - **A bus that uses R-22** → Type II. EPA treats that as high-pressure equipment, not as passenger-car A/C.
 
-The card that adds Type I and Type III on top of this appliance is [universal 608](/exams/epa-608/guides/universal). Practice the section itself on the [Type II practice test](/exams/epa-608/type-2). The four-section drill is the [EPA 608 practice test](/exams/epa-608/practice-test). [EPA 608 certification](/exams/epa-608/practice-test) is the card that drill is for. Who has to hold any 608 card is [EPA Section 608 certification](/exams/epa-608/guides/who-needs-certification).
+The card that adds Type I and Type III on top of this appliance is [universal 608](/exams/epa-608/guides/universal). Practice the section itself on the [Type II practice test](/exams/epa-608/type-2). The four-section drill is the [EPA 608 practice test](/exams/epa-608/practice-test). [EPA 608 certification](/exams/epa-608/practice-test) is the card that drill is for. [Which one of the following requires HVAC technicians to have certification in working with refrigerants](/exams/epa-608/guides/who-needs-certification) is the Clean Air Act.
 
 ## The short answer
 
@@ -140,7 +140,7 @@ You can add a type later. Credit for sections you already passed is kept; you re
 
 Each official section is 25 questions, **18 correct (72%)** to pass. CertReady’s mock exam is a 25-question timed mix so you practice that pacing. Drill one type until you are consistently above 80% on that category, then sit a [full mock](/mock/epa-608).
 
-See the [EPA 608 passing score](/exams/epa-608/guides/passing-score), [EPA universal certification](/exams/epa-608/guides/universal), [EPA Section 608](/exams/epa-608/guides/who-needs-certification) and [taking the exam online](/exams/epa-608/guides/certification-online).`,
+See the [EPA 608 passing score](/exams/epa-608/guides/passing-score), [EPA universal certification](/exams/epa-608/guides/universal), and [taking the exam online](/exams/epa-608/guides/certification-online). [Which one of the following requires HVAC technicians to have certification in working with refrigerants](/exams/epa-608/guides/who-needs-certification) is the Clean Air Act.`,
       faq: [
         {
           question: "What is the definition of a Type II appliance?",
@@ -256,7 +256,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 
 All CertReady items are original practice questions, not the live exam. The live exam is administered by an EPA-approved organization, not by EPA and not by CertReady.
 
-Read [what is the definition of a Type II appliance](/exams/epa-608/guides/type-1-vs-type-2) if you are still deciding how many sections to book, or [EPA universal certification](/exams/epa-608/guides/universal) and the [online exam](/exams/epa-608/guides/certification-online) guide.`,
+Read [what is the definition of a Type II appliance](/exams/epa-608/guides/type-1-vs-type-2) if you are still deciding how many sections to book, or [EPA universal certification](/exams/epa-608/guides/universal) and the [online exam](/exams/epa-608/guides/certification-online) guide. [Which one of the following requires HVAC technicians to have certification in working with refrigerants](/exams/epa-608/guides/who-needs-certification) is the Clean Air Act.`,
       faq: [
         {
           question: "What is the EPA 608 passing score?",
@@ -298,13 +298,30 @@ Read [what is the definition of a Type II appliance](/exams/epa-608/guides/type-
     },
     {
       slug: "who-needs-certification",
-      title: "EPA Section 608 Certification",
-      seoTitle: "EPA Section 608 Certification — Who Needs It, Cost, and the Card",
+      title:
+        "Which One of the Following Requires HVAC Technicians to Have Certification in Working with Refrigerants?",
+      seoTitle:
+        "Which One of the Following Requires HVAC Technicians to Have Certification in Working with Refrigerants? The Clean Air Act",
       seoDescription:
-        "The Clean Air Act requires HVAC refrigerant certification — not the employer, EPA, or a state board. 608 certification is that Section 608 card: who needs it, the cost, and how it differs from Section 609.",
+        "The Clean Air Act. Not the employer, the Environmental Protection Agency, or a state certification board. Section 608 is that requirement.",
       intro:
-        "608 certification, also called EPA 608 certification, is EPA Section 608: the card you need before you open a refrigerant circuit, recover a charge, or buy cylinders of regulated refrigerant. There is no federal age minimum. An apprentice may work only while a certified technician supervises; everyone else needs the exam.",
-      markdown: `## What is 608 certification?
+        "Which one of the following requires HVAC technicians to have certification in working with refrigerants: the Clean Air Act, not the employer, not the Environmental Protection Agency, and not a state certification board. There is no federal age minimum. An apprentice may work only while a certified technician supervises.",
+      markdown: `## Which one of the following requires HVAC technicians to have certification in working with refrigerants?
+
+**The Clean Air Act.** Not the employer, not the Environmental Protection Agency, and not a state certification board.
+
+| Choice on the item | What it actually is | How to mark it |
+| --- | --- | --- |
+| The employer | A shop rule that can keep you off a system | Not the federal requirement |
+| The Environmental Protection Agency | The agency that writes 40 CFR 82.161 and approves the test | Not a second law |
+| The Clean Air Act | Section 608, the statute | This is the requirement |
+| A state certification board | A state HVAC or contractor license | Separate from Section 608 |
+
+Section 608 of the Clean Air Act is the line that item is pointing at. EPA carries the statute out in [40 CFR 82.161](https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.161). EPA does not sit you for the exam and does not print the card. An employer can still refuse to let an uncertified tech open a system. A state board can still require its own license. Neither choice replaces the Act.
+
+An apprentice may do that work only while a certified technician closely and continually supervises it. The card itself is still EPA Section 608, also called 608 certification. Types of equipment, including what a Type II appliance is, are in [Type 1 vs Type 2 vs Type 3](/exams/epa-608/guides/type-1-vs-type-2). The score on each section is [18 of 25](/exams/epa-608/guides/passing-score).
+
+## What is 608 certification?
 
 **608 certification** is **EPA 608 certification**. Both names mean **EPA Section 608** of the Clean Air Act. The card is for anyone who maintains, services, repairs, or disposes of stationary air-conditioning or refrigeration equipment that could release refrigerant, and for buying most regulated refrigerants.
 
@@ -335,21 +352,6 @@ You do **not** need 608 to carry a condensing unit still in the crate, to clean 
 - **Universal** — all three, because the card is Core plus every type
 
 It does not allow motor-vehicle air conditioning. That work is Section 609, a different card. It does not replace a state contractor license. It does not let you vent refrigerant because recovery is slow. Which type matches the equipment is [Type 1 vs Type 2 vs Type 3](/exams/epa-608/guides/type-1-vs-type-2). The employment default is [EPA universal certification](/exams/epa-608/guides/universal).
-
-## Who requires HVAC technicians to be certified
-
-A four-choice question asks whether the **employer**, the **Environmental Protection Agency**, the **Clean Air Act**, or a **state certification board** requires technicians to be certified to work with refrigerants.
-
-The duty is **Section 608 of the Clean Air Act**. EPA writes that duty into 40 CFR 82.161 and approves the organizations that give the test. EPA does not sit you for the exam and does not print the card.
-
-- **The Clean Air Act** is the statute that requires certification. On that four-choice item, this is the source of the requirement.
-- **EPA** carries the statute out. People mark EPA because the card says EPA. The agency is not a second, separate law.
-- **Your employer** can refuse to let you open a system without a card. That is a job rule.
-- **A state certification board** can require a contractor license or a state HVAC license. That credential is not Section 608, and it does not replace it.
-
-Apprentices can work without their own card only while a certified technician closely and continually supervises the work that could release refrigerant.
-
-Types of equipment, including what a Type II appliance is, are in [Type 1 vs Type 2 vs Type 3](/exams/epa-608/guides/type-1-vs-type-2). The score is [18 of 25](/exams/epa-608/guides/passing-score).
 
 ## Which refrigerant sales are restricted
 
@@ -433,9 +435,10 @@ CertReady is not ESCO’s practice exam, the 9th edition, or the 10th. The quest
 CertReady is independent practice material. We are not affiliated with EPA or any certifying organization, and our questions are not the live exam.`,
       faq: [
         {
-          question: "Who requires HVAC technicians to be certified to work with refrigerants?",
+          question:
+            "Which one of the following requires HVAC technicians to have certification in working with refrigerants?",
           answer:
-            "Section 608 of the Clean Air Act. EPA writes the regulation and approves the test, but the requirement comes from the Act. An employer can demand the card as a job rule, and a state board can require a separate license. Neither one is the federal refrigerant certification.",
+            "The Clean Air Act. Not the employer, not the Environmental Protection Agency, and not a state certification board. Section 608 of the Act is the requirement. EPA writes the regulation and approves the test. An employer can demand the card as a job rule, and a state board can require a separate license.",
         },
         {
           question: "The sale of which refrigerants is restricted to technicians who are EPA certified?",

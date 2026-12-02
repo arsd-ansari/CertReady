@@ -140,8 +140,8 @@ export default async function HomePage() {
           />
           <GuideLink
             href="/exams/epa-608/guides/who-needs-certification"
-            title="EPA Section 608"
-            text="If you open a refrigerant circuit or buy cylinders, you need Section 608. Cars are Section 609."
+            title="Which one of the following requires HVAC technicians to have certification in working with refrigerants?"
+            text="The Clean Air Act. Not the employer, not the Environmental Protection Agency, and not a state certification board."
           />
         </div>
       </section>

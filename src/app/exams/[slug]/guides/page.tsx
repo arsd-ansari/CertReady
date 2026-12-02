@@ -82,11 +82,10 @@ export default async function ExamGuidesIndexPage({ params }: GuideIndexParams) 
       )}
       {exam.slug === "epa-608" && (
         <p className="mb-6 text-sm leading-6 text-zinc-700">
-          The Clean Air Act question, the sales restriction, and who needs the card are in{" "}
           <Link href="/exams/epa-608/guides/who-needs-certification" className="font-medium text-brand hover:underline">
-            EPA Section 608 certification
+            Which one of the following requires HVAC technicians to have certification in working with refrigerants
           </Link>
-          .{" "}
+          : the Clean Air Act, not the employer, EPA, or a state board. The sales restriction and who needs the card are on that page.{" "}
           <Link href="/exams/epa-608/guides/type-1-vs-type-2" className="font-medium text-brand hover:underline">
             What is the definition of a Type II appliance
           </Link>{": a medium-, high-, or very-high-pressure appliance, not a small appliance. "}
