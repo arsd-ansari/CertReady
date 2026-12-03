@@ -6,7 +6,7 @@ import { RelatedGuides } from "@/components/exams/related-guides";
 import { Markdown } from "@/components/markdown";
 import { FaqJsonLd } from "@/components/seo/json-ld";
 import { Button } from "@/components/ui/button";
-import { CDL_PRACTICE_COPY } from "@/content/cdl-guides";
+import { CDL_PRACTICE_COPY, CDL_PRACTICE_FAQ } from "@/content/cdl-guides";
 import { EPA_608_PRACTICE_COPY, EPA_608_PRACTICE_FAQ } from "@/content/exam-guides";
 import { FREE_LIMITS } from "@/lib/entitlements";
 import { examMetadata } from "@/lib/content/metadata";
@@ -21,12 +21,12 @@ export async function generateMetadata({ params }: PageProps<"/exams/[slug]/prac
   return examMetadata(exam, {
     path: `/exams/${exam.slug}/practice-test`,
     title: isCdl
-      ? "CDL Practice Test — Free Test Questions and Answers"
+      ? "CDL General Knowledge Practice Test — 50 Questions, 40 to Pass"
       : isEpa
         ? "EPA 608 Practice Test — Free Questions, 18 of 25"
         : `Free ${exam.shortTitle} Practice Test — ${exam._count.questions} Questions with Answers`,
     description: isCdl
-      ? "CDL general knowledge practice test: usually 50 questions, 40 correct to pass. Free original questions for General Knowledge, Air Brakes, Combination, and endorsements."
+      ? "A CDL general knowledge practice test is usually 50 questions, and 40 correct passes, so you can miss 10. Free original questions. The scored test is at your state office."
       : isEpa
         ? "EPA 608 practice test: 25 questions a section, 18 correct to pass. EPA 608 certification is Core plus each type, scored separately. Free original questions with answers."
         : `Take a free ${exam.title} practice test online. ${exam._count.questions} original questions with detailed explanations, timed mock exams and topic scores.`,
@@ -66,6 +66,7 @@ export default async function PracticeTestPage({ params }: PageProps<"/exams/[sl
   ];
 
   const isEpa = exam.slug === "epa-608";
+  const isCdl = exam.slug === "cdl";
 
   return (
     <ExamPageShell
@@ -75,11 +76,15 @@ export default async function PracticeTestPage({ params }: PageProps<"/exams/[sl
         { name: exam.shortTitle, href: `/exams/${exam.slug}` },
         { name: "Practice test", href: `/exams/${exam.slug}/practice-test` },
       ]}
-      title={isEpa ? "EPA 608 Practice Test" : `Free ${exam.shortTitle} Practice Test`}
+      title={
+        isEpa ? "EPA 608 Practice Test" : isCdl ? "CDL General Knowledge Practice Test" : `Free ${exam.shortTitle} Practice Test`
+      }
       intro={
         isEpa
           ? "An EPA 608 practice test is 25 questions per section, and 18 correct is the pass. EPA 608 certification is that card — Core plus each type you sit — and a score on this page does not print it."
-          : `${exam._count.questions} original practice questions across ${exam.categories.length} sections. ${exam.freeQuestionCount} are free, no account needed.`
+          : isCdl
+            ? "A CDL general knowledge practice test is usually 50 questions, and 40 correct is the pass, so you can miss 10. Air Brakes and Combination are separate tests on this page. A score here does not print a CDL."
+            : `${exam._count.questions} original practice questions across ${exam.categories.length} sections. ${exam.freeQuestionCount} are free, no account needed.`
       }
       aside={
         <>
@@ -104,7 +109,21 @@ export default async function PracticeTestPage({ params }: PageProps<"/exams/[sl
           </dl>
         </section>
       )}
-      {exam.slug === "cdl" && <Markdown content={CDL_PRACTICE_COPY} className="mb-10" />}
+      {isCdl && <FaqJsonLd items={CDL_PRACTICE_FAQ} />}
+      {isCdl && <Markdown content={CDL_PRACTICE_COPY} className="mb-10" />}
+      {isCdl && (
+        <section className="mb-10">
+          <h2 className="text-xl font-semibold tracking-tight text-navy">Quick answers</h2>
+          <dl className="mt-4 divide-y divide-border rounded-xl border border-border bg-white">
+            {CDL_PRACTICE_FAQ.map((item) => (
+              <div key={item.question} className="p-4">
+                <dt className="font-medium text-zinc-900">{item.question}</dt>
+                <dd className="mt-1 text-sm leading-6 text-zinc-600">{item.answer}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
 
       <div className="grid gap-4 sm:grid-cols-2">
         {modes.map((mode) => (

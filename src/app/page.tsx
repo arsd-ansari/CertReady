@@ -154,8 +154,8 @@ export default async function HomePage() {
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <GuideLink
             href="/exams/cdl/practice-test"
-            title="Free CDL practice test"
-            text="Original questions on General Knowledge, Air Brakes, Combination Vehicles, Hazmat, Tanker and Passenger."
+            title="CDL general knowledge practice test"
+            text="Usually 50 questions, 40 correct to pass, so you can miss 10. Original questions. A score here does not print the permit."
           />
           <GuideLink
             href="/exams/cdl/guides/class-a-vs-class-b"

@@ -47,7 +47,7 @@ The **Class B CDL test** is not one quiz with a class letter on it. It is the kn
 | Passenger | The endorsement test, if the vehicle holds 16 or more including the driver | A bus, not a dump truck |
 | Skills | Pre-trip, basic control, and the road | Straight truck. No fifth wheel |
 
-Each knowledge test is **80%**, scored alone. A high General Knowledge score does not cover a failed Air Brakes test. The line is the [CDL passing score](/exams/cdl/guides/passing-score). Written practice is [General Knowledge](/exams/cdl/general-knowledge) and [Air Brakes](/exams/cdl/air-brakes). The walkaround is the [pre-trip inspection checklist](/exams/cdl/guides/pre-trip). Class A’s extra written test is [Combination Vehicles](/exams/cdl/combination-vehicles).
+Each knowledge test is **80%**, scored alone. A high General Knowledge score does not cover a failed Air Brakes test. The line is the [CDL passing score](/exams/cdl/guides/passing-score). Written practice is the [CDL general knowledge practice test](/exams/cdl/practice-test) and [Air Brakes](/exams/cdl/air-brakes). The walkaround is the [pre-trip inspection checklist](/exams/cdl/guides/pre-trip). Class A’s extra written test is [Combination Vehicles](/exams/cdl/combination-vehicles).
 
 ## How to get a Class B CDL
 
@@ -75,7 +75,7 @@ Where you book is the state office, not this site: [California](/exams/cdl/guide
 6. Take the skills test in a representative combination: GCWR of **26,001 lb or more** and a towed unit over **10,000 lb**. The walkaround includes the fifth wheel. A qualified Class A CDL holder rides with you while you practice on the permit. A straight truck does not produce a Class A license.
 7. The state prints the CDL. It covers Class B and Class C vehicles when you hold the endorsements that truck needs and no restriction blocks them.
 
-The line on each knowledge test is the [CDL passing score](/exams/cdl/guides/passing-score). Practice is [General Knowledge](/exams/cdl/general-knowledge), [Combination](/exams/cdl/combination-vehicles), and [Air Brakes](/exams/cdl/air-brakes). CertReady does not issue the license.
+The line on each knowledge test is the [CDL passing score](/exams/cdl/guides/passing-score). Practice is the [CDL general knowledge practice test](/exams/cdl/practice-test), [Combination](/exams/cdl/combination-vehicles), and [Air Brakes](/exams/cdl/air-brakes). CertReady does not issue the license.
 
 ## Does a Class A CDL cover Class B?
 
@@ -477,7 +477,7 @@ That is why you drill **weak categories**, not one overall mock percentage. Cert
 
 ## How to study to 80%
 
-80% is the floor. Aim at **85–90%** on [General Knowledge](/exams/cdl/general-knowledge) and [Air Brakes](/exams/cdl/air-brakes) so a bad cluster does not drop you to 38/50.
+80% is the floor. Aim at **85–90%** on the [CDL general knowledge practice test](/exams/cdl/practice-test) and [Air Brakes](/exams/cdl/air-brakes) so a bad cluster does not drop you to 38/50.
 
 1. Quick sets of 10 until explanations feel obvious
 2. One category at a time until it is above 85%
@@ -488,7 +488,7 @@ All CertReady items are original practice, not live DMV questions.
 
 The written tests are not the [pre-trip inspection checklist](/exams/cdl/guides/pre-trip). That is the first part of the skills test, after you already hold the permit.
 
-Related: [Class A vs Class B](/exams/cdl/guides/class-a-vs-class-b) · [CDL permit](/exams/cdl/guides/cdl-permit) · [Texas](/exams/cdl/guides/texas) · [Ohio](/exams/cdl/guides/ohio)`,
+Related: [CDL general knowledge practice test](/exams/cdl/practice-test) · [Class A vs Class B](/exams/cdl/guides/class-a-vs-class-b) · [CDL permit](/exams/cdl/guides/cdl-permit) · [Texas](/exams/cdl/guides/texas) · [Ohio](/exams/cdl/guides/ohio)`,
     faq: [
       {
         question: "What percentage to pass CDL permit test?",
@@ -1206,7 +1206,32 @@ All CertReady questions are original written practice. We do not administer pre-
   },
 ];
 
-export const CDL_PRACTICE_COPY = `## How this practice test is set up
+export const CDL_PRACTICE_FAQ = [
+  {
+    question: "What is a CDL general knowledge practice test?",
+    answer:
+      "A CDL general knowledge practice test is usually 50 questions, and 40 correct passes it, so you can miss 10. It is the written test every class sits. Air Brakes and Combination are separate scores. A score on this page does not print a permit.",
+  },
+  {
+    question: "How many questions are on the CDL general knowledge test?",
+    answer:
+      "Usually 50. 40 correct is 80%, so you can miss 10. Illinois uses 30 questions, so 80% is 24 correct. Pennsylvania lists a longer Class A written set. The percentage stays 80% except Illinois school bus, which is 90%.",
+  },
+  {
+    question: "Does a CDL general knowledge practice test include Air Brakes?",
+    answer:
+      "No. General Knowledge is scored alone. Air Brakes is a separate test, usually 25 questions and 20 correct. A passing General Knowledge score does not cover a failed Air Brakes test.",
+  },
+  {
+    question: "Is there a CDL general knowledge practice test PDF?",
+    answer:
+      "No. This site does not publish the state exam as a PDF or an answer key. The free questions are on this page, each with an explanation. The scored test is at your state office.",
+  },
+];
+
+export const CDL_PRACTICE_COPY = `A **CDL general knowledge practice test** is usually **50** questions, and **40 correct** is the pass. You can miss **10**.
+
+## How this practice test is set up
 
 CDL knowledge tests are **80% to pass**, scored **one test at a time**. Most states use **50 questions** for General Knowledge (40 correct), **25** for Air Brakes, **20** for Combination Vehicles, and **20–30** for endorsements. Illinois uses **30** General Knowledge questions, and Pennsylvania lists **70** for Class A. The percentage stays 80% except Illinois school bus, which is 90%. See the [passing score](/exams/cdl/guides/passing-score) page.
 
@@ -1214,7 +1239,7 @@ CertReady’s bank is original CDL test questions on those topics — space and 
 
 Start with a 10-question mixed set. Drill a weak category. Sit the timed mock (50 questions / 50 minutes) when category scores are **85%+**. A **CDL study practice test** is this same bank: one knowledge test, then the next. Getting a CDL in Texas adds Texas Commercial Rules before those federal tests: [Texas CDL](/exams/cdl/guides/texas).
 
-- [CDL general knowledge practice test](/exams/cdl/general-knowledge) — usually 50 questions, 40 correct to pass
+- [General Knowledge section](/exams/cdl/general-knowledge) — the full free set, usually 50 questions, 40 correct to pass
 - [Class B CDL test](/exams/cdl/guides/class-a-vs-class-b) — straight truck, no Combination test
 - [Class A CDL](/exams/cdl/guides/class-a-vs-class-b) — what it means (combination, GCWR 26,001 lb, trailer 10,001 lb or more), and how to get it
 - [How to study for the CDL permit test](/exams/cdl/guides/cdl-permit) — what the CLP knowledge tests consist of
@@ -1278,6 +1303,44 @@ Air-brake lag, spring brakes, and the leakage test are the [Air Brakes](/exams/c
 
 **Answer: C.** Braking distance grows with the square of speed. Twice the speed is about four times the braking distance. That is why a little extra speed on a downgrade eats the gap you thought you had.
 
+### Four more general-knowledge questions
+
+**5. A truck is 60 feet long and traveling at 55 mph. The following gap from the one-second-per-10-feet rule is about:**
+
+- A. 4 seconds
+- B. 6 seconds
+- C. 7 seconds
+- D. 12 seconds
+
+**Answer: C.** Sixty feet is **6** seconds under 40 mph (one second for each 10 feet). Above 40 mph, add one second, so 55 mph is **7** seconds. Four seconds would be a 40-foot truck under 40 mph. Twelve seconds is double the under-40 count and is not the rule.
+
+**6. A driver may not drink alcohol within how many hours before going on duty or operating a CMV?**
+
+- A. 1 hour
+- B. 2 hours
+- C. 4 hours
+- D. 8 hours
+
+**Answer: C.** The rule is **4 hours** before duty or driving. That is separate from the **0.04%** BAC limit while you are operating. One or two hours is not enough time under that rule.
+
+**7. Which headlights should you use in fog?**
+
+- A. High beams, so you can see farther
+- B. Low beams
+- C. Parking lights only
+- D. No lights until the fog lifts
+
+**Answer: B.** High beams reflect off the fog and shorten what you can see. Use **low beams** in fog, rain, or snow. Parking lights and driving dark do not light the road.
+
+**8. You should signal a turn or a lane change at least how far ahead?**
+
+- A. 25 feet
+- B. 50 feet
+- C. 100 feet
+- D. Only once the wheels have started to turn
+
+**Answer: C.** Signal at least **100 feet** before the turn or lane change so traffic behind you has time to react. Signaling after the maneuver starts is too late.
+
 ### What this practice test is not
 
 It is not a PDF of the state exam, and it is not the skills-test score sheet. It does not replace Texas Commercial Rules, which DPS gives before General Knowledge: [Texas CDL](/exams/cdl/guides/texas). California, Ohio, Florida, and Georgia use the same federal topics and book the scored test at their own office.
@@ -1301,7 +1364,7 @@ export const CDL_GENERAL_KNOWLEDGE_COPY = `## What the CDL General Knowledge tes
 
 Every CDL class sits **General Knowledge**. Most states use **50** multiple-choice questions and score it at **80%**, which is **40 correct**. You can miss **10**. Illinois uses **30** questions at the same 80%. Pennsylvania’s Class A written set is longer. The percentage is the rule: [CDL permit passing score](/exams/cdl/guides/passing-score).
 
-The test covers the shared manual: class lines, a 12-to-15-second look-ahead, cargo, hours of service, railroad crossings, and alcohol at **0.04**. Four worked questions — including a 45/50 and 15/25 score that does not average — are on the [CDL general knowledge practice test](/exams/cdl/practice-test). What a Class A CDL means, and why Class D is not a CDL, is [Class A, B, and C](/exams/cdl/guides/class-a-vs-class-b). It does not replace [Air Brakes](/exams/cdl/air-brakes) or, for Class A, [Combination Vehicles](/exams/cdl/combination-vehicles).
+The test covers the shared manual: class lines, a 12-to-15-second look-ahead, cargo, hours of service, railroad crossings, and alcohol at **0.04**. Worked questions — including a 45/50 and 15/25 score that does not average, and a 60-foot truck’s following gap — are on the [CDL general knowledge practice test](/exams/cdl/practice-test). What a Class A CDL means, and why Class D is not a CDL, is [Class A, B, and C](/exams/cdl/guides/class-a-vs-class-b). It does not replace [Air Brakes](/exams/cdl/air-brakes) or, for Class A, [Combination Vehicles](/exams/cdl/combination-vehicles).
 
 New York, Texas, California, and Georgia use these same topics. The state page is where you book, not a second General Knowledge bank: [Texas](/exams/cdl/guides/texas) · [California](/exams/cdl/guides/california) · [Georgia](/exams/cdl/guides/georgia).
 
