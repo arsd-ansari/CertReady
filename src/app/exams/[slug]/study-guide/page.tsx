@@ -54,9 +54,9 @@ export default async function StudyGuidePage({ params }: PageProps<"/exams/[slug
       {exam.slug === "cdl" && (
         <p className="mb-6 text-sm leading-6 text-zinc-700">
           <Link href="/exams/cdl/guides/cdl-permit" className="font-medium text-brand hover:underline">
-            How to study for the CDL permit test
+            CLP permit practice test
           </Link>{" "}
-          is one knowledge test at a time — General Knowledge, then Air Brakes, then Combination if you are booking Class A — until each category is above 85%. This page is the numbers those tests use. The written tests are not the{" "}
+          is the permit knowledge tests, one at a time — General Knowledge, then Air Brakes, then Combination if you are booking Class A — until each category is above 85%. This page is the numbers those tests use. The written tests are not the{" "}
           <Link href="/exams/cdl/guides/pre-trip" className="font-medium text-brand hover:underline">
             pre-trip inspection
           </Link>

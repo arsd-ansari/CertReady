@@ -63,9 +63,10 @@ export default async function ExamGuidesIndexPage({ params }: GuideIndexParams) 
       {exam.slug === "cdl" && (
         <p className="mb-6 text-sm leading-6 text-zinc-700">
           <Link href="/exams/cdl/guides/cdl-permit" className="font-medium text-brand hover:underline">
-            How to study for the CDL permit test
+            CLP permit practice test
           </Link>
-          , and what that test consists of, are on the permit guide. The{" "}
+          {" "}
+          is the knowledge tests for the permit — usually 50 questions and 40 correct — not a second quiz. The{" "}
           <Link href="/exams/cdl/study-guide" className="font-medium text-brand hover:underline">
             study guide
           </Link>{" "}

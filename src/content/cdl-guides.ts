@@ -55,7 +55,7 @@ Each knowledge test is **80%**, scored alone. A high General Knowledge score doe
 
 1. Hold a driver license. Interstate driving is age **21**. Many states issue an intrastate CDL at **18**, and that license does not authorize crossing state lines.
 2. Put a DOT medical certificate on file before the state will print the permit.
-3. Pass the Class B knowledge tests above, each at 80%. Study them as the [CDL permit practice test](/exams/cdl/guides/cdl-permit). A Class B application does not include Combination Vehicles.
+3. Pass the Class B knowledge tests above, each at 80%. Study them as the [CLP permit practice test](/exams/cdl/guides/cdl-permit). A Class B application does not include Combination Vehicles.
 4. The state prints a CLP for Class B. Hold it at least **14 days**.
 5. Finish entry-level driver training before the skills test. That course does not replace the knowledge tests.
 6. Take the skills test in a representative Class B vehicle: a single unit of 26,001 lb GVWR or more. There is no fifth-wheel script. A qualified CDL holder rides with you while you practice on the CLP.
@@ -158,7 +158,7 @@ The skills test is the same three parts, without a fifth-wheel script. Use the C
 3. [Combination Vehicles](/exams/cdl/combination-vehicles) — Class A only
 4. Timed [mock](/mock/cdl) once category scores are above 85%
 
-Passing is **80% per test**: [CDL passing score](/exams/cdl/guides/passing-score). Those written tests are the [CDL permit practice test](/exams/cdl/guides/cdl-permit). Pass them and the state prints the CLP you hold before the skills test.
+Passing is **80% per test**: [CDL passing score](/exams/cdl/guides/passing-score). Those written tests are the [CLP permit practice test](/exams/cdl/guides/cdl-permit). Pass them and the state prints the CLP you hold before the skills test.
 
 State booking: [California](/exams/cdl/guides/california) · [Texas](/exams/cdl/guides/texas) · [Ohio](/exams/cdl/guides/ohio) · [Florida](/exams/cdl/guides/florida) · [Georgia](/exams/cdl/guides/georgia). Skills test: [pre-trip inspection checklist](/exams/cdl/guides/pre-trip).`,
     faq: [
@@ -240,13 +240,55 @@ State booking: [California](/exams/cdl/guides/california) · [Texas](/exams/cdl/
   },
   {
     slug: "cdl-permit",
-    title: "CDL Permit Practice Test",
-    seoTitle: "Free CDL Permit Practice Test — CLP Knowledge Questions",
+    title: "CLP Permit Practice Test",
+    seoTitle: "CLP Permit Practice Test — 50 Questions, 40 to Pass",
     seoDescription:
-      "How to study for the CDL permit test, and what it consists of: General Knowledge, Air Brakes, and Combination, one test at a time. 80% on each. Free practice. Your state scores the real exam.",
+      "A CLP permit practice test is the Commercial Learner's Permit knowledge tests, not a second quiz. General Knowledge is usually 50 questions and 40 correct. Air Brakes is 20 of 25. Class A adds Combination, 16 of 20.",
     intro:
-      "The CDL permit test is the set of knowledge tests your state gives before it prints a Commercial Learner's Permit. There is no second quiz called “permit.” Study one test at a time until you are above 85%, then book the office that scores them.",
-    markdown: `## How many questions are on the CDL learner's permit test?
+      "A CLP permit practice test is the knowledge tests for a Commercial Learner's Permit, not a second quiz: General Knowledge is usually 50 questions and 40 correct, Air Brakes is 20 of 25, and Class A adds Combination at 16 of 20.",
+    markdown: `## CLP permit practice test
+
+A **CLP permit practice test** is those knowledge tests, scored one at a time at **80%**. It is not a fourth booklet with “CLP” on the cover, and it is not the pre-trip. General Knowledge is usually **50** questions and **40** correct. Air Brakes is **20 of 25**. Class A adds Combination at **16 of 20**. A score on this page does not print the permit. The state office does.
+
+The four questions under this heading are original practice on the permit rules. The same items are in the free General Knowledge bank. Start ten questions at [practice by section](/practice/cdl/run?mode=CATEGORY&category=general-knowledge&count=10). The longer mixed set is the [CDL general knowledge practice test](/exams/cdl/practice-test).
+
+**1. Federal rules say you must hold a CLP for at least how long before the skills test?**
+
+- A. The same day you pass the knowledge tests
+- B. 7 days
+- C. 14 days
+- D. 90 days
+
+**Answer: C.** The CLP has to be at least **14 days** old before the skills test. Pennsylvania uses **15**. Those days are a hold, not permission to drive alone. A qualified CDL holder still rides in the front seat.
+
+**2. While you hold only a CLP, which trip is allowed?**
+
+- A. Paying passengers, if a CDL holder sits in the front seat
+- B. A placarded hazmat load, if the trailer is empty of passengers
+- C. Freight that is not placarded hazmat, with a qualified CDL holder in the front seat, and no passengers other than supervisors, examiners, or trainees
+- D. Any load, once the permit is 14 days old, including driving alone
+
+**Answer: C.** A CLP is for practice with a qualified CDL holder beside you. It does not allow paying passengers, and it does not allow placarded hazardous materials. The 14-day hold does not lift either ban and does not let you drive alone.
+
+**3. You pass General Knowledge and Air Brakes and fail Combination Vehicles. What can the state print?**
+
+- A. A Class A CLP, because two of the three tests passed
+- B. No Class A CLP. A Class B permit may still be available
+- C. One averaged score, and 80% overall is a Class A CDL the same day
+- D. A hazmat endorsement on an ordinary car license
+
+**Answer: B.** Combination Vehicles is required for Class A. Fail it and you do not get a Class A permit. The tests are not averaged. If General Knowledge passed, and Air Brakes passed or you accept an air-brake restriction, a Class B permit may still be available.
+
+**4. The skills test that follows a CLP has to be taken in:**
+
+- A. A representative vehicle for the class on the permit
+- B. Any car the examiner can ride in
+- C. A straight truck, even when the permit is Class A
+- D. A simulator, with no vehicle inspection
+
+**Answer: A.** The skills test — pre-trip, basic control, and the road — uses a **representative vehicle** for that class. A Class A permit needs a combination. A straight truck does not turn a Class A CLP into a Class A license. A car or a simulator does not produce a CDL.
+
+## How many questions are on the CDL learner's permit test?
 
 The CDL learner's permit is not one quiz with one length. It is the knowledge tests for the class you want, and the state scores each test on its own. In most states the counts are:
 
@@ -370,6 +412,11 @@ Waiting periods, fees, and whether you retest the same day are local. Start here
 CertReady does not issue permits. Only your state DMV / DPS / DHSMV / DDS does.`,
     faq: [
       {
+        question: "CLP permit practice test",
+        answer:
+          "A CLP permit practice test is the Commercial Learner's Permit knowledge tests, not a second quiz. General Knowledge is usually 50 questions and 40 correct. Air Brakes is 20 of 25. Class A adds Combination at 16 of 20. A score on this page does not print the permit.",
+      },
+      {
         question: "How do you study for the CDL permit test?",
         answer:
           "One knowledge test at a time until that category is above 85%, then the next. General Knowledge for every class, Air Brakes if the truck has them, Combination Vehicles for Class A. The pass line is 80% on each test, scored separately. A passing score on a website does not print the permit.",
@@ -477,7 +524,7 @@ That is why you drill **weak categories**, not one overall mock percentage. Cert
 
 ## How to study to 80%
 
-80% is the floor. Aim at **85–90%** on the [CDL general knowledge practice test](/exams/cdl/practice-test) and [Air Brakes](/exams/cdl/air-brakes) so a bad cluster does not drop you to 38/50.
+80% is the floor. Aim at **85–90%** on the [CDL general knowledge practice test](/exams/cdl/practice-test) and [Air Brakes](/exams/cdl/air-brakes) so a bad cluster does not drop you to 38/50. The written set those scores come from is the [CLP permit practice test](/exams/cdl/guides/cdl-permit): General Knowledge, Air Brakes, and Combination for Class A, each at 80%.
 
 1. Quick sets of 10 until explanations feel obvious
 2. One category at a time until it is above 85%
@@ -488,7 +535,7 @@ All CertReady items are original practice, not live DMV questions.
 
 The written tests are not the [pre-trip inspection checklist](/exams/cdl/guides/pre-trip). That is the first part of the skills test, after you already hold the permit.
 
-Related: [CDL general knowledge practice test](/exams/cdl/practice-test) · [Class A vs Class B](/exams/cdl/guides/class-a-vs-class-b) · [CDL permit](/exams/cdl/guides/cdl-permit) · [Texas](/exams/cdl/guides/texas) · [Ohio](/exams/cdl/guides/ohio)`,
+Related: [CDL general knowledge practice test](/exams/cdl/practice-test) · [Class A vs Class B](/exams/cdl/guides/class-a-vs-class-b) · [CLP permit practice test](/exams/cdl/guides/cdl-permit) · [Texas](/exams/cdl/guides/texas) · [Ohio](/exams/cdl/guides/ohio)`,
     faq: [
       {
         question: "What percentage to pass CDL permit test?",
@@ -1242,7 +1289,7 @@ Start with a 10-question mixed set. Drill a weak category. Sit the timed mock (5
 - [General Knowledge section](/exams/cdl/general-knowledge) — the full free set, usually 50 questions, 40 correct to pass
 - [Class B CDL test](/exams/cdl/guides/class-a-vs-class-b) — straight truck, no Combination test
 - [Class A CDL](/exams/cdl/guides/class-a-vs-class-b) — what it means (combination, GCWR 26,001 lb, trailer 10,001 lb or more), and how to get it
-- [How to study for the CDL permit test](/exams/cdl/guides/cdl-permit) — what the CLP knowledge tests consist of
+- [CLP permit practice test](/exams/cdl/guides/cdl-permit) — the permit knowledge tests, usually 50 questions and 40 correct, not a second quiz
 - [Hazmat practice test](/exams/cdl/hazardous-materials) · [Air Brakes](/exams/cdl/air-brakes) · [Combination Vehicles](/exams/cdl/combination-vehicles)
 - [Passing score (80%)](/exams/cdl/guides/passing-score)
 - [California](/exams/cdl/guides/california) · [Texas](/exams/cdl/guides/texas) · [Ohio](/exams/cdl/guides/ohio) · [Florida](/exams/cdl/guides/florida) · [Georgia](/exams/cdl/guides/georgia)
@@ -1383,4 +1430,4 @@ No. CertReady does not publish an answer-key PDF or the state form. The question
 - **Class A:** [Combination Vehicles](/exams/cdl/combination-vehicles)
 - **Class B:** no Combination test — [Class B CDL](/exams/cdl/guides/class-a-vs-class-b)
 
-Study one test until that category is above 85%, then add the next. The order is on [how to study for the CDL permit test](/exams/cdl/guides/cdl-permit).`;
+Study one test until that category is above 85%, then add the next. That set is the [CLP permit practice test](/exams/cdl/guides/cdl-permit).`;

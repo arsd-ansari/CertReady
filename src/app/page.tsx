@@ -164,8 +164,8 @@ export default async function HomePage() {
           />
           <GuideLink
             href="/exams/cdl/guides/cdl-permit"
-            title="CDL permit (CLP)"
-            text="Pass the knowledge tests, wait (often 14 days), practice with a qualified CDL holder, then skills."
+            title="CLP permit practice test"
+            text="The permit knowledge tests, not a second quiz. General Knowledge is usually 50 questions and 40 correct. A score here does not print the CLP."
           />
           <GuideLink
             href="/exams/cdl/guides/passing-score"

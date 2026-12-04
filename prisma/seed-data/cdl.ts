@@ -693,6 +693,53 @@ const questions: SeedQuestion[] = [
     "A Class A CLP is practice, not a solo license. The person beside you must hold a CDL for that class. You still cannot carry passengers (other than supervisors, examiners, or trainees) or placarded hazmat. The 14-day rule is how long you hold the permit before the skills test, not permission to drive alone. A straight truck on this permit does not produce a Class A CDL.",
     { difficulty: "EASY", tags: ["permit", "class-a"], sourceNote: "Federal CLP accompaniment rule" },
   ),
+  q(
+    G,
+    "Federal rules say you must hold a CLP for at least how long before the skills test?",
+    ["The same day you pass the knowledge tests", "7 days", "14 days", "90 days"],
+    2,
+    "The CLP has to be at least 14 days old before the skills test. Pennsylvania uses 15 days. Those days are a hold, not permission to drive alone. A qualified CDL holder still rides in the front seat.",
+    { difficulty: "EASY", tags: ["permit"], source: "fmcsa-cdl", sourceNote: "Federal 14-day CLP hold before the skills test" },
+  ),
+  q(
+    G,
+    "While you hold only a CLP, which trip is allowed?",
+    [
+      "Paying passengers, if a CDL holder sits in the front seat",
+      "A placarded hazmat load, if the trailer is empty of passengers",
+      "Freight that is not placarded hazmat, with a qualified CDL holder in the front seat, and no passengers other than supervisors, examiners, or trainees",
+      "Any load, once the permit is 14 days old, including driving alone",
+    ],
+    2,
+    "A CLP is for practice with a qualified CDL holder beside you. It does not allow paying passengers, and it does not allow placarded hazardous materials. The 14-day hold does not lift either ban and does not let you drive alone.",
+    { difficulty: "EASY", tags: ["permit"], source: "fmcsa-cdl", sourceNote: "CLP passenger and hazmat limits" },
+  ),
+  q(
+    G,
+    "You pass General Knowledge and Air Brakes and fail Combination Vehicles. What can the state print?",
+    [
+      "A Class A CLP, because two of the three tests passed",
+      "No Class A CLP. A Class B permit may still be available",
+      "One averaged score, and 80% overall is a Class A CDL the same day",
+      "A hazmat endorsement on an ordinary car license",
+    ],
+    1,
+    "Combination Vehicles is required for Class A. Fail it and you do not get a Class A permit. The tests are not averaged. If General Knowledge passed, and Air Brakes passed or you accept an air-brake restriction, a Class B permit may still be available.",
+    { tags: ["permit", "class-a"], source: "fmcsa-cdl", sourceNote: "Class A permit needs Combination" },
+  ),
+  q(
+    G,
+    "The skills test that follows a CLP has to be taken in:",
+    [
+      "A representative vehicle for the class on the permit",
+      "Any car the examiner can ride in",
+      "A straight truck, even when the permit is Class A",
+      "A simulator, with no vehicle inspection",
+    ],
+    0,
+    "The skills test — pre-trip, basic control, and the road — uses a representative vehicle for that class. A Class A permit needs a combination. A straight truck does not turn a Class A CLP into a Class A license. A car or a simulator does not produce a CDL.",
+    { tags: ["permit", "skills"], source: "fmcsa-cdl", sourceNote: "Skills test in a representative vehicle" },
+  ),
 ];
 
 export const cdl: SeedExam = {
