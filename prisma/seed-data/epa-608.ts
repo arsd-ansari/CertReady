@@ -814,6 +814,58 @@ const questions: SeedQuestion[] = [
     "The line is 18 on each section. 20, 18, and 25 pass. 17 fails Type II. The four scores are not averaged. Core passed, so the types that passed can be awarded. Universal is all four sections at 18.",
     { tags: ["scoring"], source: "epa-608-overview" },
   ),
+  q(
+    T3,
+    "A standing vacuum on an R-123 chiller rises from 25 mm Hg absolute toward 0 psig after you valve off the recovery machine. What does that rise mean?",
+    [
+      "The oil is too cold to hold a vacuum",
+      "Refrigerant is still boiling off, or the system is leaking",
+      "The rupture disc is set at 15 psig, so no vacuum can hold",
+      "A purge unit is required before any vacuum will stay",
+    ],
+    1,
+    "A tight, empty system holds the deep vacuum. A rise means liquid refrigerant is still evaporating or air is leaking in. Wait until the boiling stops and read it again. The rupture disc does not explain a vacuum that will not hold.",
+    { tags: ["evacuation", "leak-testing"], source: "epa-evacuation" },
+  ),
+  q(
+    T3,
+    "You are leak-testing a low-pressure chiller with nitrogen. The gauge is at 12 psig and still climbing. What should you do?",
+    [
+      "Continue to 25 psig so the leak is easier to hear",
+      "Stop and bring the pressure back to 10 psig or below",
+      "Replace the 15 psig rupture disc with a higher one, then continue",
+      "Switch to compressed air, which is safer than nitrogen",
+    ],
+    1,
+    "The leak test stays at or below 10 psig so you do not open the 15 psig rupture disc. Raising the disc to make the test easier removes the vessel's protection. Compressed air is not the test gas.",
+    { tags: ["leak-testing", "safety"], source: "epa-608-overview" },
+  ),
+  q(
+    T3,
+    "Water flow through a low-pressure chiller is stopped during vapor recovery, and the recovery rate collapses. Why?",
+    [
+      "R-123 will not condense if any water is flowing",
+      "The remaining refrigerant needs heat from that water to keep boiling",
+      "The purge unit runs only when the tubes are dry",
+      "Liquid recovery is illegal once the water stops",
+    ],
+    1,
+    "The evaporator tubes are the heat source. Without water flow, the remaining charge stops boiling and recovery crawls. Circulating warm water supplies that heat. It is not a reason to skip liquid recovery.",
+    { tags: ["recovery-technique"], source: "epa-608-overview" },
+  ),
+  q(
+    T3,
+    "A 400-pound R-123 centrifugal chiller cools an office building and loses 50 pounds in a year. Which leak-repair category applies?",
+    [
+      "Industrial process refrigeration, at 30%",
+      "Commercial refrigeration, at 20%",
+      "Comfort cooling, at 10%",
+      "No category, because Type III machines are exempt",
+    ],
+    2,
+    "A chiller that cools a building is comfort cooling. Fifty pounds of 400 is 12.5%, over the 10% annual rate, and the charge is over 50 lb, so the leak has to be repaired. The name chiller does not make it industrial process refrigeration. Type III is the certification type, not the leak category.",
+    { tags: ["leak-repair"], source: "epa-leak-repair" },
+  ),
 ];
 
 export const epa608: SeedExam = {

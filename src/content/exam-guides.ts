@@ -125,7 +125,7 @@ Numbers Type III hammers:
 
 A Type II tech is not certified to open a low-pressure chiller. A Type III tech is not certified to recover a split system.
 
-Practice the [EPA 608 Type 3 practice test](/exams/epa-608/type-3).
+Practice the [epa 608 practice test type 3](/exams/epa-608/practice-test). The Type III-only set is [low-pressure chiller questions](/exams/epa-608/type-3).
 
 ## Which combination should you book?
 
@@ -250,7 +250,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). [EPA 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section.
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [EPA 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section.
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -827,6 +827,11 @@ export const EPA_608_PRACTICE_FAQ = [
     answer:
       "No. This site does not publish a PDF of the live exam or an answer key. The free questions are on this page, each with an explanation.",
   },
+  {
+    question: "epa 608 practice test type 3",
+    answer:
+      "An EPA 608 practice test Type 3 is the low-pressure section: 25 questions, and 18 correct passes it. Stay at or below 10 psig on a leak test, the rupture disc opens at 15 psig, and a major repair is evacuated to 25 mm Hg absolute. A score on this page does not print the card.",
+  },
 ];
 
 export const EPA_608_PRACTICE_COPY = `## EPA 608 practice test
@@ -881,6 +886,50 @@ Start ten Core questions at [practice by section](/practice/epa-608/run?mode=CAT
 - D. Core failed, so none of the type scores count
 
 **Answer: B.** The line is **18** on each section. 20, 18, and 25 pass. **17** fails Type II. The four scores are not averaged, and a perfect Type III does not lend a point to Type II. Core passed, so the types that passed can be awarded. Universal is all four at 18. The table is the [EPA 608 passing score](/exams/epa-608/guides/passing-score).
+
+## epa 608 practice test type 3
+
+An **EPA 608 practice test Type 3** is the low-pressure section, not a fifth exam. It is **25** questions, and **18 correct** passes it. You can miss **7**. The machines are centrifugal chillers on R-11, R-113, or R-123. The low side runs in a vacuum, so air leaks in and a purge unit that never stops is a leak.
+
+Three numbers decide most of the section. A leak test stays at or below **10 psig**. The rupture disc opens at **15 psig**. Before a major repair, evacuate to **25 mm Hg absolute** when the recovery equipment was made after November 15, 1993. Charge **vapor first** until the water in the tubes cannot freeze, then liquid. The Type III-only set is [low-pressure chiller questions](/exams/epa-608/type-3). The pass line is the [EPA 608 passing score](/exams/epa-608/guides/passing-score).
+
+### Four Type III practice questions
+
+**1. A standing vacuum on an R-123 chiller rises from 25 mm Hg absolute toward 0 psig after you valve off the recovery machine. What does that rise mean?**
+
+- A. The oil is too cold to hold a vacuum
+- B. Refrigerant is still boiling off, or the system is leaking
+- C. The rupture disc is set at 15 psig, so no vacuum can hold
+- D. A purge unit is required before any vacuum will stay
+
+**Answer: B.** A tight, empty system holds the deep vacuum. A rise means liquid refrigerant is still evaporating or air is leaking in. Wait until the boiling stops and read it again. The rupture disc does not explain a vacuum that will not hold.
+
+**2. You are leak-testing a low-pressure chiller with nitrogen. The gauge is at 12 psig and still climbing. What should you do?**
+
+- A. Continue to 25 psig so the leak is easier to hear
+- B. Stop and bring the pressure back to 10 psig or below
+- C. Replace the 15 psig rupture disc with a higher one, then continue
+- D. Switch to compressed air, which is safer than nitrogen
+
+**Answer: B.** The leak test stays at or below **10 psig** so you do not open the **15 psig** rupture disc. Raising the disc to make the test easier removes the vessel’s protection. Compressed air is not the test gas.
+
+**3. Water flow through a low-pressure chiller is stopped during vapor recovery, and the recovery rate collapses. Why?**
+
+- A. R-123 will not condense if any water is flowing
+- B. The remaining refrigerant needs heat from that water to keep boiling
+- C. The purge unit runs only when the tubes are dry
+- D. Liquid recovery is illegal once the water stops
+
+**Answer: B.** The evaporator tubes are the heat source. Without water flow, the remaining charge stops boiling and recovery crawls. Circulating warm water supplies that heat. It is not a reason to skip liquid recovery.
+
+**4. A 400-pound R-123 centrifugal chiller cools an office building and loses 50 pounds in a year. Which leak-repair category applies?**
+
+- A. Industrial process refrigeration, at 30%
+- B. Commercial refrigeration, at 20%
+- C. Comfort cooling, at 10%
+- D. No category, because Type III machines are exempt
+
+**Answer: C.** A chiller that cools a building is **comfort cooling**. Fifty pounds of 400 is **12.5%**, over the **10%** annual rate, and the charge is over **50 lb**, so the leak has to be repaired. The name “chiller” does not make it industrial process refrigeration. Type III is the certification type, not the leak category.
 
 ## EPA 608 certification
 

@@ -119,6 +119,11 @@ export default async function HomePage() {
             text="25 questions a section, 18 to pass. Original questions for EPA 608 certification. A score here does not print the card."
           />
           <GuideLink
+            href="/exams/epa-608/practice-test"
+            title="epa 608 practice test type 3"
+            text="The low-pressure section: 25 questions, 18 to pass. Leak-test at or below 10 psig. The rupture disc opens at 15 psig."
+          />
+          <GuideLink
             href="/exams/epa-608/guides/universal"
             title="EPA universal certification"
             text="608 universal is Core plus Type I, II, and III. 100 questions, 72% on each section."
