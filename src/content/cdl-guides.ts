@@ -47,7 +47,7 @@ The **Class B CDL test** is not one quiz with a class letter on it. It is the kn
 | Passenger | The endorsement test, if the vehicle holds 16 or more including the driver | A bus, not a dump truck |
 | Skills | Pre-trip, basic control, and the road | Straight truck. No fifth wheel |
 
-Each knowledge test is **80%**, scored alone. A high General Knowledge score does not cover a failed Air Brakes test. The line is the [CDL passing score](/exams/cdl/guides/passing-score). Written practice is the [CDL general knowledge practice test](/exams/cdl/practice-test) and [Air Brakes](/exams/cdl/air-brakes). The walkaround is the [pre-trip inspection checklist](/exams/cdl/guides/pre-trip). Class A’s extra written test is [Combination Vehicles](/exams/cdl/combination-vehicles).
+Each knowledge test is **80%**, scored alone. A high General Knowledge score does not cover a failed Air Brakes test. The line is the [CDL passing score](/exams/cdl/guides/passing-score). [How many questions can you miss on the CDL permit test](/exams/cdl/guides/passing-score): 10 of 50 on General Knowledge, 5 of 25 on Air Brakes, and 4 of 20 on Combination. Written practice is the [CDL general knowledge practice test](/exams/cdl/practice-test) and [Air Brakes](/exams/cdl/air-brakes). The walkaround is the [pre-trip inspection checklist](/exams/cdl/guides/pre-trip). Class A’s extra written test is [Combination Vehicles](/exams/cdl/combination-vehicles).
 
 ## How to get a Class B CDL
 
@@ -474,13 +474,87 @@ CertReady does not issue permits. Only your state DMV / DPS / DHSMV / DDS does.`
   },
   {
     slug: "passing-score",
-    title: "What Percentage to Pass CDL Permit Test",
-    seoTitle: "What Percentage to Pass CDL Permit Test? 80% (Miss 10)",
+    title: "How Many Questions Can You Miss on the CDL Permit Test",
+    seoTitle: "How Many Questions Can You Miss on the CDL Permit Test? 10",
     seoDescription:
-      "80%. You can miss 10 of 50. What percentage to pass CDL permit test is 80% on each knowledge test. What is the passing score for CDL permit: 40 of 50.",
+      "10 of 50. How many questions can you miss on the CDL permit test is 10 on General Knowledge, 5 of 25 on Air Brakes, and 4 of 20 on Combination. What percentage to pass CDL permit test is 80%.",
     intro:
-      "What percentage to pass CDL permit test, and what is the passing score for CDL permit, are the same number: 80% on each knowledge test, so you can miss 10 of 50.",
-    markdown: `## What percentage to pass CDL permit test
+      "How many questions can you miss on the CDL permit test: 10 of 50 on General Knowledge, because 40 correct is 80%. Air Brakes is 5 of 25. Combination is 4 of 20. What percentage to pass CDL permit test, and what is the passing score for CDL permit, are that same 80%.",
+    markdown: `## How many questions can you miss on the CDL permit test
+
+**10 of 50** on the usual General Knowledge test. That is 40 correct, which is 80%. Miss 11 and that test fails. The permit is not one booklet, so the miss limit changes with the test:
+
+| Test | Usual questions | You can miss | Still a pass |
+| --- | --- | --- | --- |
+| General Knowledge | 50 | **10** | 40 correct |
+| Air Brakes | 25 | **5** | 20 correct |
+| Combination Vehicles | 20 | **4** | 16 correct |
+| Hazmat (H) | 30 | **6** | 24 correct |
+| Tanker (N) | 20 | **4** | 16 correct |
+| Passenger (P) | 20 | **4** | 16 correct |
+
+Air Brakes is on the permit only if the truck has air brakes. Combination is on it only for Class A. A miss on one test does not borrow a correct answer from another. 45 of 50 on General Knowledge does not fix 19 of 25 on Air Brakes.
+
+[Illinois](https://www.ilsos.gov/departments/drivers/drivers-license/cdl/cdl.html) uses **30** General Knowledge questions, so 80% is 24 correct and you can miss **6**. [Pennsylvania](https://www.pa.gov/agencies/dmv/faqs/driver-licensing-faqs/commercial-drivers-license-faqs) lists **70** questions for Class A, so 80% is 56 correct and you can miss **14**. Illinois school bus is **90%**, not 80%. The percentage on the other knowledge tests stays 80%.
+
+## Outline CDL practice test topics and what passing scores are required
+
+**General Knowledge, Air Brakes, and Combination Vehicles, each at 80%.** On the usual counts you can miss **10 of 50**, **5 of 25**, and **4 of 20**.
+
+| Test | Topics the questions come from | Passing score |
+| --- | --- | --- |
+| General Knowledge | Class A / B / C, the inspection, seeing and space, speed and stopping, night and bad weather, mountains, cargo, hours of service, railroad crossings, alcohol | 40 of 50 |
+| Air Brakes | Dual air system, low-air warning, spring brakes, brake lag, the leakage test, ABS | 20 of 25 |
+| Combination | Coupling, glad hands, the trailer air supply, rollover and jackknife, off-tracking | 16 of 20 |
+| Hazmat | Placards, shipping papers, loading, driving and parking rules | 24 of 30 |
+| Tanker | Liquid surge, baffles, a high center of gravity | 16 of 20 |
+| Passenger | Railroad and drawbridge stops, evacuation, standees, baggage | 16 of 20 |
+
+Inside General Knowledge, the items that decide a 40 are concrete. Class A is a combination with a GCWR of 26,001 lb or more and a trailer of 10,001 lb or more. Scan **12 to 15 seconds** ahead. Under 40 mph, leave about one second of gap for every 10 feet of vehicle length, and add a second above 40 mph. Double the speed and braking distance is about four times as long. Check the load before you roll, again in the first **50 miles**, then every **3 hours or 150 miles**. Property-carrying hours of service are **11** hours of driving inside **14**, a **30**-minute break after **8** hours of driving, and the **60/7** or **70/8** on-duty cap. A required railroad stop is **15 to 50 feet** from the nearest rail. Alcohol on a CMV is **0.04%** BAC.
+
+The 60 psi warning, spring brakes, and the leakage rate are not in that list. They are the Air Brakes test. The fifth wheel and off-tracking are Combination, and only Class A sits it. The walkaround is the skills test, after you already hold the permit: [pre-trip inspection checklist](/exams/cdl/guides/pre-trip).
+
+Practice those written tests as the [CDL general knowledge practice test](/exams/cdl/practice-test). The permit set is the [CLP permit practice test](/exams/cdl/guides/cdl-permit).
+
+### Four questions on the miss limit
+
+**1. A state uses the usual 50-question General Knowledge test. You miss 11. Which statement is true?**
+
+- A. 11 misses still pass, because 80% allows a little rounding
+- B. The test fails. 40 correct is the line, so 10 misses is the last passing paper
+- C. The examiner averages this score with Air Brakes
+- D. 11 of 50 is 80%
+
+**Answer: B.** 40 of 50 is 80%. 39 of 50 is 78%, and that test fails. There is no rounding up from 39, and another test taken the same morning does not lend a point.
+
+**2. The Air Brakes knowledge test is 25 questions. How many can you miss and still pass?**
+
+- A. 10, the same as General Knowledge
+- B. 5
+- C. 7, because 72% is the federal line
+- D. None. Air Brakes is pass/fail with no misses allowed
+
+**Answer: B.** 80% of 25 is **20** correct, so you can miss **5**. The “miss 10” line belongs to a 50-question General Knowledge test. Using it on Air Brakes is how a 19 fails.
+
+**3. Illinois gives 30 General Knowledge questions at 80%. How many can you miss?**
+
+- A. 10
+- B. 6
+- C. 14, the Pennsylvania Class A figure
+- D. 3, because Illinois uses 90% on every knowledge test
+
+**Answer: B.** 80% of 30 is **24** correct, so you can miss **6**. The 90% line is the Illinois school bus test, not General Knowledge. Pennsylvania’s longer Class A list is a different count. Confirm the handout at the window.
+
+**4. You miss 10 on a 50-question General Knowledge test and miss 6 on a 25-question Air Brakes test. What can the state print from that visit?**
+
+- A. The permit, because the average of the two scores is above 80%
+- B. General Knowledge passes. Air Brakes fails, so you retake Air Brakes or accept an air-brake restriction. The 40 does not cover the 19
+- C. Both tests fail
+- D. A Class A CDL the same day, skills test included
+
+**Answer: B.** 40 of 50 passes General Knowledge. 19 of 25 fails Air Brakes. The scores are not averaged. A failed Air Brakes test does not erase the General Knowledge pass. It also does not, by itself, produce a license you can drive home that afternoon. The skills test is later.
+
+## What percentage to pass CDL permit test
 
 **80%. You can miss 10 of 50** on the usual General Knowledge test (40 correct). What is the passing score for CDL permit: 40 of 50 on General Knowledge, 20 of 25 on Air Brakes, and 16 of 20 on Combination. There is no second percentage called “permit.”
 
@@ -537,6 +611,16 @@ The written tests are not the [pre-trip inspection checklist](/exams/cdl/guides/
 
 Related: [CDL general knowledge practice test](/exams/cdl/practice-test) · [Class A vs Class B](/exams/cdl/guides/class-a-vs-class-b) · [CLP permit practice test](/exams/cdl/guides/cdl-permit) · [Texas](/exams/cdl/guides/texas) · [Ohio](/exams/cdl/guides/ohio)`,
     faq: [
+      {
+        question: "How many questions can you miss on the CDL permit test?",
+        answer:
+          "10 of 50 on the usual General Knowledge test, because 40 correct is 80%. Air Brakes is 5 of 25. Combination is 4 of 20. Miss 11 on a 50-question General Knowledge test and that test fails. Illinois General Knowledge is 30 questions, so you can miss 6.",
+      },
+      {
+        question: "Outline CDL practice test topics and what passing scores are required",
+        answer:
+          "General Knowledge, Air Brakes, and Combination Vehicles, each at 80%. On the usual counts you can miss 10 of 50, 5 of 25, and 4 of 20. Hazmat is 30 questions (miss 6). Tanker and passenger are 20 (miss 4). Illinois General Knowledge is 30 questions, so you can miss 6.",
+      },
       {
         question: "What percentage to pass CDL permit test?",
         answer:
@@ -1291,6 +1375,7 @@ Start with a 10-question mixed set. Drill a weak category. Sit the timed mock (5
 - [Class A CDL](/exams/cdl/guides/class-a-vs-class-b) — what it means (combination, GCWR 26,001 lb, trailer 10,001 lb or more), and how to get it
 - [CLP permit practice test](/exams/cdl/guides/cdl-permit) — the permit knowledge tests, usually 50 questions and 40 correct, not a second quiz
 - [Hazmat practice test](/exams/cdl/hazardous-materials) · [Air Brakes](/exams/cdl/air-brakes) · [Combination Vehicles](/exams/cdl/combination-vehicles)
+- [How many questions can you miss on the CDL permit test](/exams/cdl/guides/passing-score) — 10 of 50, 5 of 25, and 4 of 20
 - [Passing score (80%)](/exams/cdl/guides/passing-score)
 - [California](/exams/cdl/guides/california) · [Texas](/exams/cdl/guides/texas) · [Ohio](/exams/cdl/guides/ohio) · [Florida](/exams/cdl/guides/florida) · [Georgia](/exams/cdl/guides/georgia)
 - [Pre-trip inspection checklist](/exams/cdl/guides/pre-trip) — skills test, not this written bank

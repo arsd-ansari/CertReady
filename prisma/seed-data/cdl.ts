@@ -740,6 +740,58 @@ const questions: SeedQuestion[] = [
     "The skills test — pre-trip, basic control, and the road — uses a representative vehicle for that class. A Class A permit needs a combination. A straight truck does not turn a Class A CLP into a Class A license. A car or a simulator does not produce a CDL.",
     { tags: ["permit", "skills"], source: "fmcsa-cdl", sourceNote: "Skills test in a representative vehicle" },
   ),
+  q(
+    G,
+    "A state uses the usual 50-question General Knowledge test. You miss 11. Which statement is true?",
+    [
+      "11 misses still pass, because 80% allows a little rounding",
+      "The test fails. 40 correct is the line, so 10 misses is the last passing paper",
+      "The examiner averages this score with Air Brakes",
+      "11 of 50 is 80%",
+    ],
+    1,
+    "40 of 50 is 80%. 39 of 50 is 78%, and that test fails. There is no rounding up from 39, and another test taken the same morning does not lend a point.",
+    { difficulty: "EASY", tags: ["passing-score"], source: "fmcsa-cdl", sourceNote: "80% on each knowledge test" },
+  ),
+  q(
+    G,
+    "The Air Brakes knowledge test is 25 questions. How many can you miss and still pass?",
+    [
+      "10, the same as General Knowledge",
+      "5",
+      "7, because 72% is the federal line",
+      "None. Air Brakes is pass/fail with no misses allowed",
+    ],
+    1,
+    "80% of 25 is 20 correct, so you can miss 5. The miss-10 line belongs to a 50-question General Knowledge test. Using it on Air Brakes is how a 19 fails.",
+    { difficulty: "EASY", tags: ["passing-score", "air-brakes"], source: "fmcsa-cdl" },
+  ),
+  q(
+    G,
+    "Illinois gives 30 General Knowledge questions at 80%. How many can you miss?",
+    [
+      "10",
+      "6",
+      "14, the Pennsylvania Class A figure",
+      "3, because Illinois uses 90% on every knowledge test",
+    ],
+    1,
+    "80% of 30 is 24 correct, so you can miss 6. The 90% line is the Illinois school bus test, not General Knowledge. Pennsylvania lists a longer Class A set. Confirm the handout at the window.",
+    { difficulty: "MEDIUM", tags: ["passing-score"], source: "fmcsa-cdl", sourceNote: "Illinois 30-question General Knowledge at 80%" },
+  ),
+  q(
+    G,
+    "You miss 10 on a 50-question General Knowledge test and miss 6 on a 25-question Air Brakes test. What can the state print from that visit?",
+    [
+      "The permit, because the average of the two scores is above 80%",
+      "General Knowledge passes. Air Brakes fails, so you retake Air Brakes or accept an air-brake restriction. The 40 does not cover the 19",
+      "Both tests fail",
+      "A Class A CDL the same day, skills test included",
+    ],
+    1,
+    "40 of 50 passes General Knowledge. 19 of 25 fails Air Brakes. The scores are not averaged. A failed Air Brakes test does not erase the General Knowledge pass, and it does not produce a license you can drive home that afternoon. The skills test is later.",
+    { tags: ["passing-score"], source: "fmcsa-cdl", sourceNote: "Knowledge tests are scored separately at 80%" },
+  ),
 ];
 
 export const cdl: SeedExam = {

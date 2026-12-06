@@ -174,8 +174,8 @@ export default async function HomePage() {
           />
           <GuideLink
             href="/exams/cdl/guides/passing-score"
-            title="Passing score: 80%"
-            text="Each test is scored alone. 40 of 50 on General Knowledge. Fail Air Brakes and you get a restriction."
+            title="How many questions can you miss on the CDL permit test"
+            text="10 of 50 on General Knowledge. Air Brakes is 5 of 25. Combination is 4 of 20. Each test is scored alone."
           />
           <GuideLink
             href="/exams/cdl/guides/california"
