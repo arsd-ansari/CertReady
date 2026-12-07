@@ -250,7 +250,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [EPA 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section.
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [EPA 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test).
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -832,6 +832,11 @@ export const EPA_608_PRACTICE_FAQ = [
     answer:
       "An EPA 608 practice test Type 3 is the low-pressure section: 25 questions, and 18 correct passes it. Stay at or below 10 psig on a leak test, the rupture disc opens at 15 psig, and a major repair is evacuated to 25 mm Hg absolute. A score on this page does not print the card.",
   },
+  {
+    question: "608 certification practice test",
+    answer:
+      "A 608 certification practice test is a drill for the Section 608 card: 25 questions per section, and 18 correct passes. A Type II card is Core plus Type II, 50 questions, 18 of 25 on each. Universal is four sections, 100 questions. A score on this page does not print the card.",
+  },
 ];
 
 export const EPA_608_PRACTICE_COPY = `## EPA 608 practice test
@@ -930,6 +935,61 @@ Three numbers decide most of the section. A leak test stays at or below **10 psi
 - D. No category, because Type III machines are exempt
 
 **Answer: C.** A chiller that cools a building is **comfort cooling**. Fifty pounds of 400 is **12.5%**, over the **10%** annual rate, and the charge is over **50 lb**, so the leak has to be repaired. The name “chiller” does not make it industrial process refrigeration. Type III is the certification type, not the leak category.
+
+## 608 certification practice test
+
+A **608 certification practice test** is a drill for the Section 608 card. It is not the card. Each section on the proctored exam is **25** questions, and **18 correct** passes that section. You can miss **7**. **17 of 25** fails it, even when every other section was perfect.
+
+The sitting depends on the card you book:
+
+| Card | Sections you sit | Scored questions | Pass |
+| --- | --- | --- | --- |
+| Type I | Core + Type I | 50 | 18 of 25 on each |
+| Type II | Core + Type II | 50 | 18 of 25 on each |
+| Type III | Core + Type III | 50 | 18 of 25 on each |
+| Universal | Core + Type I + Type II + Type III | 100 | 18 of 25 on each |
+
+There is no “18 of 50,” and the morning is not averaged. A **608 epa certification practice test** and an **epa 608 certification practice test** are this same drill. Core, Type II, Type III, and Universal are closed book and proctored. Some organizations still offer a Type I-only exam that is open book. A score on this page does not print the card and does not let you buy refrigerant. An EPA-approved organization prints the card. EPA does not, and CertReady does not.
+
+The line on test day is the [EPA 608 passing score](/exams/epa-608/guides/passing-score). The employment default is [universal 608](/exams/epa-608/guides/universal). Who the Clean Air Act puts the duty on is [EPA Section 608](/exams/epa-608/guides/who-needs-certification). Start ten Core questions at [practice by section](/practice/epa-608/run?mode=CATEGORY&category=core&count=10).
+
+### Four 608 certification practice questions
+
+**1. A shop tells you to take a 608 certification practice test before you book. What is that drill for?**
+
+- A. Section 609, the motor-vehicle air-conditioning exam
+- B. The proctored Section 608 exam: 25 questions a section, 18 correct to pass
+- C. A state contractor license that replaces the refrigerant card
+- D. A website score that prints the card the same day
+
+**Answer: B.** The practice set copies the shape of the sitting: **25** questions and **18** correct on each section. It does not print the card. Section 609 is cars and trucks. A state license is a separate credential.
+
+**2. You want only the Type II card. How is that sitting scored?**
+
+- A. 18 correct out of 50, averaged across Core and Type II
+- B. 50 questions, with 18 of 25 on Core and 18 of 25 on Type II
+- C. 100 questions, because every card includes all three types
+- D. One 25-question Type II booklet, and Core is optional
+
+**Answer: B.** Type II is Core plus Type II: **50** questions and two separate bars. **18 of 50** is not the rule. Universal is the **100**-question sitting. Core is not optional.
+
+**3. Which sittings should you study as closed book?**
+
+- A. Only Universal. Type II is open book
+- B. Core, Type II, Type III, and Universal. Some organizations still offer Type I open book
+- C. None. Section 608 is open book at every organization
+- D. Type III only, because chillers are the hard section
+
+**Answer: B.** Plan on a closed book and a proctor for Core, Type II, Type III, and Universal. A Type I-only path is the one some organizations still offer open book. Confirm that with the organization that will print the card, and study as if the book stays shut.
+
+**4. You score 22 of 25 on every section of this practice test. Can you buy refrigerant for a split system tomorrow?**
+
+- A. Yes. 22 of 25 is above 18, so the practice score is the card
+- B. No. You still sit the proctored exam and receive a Type II or Universal card from an EPA-approved organization
+- C. Yes, if the practice was timed
+- D. No, because a split system is Section 609
+
+**Answer: B.** A practice score does not print the card and does not lift the sales restriction. A split system is Type II, or Universal, not Section 609. Book the organization that will proctor you. The pass line on that sitting is still **18 of 25** on each section: [EPA 608 passing score](/exams/epa-608/guides/passing-score).
 
 ## EPA 608 certification
 

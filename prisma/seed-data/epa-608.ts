@@ -866,6 +866,58 @@ const questions: SeedQuestion[] = [
     "A chiller that cools a building is comfort cooling. Fifty pounds of 400 is 12.5%, over the 10% annual rate, and the charge is over 50 lb, so the leak has to be repaired. The name chiller does not make it industrial process refrigeration. Type III is the certification type, not the leak category.",
     { tags: ["leak-repair"], source: "epa-leak-repair" },
   ),
+  q(
+    C,
+    "A shop tells you to take a 608 certification practice test before you book. What is that drill for?",
+    [
+      "Section 609, the motor-vehicle air-conditioning exam",
+      "The proctored Section 608 exam: 25 questions a section, 18 correct to pass",
+      "A state contractor license that replaces the refrigerant card",
+      "A website score that prints the card the same day",
+    ],
+    1,
+    "A 608 certification practice test copies the shape of the Section 608 sitting: 25 questions and 18 correct on each section. It does not print the card. Section 609 is cars and trucks. A state license is a separate credential. An EPA-approved organization prints the card.",
+    { difficulty: "EASY", tags: ["certification", "scoring"], source: "epa-608-overview" },
+  ),
+  q(
+    C,
+    "You want only the Type II card. How is that sitting scored?",
+    [
+      "18 correct out of 50, averaged across Core and Type II",
+      "50 questions, with 18 of 25 on Core and 18 of 25 on Type II",
+      "100 questions, because every card includes all three types",
+      "One 25-question Type II booklet, and Core is optional",
+    ],
+    1,
+    "Type II is Core plus Type II: 50 questions and two separate bars. 18 of 50 is not the rule. Universal is the 100-question sitting, Core plus all three types. Core is not optional on a Type II card.",
+    { difficulty: "EASY", tags: ["certification", "scoring"], source: "40-cfr-82-f" },
+  ),
+  q(
+    C,
+    "Which sittings should you study as closed book?",
+    [
+      "Only Universal. Type II is open book",
+      "Core, Type II, Type III, and Universal. Some organizations still offer Type I open book",
+      "None. Section 608 is open book at every organization",
+      "Type III only, because chillers are the hard section",
+    ],
+    1,
+    "Plan on a closed book and a proctor for Core, Type II, Type III, and Universal. A Type I-only path is the one some organizations still offer open book. Confirm that with the organization that will print the card.",
+    { difficulty: "EASY", tags: ["certification"], source: "epa-608-overview" },
+  ),
+  q(
+    C,
+    "You score 22 of 25 on every section of this practice test. Can you buy refrigerant for a split system tomorrow?",
+    [
+      "Yes. 22 of 25 is above 18, so the practice score is the card",
+      "No. You still sit the proctored exam and receive a Type II or Universal card from an EPA-approved organization",
+      "Yes, if the practice was timed",
+      "No, because a split system is Section 609",
+    ],
+    1,
+    "A practice score does not print the card and does not lift the sales restriction. A split system is Type II, or Universal, not Section 609. The proctored pass line is still 18 of 25 on each section.",
+    { difficulty: "EASY", tags: ["certification", "sales-restriction"], source: "epa-608-overview" },
+  ),
 ];
 
 export const epa608: SeedExam = {
