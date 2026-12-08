@@ -918,6 +918,58 @@ const questions: SeedQuestion[] = [
     "A practice score does not print the card and does not lift the sales restriction. A split system is Type II, or Universal, not Section 609. The proctored pass line is still 18 of 25 on each section.",
     { difficulty: "EASY", tags: ["certification", "sales-restriction"], source: "epa-608-overview" },
   ),
+  q(
+    C,
+    "A supply house will not release a 25 lb cylinder of R-410A for a split system until you show epa 608 certification. Which card covers that sale?",
+    [
+      "Section 609, because some vehicles also use R-410A",
+      "Core plus Type II, or Universal. Type I does not cover a field-charged split",
+      "Any 608 card, including Type III only",
+      "A passing score on this practice page",
+    ],
+    1,
+    "A field-charged split is Type II. Universal includes Type II. Type I is a factory-sealed appliance with 5 lb or less. Type III is a low-pressure chiller. Section 609 does not let you buy refrigerant for stationary equipment. A practice score does not lift the sales restriction.",
+    { difficulty: "EASY", tags: ["certification", "sales-restriction"], source: "epa-608-overview" },
+  ),
+  q(
+    C,
+    "Your epa 608 certification is Core and Type I. A lead asks you to recover a field-charged rooftop on that card. What is wrong?",
+    [
+      "Nothing. Type I covers every stationary system under 50 lb",
+      "A field-charged rooftop is Type II. Type I is factory-sealed equipment with 5 lb or less",
+      "Rooftops are Type III because they sit outside",
+      "Rooftops are Section 609",
+    ],
+    1,
+    "Type I stops at factory-sealed small appliances. A rooftop charged in the field is Type II even when the charge is small. Sitting outdoors does not make it a chiller, and it is not motor-vehicle air conditioning.",
+    { difficulty: "EASY", tags: ["certification", "type-ii"], source: "40-cfr-82-f" },
+  ),
+  q(
+    C,
+    "The card in your wallet is dated 2014. A new employer says epa 608 certification expires every five years. What is true?",
+    [
+      "The card expired in 2019 and the sitting has to be retaken",
+      "The card does not expire. A lost-card replacement comes from the organization that tested you, not from EPA",
+      "EPA mails a renewal card every five years",
+      "The card is valid only in the state where you sat the exam",
+    ],
+    1,
+    "Section 608 certification does not expire, and it is valid in every state. EPA does not reissue it. The organization that proctored the exam replaces a lost card.",
+    { difficulty: "EASY", tags: ["certification"], source: "epa-608-overview" },
+  ),
+  q(
+    C,
+    "A helper with no card is told to recover refrigerant from a charged window unit while the certified tech is at the parts house. Does epa 608 certification allow that?",
+    [
+      "Yes, if the helper watched the tech do it yesterday",
+      "No. The helper may do that work only while a certified technician closely and continually supervises it",
+      "Yes, because a window unit is under 5 lb and needs no card",
+      "Yes, if the recovery cylinder is already on site",
+    ],
+    1,
+    "Opening a charged system requires the card, or close and continual supervision by someone who holds it. A charge under 5 lb decides Type I versus Type II. It does not cancel the requirement. An empty room is not supervision.",
+    { difficulty: "EASY", tags: ["certification"], source: "40-cfr-82-f" },
+  ),
 ];
 
 export const epa608: SeedExam = {

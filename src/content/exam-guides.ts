@@ -41,7 +41,7 @@ Pressure class is a number at 104°F, from [40 CFR 82.152](https://www.ecfr.gov/
 - **Passenger-car A/C** → Section 609, not Type II.
 - **A bus that uses R-22** → Type II. EPA treats that as high-pressure equipment, not as passenger-car A/C.
 
-The card that adds Type I and Type III on top of this appliance is [universal 608](/exams/epa-608/guides/universal). Practice the section itself on the [Type II practice test](/exams/epa-608/type-2). The four-section drill is the [EPA 608 practice test](/exams/epa-608/practice-test). [EPA 608 certification](/exams/epa-608/practice-test) is the card that drill is for. [Which one of the following requires HVAC technicians to have certification in working with refrigerants](/exams/epa-608/guides/who-needs-certification) is the Clean Air Act.
+The card that adds Type I and Type III on top of this appliance is [universal 608](/exams/epa-608/guides/universal). Practice the section itself on the [Type II practice test](/exams/epa-608/type-2). The four-section drill is the [EPA 608 practice test](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card that drill is for. [Which one of the following requires HVAC technicians to have certification in working with refrigerants](/exams/epa-608/guides/who-needs-certification) is the Clean Air Act.
 
 ## The short answer
 
@@ -250,7 +250,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [EPA 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test).
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test).
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -327,7 +327,7 @@ An apprentice may do that work only while a certified technician closely and con
 
 It is not a public 608 certification lookup. The organization that tested you replaces a lost card. EPA does not, and CertReady does not. The card does not expire. It does not cover motor-vehicle air conditioning, which is Section 609. It does not replace a state contractor license.
 
-Most shops want [EPA universal certification](/exams/epa-608/guides/universal) (Core plus every type). Which single type matches the equipment is [Type I vs Type II vs Type III](/exams/epa-608/guides/type-1-vs-type-2). Each section is [18 of 25](/exams/epa-608/guides/passing-score). Practice for the proctored exam is the [EPA 608 certification practice test](/exams/epa-608/practice-test). Many techs sit the real exam [online with a live proctor](/exams/epa-608/guides/certification-online).
+Most shops want [EPA universal certification](/exams/epa-608/guides/universal) (Core plus every type). Which single type matches the equipment is [Type I vs Type II vs Type III](/exams/epa-608/guides/type-1-vs-type-2). Each section is [18 of 25](/exams/epa-608/guides/passing-score). Practice for [epa 608 certification](/exams/epa-608/practice-test) is 25 questions a section and 18 correct. A score on that page does not print the card. Practice for the proctored exam is the [EPA 608 certification practice test](/exams/epa-608/practice-test). Many techs sit the real exam [online with a live proctor](/exams/epa-608/guides/certification-online).
 
 ## What EPA Section 608 requires
 
@@ -507,7 +507,7 @@ CertReady is independent practice material. We are not affiliated with EPA or an
         "608 universal certification — also called universal EPA certification, EPA 608 universal certification, or HVAC EPA universal certification — is not a fifth exam. The test is 100 questions, with a separate 72% bar on Core and on each type.",
       markdown: `## What is universal EPA certification?
 
-**608 universal certification** is the same card as **universal EPA certification**, **EPA universal certification**, and **EPA 608 universal certification**: Section 608 **Core + Type I + Type II + Type III**. Shops also call it **608 universal**, a **universal technician certification**, **universal HVAC certification**, or **HVAC EPA universal certification**. There is no fifth booklet.
+**608 universal certification** is the same card as **universal EPA certification**, **EPA universal certification**, and **EPA 608 universal certification**: Section 608 **Core + Type I + Type II + Type III**. Shops also call it **608 universal**, a **universal technician certification**, **universal HVAC certification**, or **HVAC EPA universal certification**. There is no fifth booklet. Practice for that card is [epa 608 certification](/exams/epa-608/practice-test): 25 questions a section, 18 correct. A score on that page does not print the card.
 
 You are certified to service:
 
@@ -818,6 +818,11 @@ export const EPA_608_PRACTICE_FAQ = [
       "EPA 608 certification is the Section 608 card: Core plus each type you pass, every section at 18 of 25. Universal is Core plus Type I, Type II, and Type III. The card does not expire, and this practice test does not print it.",
   },
   {
+    question: "epa 608 certification",
+    answer:
+      "epa 608 certification is the Section 608 card an EPA-approved organization prints: Core plus each type you pass, 18 of 25 on every section. Universal is four sections, 100 questions. The card does not expire. A score on this page does not print it.",
+  },
+  {
     question: "How many questions are on each EPA 608 section?",
     answer:
       "25 multiple-choice questions. 18 correct is the pass. 17 fails that section even if another section was perfect. Universal is four separate scores, not an average.",
@@ -991,9 +996,9 @@ The line on test day is the [EPA 608 passing score](/exams/epa-608/guides/passin
 
 **Answer: B.** A practice score does not print the card and does not lift the sales restriction. A split system is Type II, or Universal, not Section 609. Book the organization that will proctor you. The pass line on that sitting is still **18 of 25** on each section: [EPA 608 passing score](/exams/epa-608/guides/passing-score).
 
-## EPA 608 certification
+## epa 608 certification
 
-**EPA 608 certification** is the Section 608 card. It is what you need before you maintain, service, repair, or dispose of stationary air-conditioning or refrigeration equipment that could release refrigerant, and before you buy most regulated refrigerants. An EPA-approved organization gives the exam and prints the card. EPA does not sit you, and CertReady does not print the card either.
+**epa 608 certification** is the Section 608 card an EPA-approved organization prints. It is Core plus each type you pass, **18 of 25** on every section. Universal is Core plus Type I, Type II, and Type III: **100** questions, four separate scores. The card does not expire. A score on this page does not print it, and it does not let you buy refrigerant.
 
 | Card | What you passed | Questions on that sitting |
 | --- | --- | --- |
@@ -1002,9 +1007,45 @@ The line on test day is the [EPA 608 passing score](/exams/epa-608/guides/passin
 | Type III | Core + Type III | 50 |
 | Universal | Core + Type I + Type II + Type III | 100 |
 
-Each of those sections is still 25 questions and still **18 correct**. The card does not expire. Motor-vehicle air conditioning is Section 609, a different exam. Who the Clean Air Act puts the duty on, and what the card lets you buy, is [EPA Section 608 certification](/exams/epa-608/guides/who-needs-certification). The employment default is [universal 608](/exams/epa-608/guides/universal).
+You need that card before you maintain, service, repair, or dispose of stationary air-conditioning or refrigeration equipment that could release refrigerant, and before you buy most regulated refrigerants. EPA does not sit you. CertReady does not print the card. Motor-vehicle air conditioning is Section 609, a different exam. Who the Clean Air Act puts the duty on is [EPA Section 608](/exams/epa-608/guides/who-needs-certification). The employment default is [universal 608](/exams/epa-608/guides/universal). Many techs sit the proctored exam [online with a live proctor](/exams/epa-608/guides/certification-online). Closed book still applies to Core, Type II, Type III, and Universal.
 
-This page is the practice for that card. Book the proctored exam with the organization that will print it. Many techs sit it [online with a live proctor](/exams/epa-608/guides/certification-online). Closed book still applies to Core, Type II, Type III, and Universal.
+### Four epa 608 certification questions
+
+**1. A supply house will not release a 25 lb cylinder of R-410A for a split system until you show epa 608 certification. Which card covers that sale?**
+
+- A. Section 609, because some vehicles also use R-410A
+- B. Core plus Type II, or Universal. Type I does not cover a field-charged split
+- C. Any 608 card, including Type III only
+- D. A passing score on this practice page
+
+**Answer: B.** A field-charged split is Type II. Universal includes Type II. Type I is a factory-sealed appliance with **5 lb or less**. Type III is a low-pressure chiller. Section 609 does not let you buy refrigerant for stationary equipment. A practice score does not lift the sales restriction.
+
+**2. Your epa 608 certification is Core and Type I. A lead asks you to recover a field-charged rooftop on that card. What is wrong?**
+
+- A. Nothing. Type I covers every stationary system under 50 lb
+- B. A field-charged rooftop is Type II. Type I is factory-sealed equipment with 5 lb or less
+- C. Rooftops are Type III because they sit outside
+- D. Rooftops are Section 609
+
+**Answer: B.** Type I stops at factory-sealed small appliances. A rooftop charged in the field is Type II even when the charge is small. Sitting outdoors does not make it a chiller, and it is not motor-vehicle air conditioning.
+
+**3. The card in your wallet is dated 2014. A new employer says epa 608 certification expires every five years. What is true?**
+
+- A. The card expired in 2019 and the sitting has to be retaken
+- B. The card does not expire. A lost-card replacement comes from the organization that tested you, not from EPA
+- C. EPA mails a renewal card every five years
+- D. The card is valid only in the state where you sat the exam
+
+**Answer: B.** Section 608 certification does not expire, and it is valid in every state. EPA does not reissue it. The organization that proctored the exam replaces a lost card.
+
+**4. A helper with no card is told to recover refrigerant from a charged window unit while the certified tech is at the parts house. Does epa 608 certification allow that?**
+
+- A. Yes, if the helper watched the tech do it yesterday
+- B. No. The helper may do that work only while a certified technician closely and continually supervises it
+- C. Yes, because a window unit is under 5 lb and needs no card
+- D. Yes, if the recovery cylinder is already on site
+
+**Answer: B.** Opening a charged system requires the card, or close and continual supervision by someone who holds it. The charge being under **5 lb** decides Type I versus Type II. It does not cancel the requirement. An empty room is not supervision.
 
 ## Is there a free EPA 608 practice test PDF?
 

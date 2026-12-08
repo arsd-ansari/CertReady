@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: PageProps<"/exams/[slug]/prac
     description: isCdl
       ? "A CDL general knowledge practice test is usually 50 questions, and 40 correct passes, so you can miss 10. Free original questions. The scored test is at your state office."
       : isEpa
-        ? "EPA 608 practice test: 25 questions a section, 18 correct to pass. EPA 608 certification is Core plus each type, scored separately. Free original questions with answers."
+        ? "EPA 608 practice test: 25 questions a section, 18 correct to pass. epa 608 certification is Core plus each type, 18 of 25 on every section. A score here does not print the card."
         : `Take a free ${exam.title} practice test online. ${exam._count.questions} original questions with detailed explanations, timed mock exams and topic scores.`,
   });
 }
@@ -81,7 +81,7 @@ export default async function PracticeTestPage({ params }: PageProps<"/exams/[sl
       }
       intro={
         isEpa
-          ? "An EPA 608 practice test is 25 questions per section, and 18 correct is the pass. EPA 608 certification is that card — Core plus each type you sit — and a score on this page does not print it."
+          ? "An EPA 608 practice test is 25 questions per section, and 18 correct is the pass. epa 608 certification is that card: Core plus each type you sit, 18 of 25 on every section. A score on this page does not print it."
           : isCdl
             ? "A CDL general knowledge practice test is usually 50 questions, and 40 correct is the pass, so you can miss 10. Air Brakes and Combination are separate tests on this page. A score here does not print a CDL."
             : `${exam._count.questions} original practice questions across ${exam.categories.length} sections. ${exam.freeQuestionCount} are free, no account needed.`
