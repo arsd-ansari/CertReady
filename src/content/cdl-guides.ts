@@ -474,13 +474,63 @@ CertReady does not issue permits. Only your state DMV / DPS / DHSMV / DDS does.`
   },
   {
     slug: "passing-score",
-    title: "How Many Questions Can You Miss on the CDL Permit Test",
-    seoTitle: "How Many Questions Can You Miss on the CDL Permit Test? 10",
+    title: "What Score Do You Need to Pass CDL Permit Test",
+    seoTitle: "What Score Do You Need to Pass CDL Permit Test? 80%",
     seoDescription:
-      "10 of 50. How many questions can you miss on the CDL permit test is 10 on General Knowledge, 5 of 25 on Air Brakes, and 4 of 20 on Combination. What percentage to pass CDL permit test is 80%.",
+      "80%. What score do you need to pass CDL permit test is 40 of 50 on General Knowledge, so you can miss 10. Air Brakes is 20 of 25. Combination is 16 of 20.",
     intro:
-      "How many questions can you miss on the CDL permit test: 10 of 50 on General Knowledge, because 40 correct is 80%. Air Brakes is 5 of 25. Combination is 4 of 20. What percentage to pass CDL permit test, and what is the passing score for CDL permit, are that same 80%.",
-    markdown: `## How many questions can you miss on the CDL permit test
+      "What score do you need to pass CDL permit test: 80% on each knowledge test. That is 40 of 50 on General Knowledge, so you can miss 10. Air Brakes is 20 of 25. Combination is 16 of 20.",
+    markdown: `## what score do you need to pass cdl permit test
+
+**80%** on each knowledge test, scored alone. What score do you need to pass cdl permit test is **40 of 50** on the usual General Knowledge test, so you can miss **10**. Air Brakes is **20 of 25**. Combination Vehicles is **16 of 20**. **39 of 50** is 78%, and that test fails. A high score on one test does not cover a fail on another. A score on this page does not print the permit.
+
+| Test | Score you need | You can miss |
+| --- | --- | --- |
+| General Knowledge | **40 of 50** | 10 |
+| Air Brakes | **20 of 25** | 5 |
+| Combination Vehicles | **16 of 20** | 4 |
+
+[Illinois](https://www.ilsos.gov/departments/drivers/drivers-license/cdl/cdl.html) General Knowledge is **30** questions, so the score you need is **24**. [Pennsylvania](https://www.pa.gov/agencies/dmv/faqs/driver-licensing-faqs/commercial-drivers-license-faqs) lists **70** for Class A, so the score you need is **56**. Illinois school bus is **90%**, not 80%. The written practice is the [CDL general knowledge practice test](/exams/cdl/practice-test). How many you can miss on those same tests is the next section.
+
+### Four questions on the score you need
+
+**1. What score do you need to pass the usual 50-question CDL General Knowledge test?**
+
+- A. 35 correct, which is 70%
+- B. 40 correct, which is 80%
+- C. 45 correct, which is 90%
+- D. 50 correct. Any miss fails the test
+
+**Answer: B.** 40 of 50 is 80%. 35 is 70%, and that is short. States do not require a perfect paper, and they do not round 39 up to a pass.
+
+**2. You score 39 of 50 on General Knowledge. Is that the score you need to pass the CDL permit test?**
+
+- A. Yes. 39 rounds up to 80%
+- B. No. 39 is 78%. The score you need is 40 of 50
+- C. Yes, if Air Brakes was a perfect 25
+- D. Yes, because the line used by most states is 70%
+
+**Answer: B.** 39 divided by 50 is 78%. The line is 40. A perfect Air Brakes paper does not lend the missing point, and 70% is not the knowledge-test line.
+
+**3. What score do you need on Combination Vehicles for a Class A permit?**
+
+- A. 10 of 20, because Class A uses a lower line
+- B. 16 of 20, which is 80%
+- C. 18 of 25, the same count as an EPA section
+- D. An average of 80% with General Knowledge
+
+**Answer: B.** Combination is its own test. 16 of 20 is 80%. The scores are not averaged, and a strong General Knowledge result does not cover a 15.
+
+**4. A friend says the score you need on the skills test is the same 80% as the written permit tests. What is true?**
+
+- A. The pre-trip, basic control, and road test are scored on the state's score sheet, not as 80% of written items
+- B. 40 of 50 cones is a pass
+- C. One overall 80% covers a failed pre-trip
+- D. The skills test is another 50-question booklet
+
+**Answer: A.** The 80% line is the knowledge tests. The skills test uses the state's score sheet after you already hold the permit. A practice score on this site does not print either one. The walkaround is the [pre-trip inspection checklist](/exams/cdl/guides/pre-trip).
+
+## How many questions can you miss on the CDL permit test
 
 **10 of 50** on the usual General Knowledge test. That is 40 correct, which is 80%. Miss 11 and that test fails. The permit is not one booklet, so the miss limit changes with the test:
 
@@ -611,6 +661,11 @@ The written tests are not the [pre-trip inspection checklist](/exams/cdl/guides/
 
 Related: [CDL general knowledge practice test](/exams/cdl/practice-test) · [Class A vs Class B](/exams/cdl/guides/class-a-vs-class-b) · [CLP permit practice test](/exams/cdl/guides/cdl-permit) · [Texas](/exams/cdl/guides/texas) · [Ohio](/exams/cdl/guides/ohio)`,
     faq: [
+      {
+        question: "what score do you need to pass cdl permit test",
+        answer:
+          "80% on each knowledge test, scored alone. On the usual 50-question General Knowledge test that is 40 correct, so you can miss 10. Air Brakes is 20 of 25. Combination is 16 of 20. 39 of 50 fails that test. A score on this page does not print the permit.",
+      },
       {
         question: "How many questions can you miss on the CDL permit test?",
         answer:

@@ -792,6 +792,58 @@ const questions: SeedQuestion[] = [
     "40 of 50 passes General Knowledge. 19 of 25 fails Air Brakes. The scores are not averaged. A failed Air Brakes test does not erase the General Knowledge pass, and it does not produce a license you can drive home that afternoon. The skills test is later.",
     { tags: ["passing-score"], source: "fmcsa-cdl", sourceNote: "Knowledge tests are scored separately at 80%" },
   ),
+  q(
+    G,
+    "What score do you need to pass the usual 50-question CDL General Knowledge test?",
+    [
+      "35 correct, which is 70%",
+      "40 correct, which is 80%",
+      "45 correct, which is 90%",
+      "50 correct. Any miss fails the test",
+    ],
+    1,
+    "40 of 50 is 80%. 35 is 70%, and that is short. States do not require a perfect paper, and they do not round 39 up to a pass.",
+    { difficulty: "EASY", tags: ["passing-score"], source: "fmcsa-cdl", sourceNote: "80% on each knowledge test" },
+  ),
+  q(
+    G,
+    "You score 39 of 50 on General Knowledge. Is that the score you need to pass the CDL permit test?",
+    [
+      "Yes. 39 rounds up to 80%",
+      "No. 39 is 78%. The score you need is 40 of 50",
+      "Yes, if Air Brakes was a perfect 25",
+      "Yes, because the line used by most states is 70%",
+    ],
+    1,
+    "39 divided by 50 is 78%. The line is 40. A perfect Air Brakes paper does not lend the missing point, and 70% is not the knowledge-test line.",
+    { difficulty: "EASY", tags: ["passing-score"], source: "fmcsa-cdl", sourceNote: "80% is 40 of 50; 39 fails" },
+  ),
+  q(
+    G,
+    "What score do you need on Combination Vehicles for a Class A permit?",
+    [
+      "10 of 20, because Class A uses a lower line",
+      "16 of 20, which is 80%",
+      "18 of 25, the same count as an EPA section",
+      "An average of 80% with General Knowledge",
+    ],
+    1,
+    "Combination is its own test. 16 of 20 is 80%. The scores are not averaged, and a strong General Knowledge result does not cover a 15.",
+    { difficulty: "EASY", tags: ["passing-score", "combination"], source: "fmcsa-cdl", sourceNote: "Combination is 80%, scored alone" },
+  ),
+  q(
+    G,
+    "A friend says the score you need on the skills test is the same 80% as the written permit tests. What is true?",
+    [
+      "The pre-trip, basic control, and road test are scored on the state's score sheet, not as 80% of written items",
+      "40 of 50 cones is a pass",
+      "One overall 80% covers a failed pre-trip",
+      "The skills test is another 50-question booklet",
+    ],
+    0,
+    "The 80% line is the knowledge tests. The skills test uses the state's score sheet after you already hold the permit. A practice score does not print either one.",
+    { difficulty: "MEDIUM", tags: ["passing-score", "skills"], source: "fmcsa-cdl", sourceNote: "Knowledge tests are 80%; skills use a score sheet" },
+  ),
 ];
 
 export const cdl: SeedExam = {

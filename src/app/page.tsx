@@ -184,8 +184,8 @@ export default async function HomePage() {
           />
           <GuideLink
             href="/exams/cdl/guides/passing-score"
-            title="How many questions can you miss on the CDL permit test"
-            text="10 of 50 on General Knowledge. Air Brakes is 5 of 25. Combination is 4 of 20. Each test is scored alone."
+            title="what score do you need to pass cdl permit test"
+            text="80% on each knowledge test. 40 of 50 on General Knowledge, so you can miss 10. Air Brakes is 20 of 25."
           />
           <GuideLink
             href="/exams/cdl/guides/california"
