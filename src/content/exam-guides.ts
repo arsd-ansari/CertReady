@@ -10,13 +10,73 @@ export const EXAM_GUIDES: Record<string, ExamGuide[]> = {
   "epa-608": [
     {
       slug: "type-1-vs-type-2",
-      title: "What Is the Definition of a Type II Appliance?",
-      seoTitle: "What Is the Definition of a Type II Appliance? High-Pressure",
+      title: "Generally, Chillers Belong to Which EPA Leak Repair Category?",
+      seoTitle: "Generally, Chillers Belong to Which EPA Leak Repair Category?",
       seoDescription:
-        "A medium-, high-, or very-high-pressure appliance, not a small appliance and not car A/C. What is the definition of a Type II appliance: splits, rooftops, walk-ins, and racks. Five pounds or less and factory-sealed is Type I.",
+        "Comfort cooling, at 10%, when the chiller cools a building and the charge is 50 lb or more. A manufacturing chiller is industrial process refrigeration at 30%.",
       intro:
-        "What is the definition of a Type II appliance: a medium-, high-, or very-high-pressure appliance that is not a small appliance and not motor-vehicle air conditioning.",
-      markdown: `## What is the definition of a Type II appliance?
+        "Generally, chillers belong to which EPA leak repair category: comfort cooling, at 10%, when the machine cools a building and the charge is 50 lb or more. A chiller on a manufacturing line is industrial process refrigeration at 30%.",
+      markdown: `## Generally, chillers belong to which EPA leak repair category?
+
+**Comfort cooling, at 10%**, when the chiller cools a building. The annual leak-rate rule in [40 CFR 82.157](https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.157) starts once the full charge is **50 lb or more**. A chiller built into a manufacturing line is **industrial process refrigeration, at 30%**. The word “chiller” does not pick the category. The use does.
+
+| Use | Annual leak rate | A chiller that fits |
+| --- | --- | --- |
+| Comfort cooling | **10%** | Cools a building, an office, or other occupied space |
+| Commercial refrigeration | **20%** | A supermarket rack, not a building chiller |
+| Industrial process refrigeration | **30%** | Part of a manufacturing line |
+
+The rate is refrigerant added over the past 12 months, divided by the full charge. Over the rate, the owner repairs, mothballs, or retires the appliance. The usual repair clock is **30 days**. Under 50 lb, this table does not apply.
+
+Work three machines before you mark the four-choice item:
+
+- **600 lb** centrifugal chiller, office building, **48 lb** added in a year. 48 / 600 is **8%**. Comfort cooling allows **10%**. The leak-rate trigger is not met. You still may not vent.
+- Same **600 lb** office chiller, **90 lb** added. 90 / 600 is **15%**. That is over **10%**, and the charge is over **50 lb**, so the leak has to be repaired.
+- **500 lb** chiller on a plastics line, **100 lb** added. 100 / 500 is **20%**. The use is industrial process refrigeration. **20%** is under the **30%** line, so that trigger is not met. The same 20% on a building chiller would be over the comfort-cooling line.
+
+Low-pressure chillers are still **Type III** equipment. Type III is the certification type. Comfort cooling is the leak category. A Type II card does not become a Type III card because the leak rate was 10%, and a Type III chiller does not skip the leak-rate rule because it runs in a vacuum.
+
+What is the definition of a Type II appliance is the next section: a medium-, high-, or very-high-pressure appliance that is not a small appliance and not car A/C. Practice the section on the [EPA 608 practice test](/exams/epa-608/practice-test). The pass line on that section is [18 of 25](/exams/epa-608/guides/passing-score).
+
+### Four questions on the chiller leak category
+
+**1. Generally, chillers belong to which EPA leak repair category?**
+
+- A. Industrial process refrigeration, because a chiller is industrial equipment
+- B. Comfort cooling, when the chiller cools a building
+- C. Commercial refrigeration, because the refrigerant was bought from a supply house
+- D. No category. Type III machines are exempt from leak rates
+
+**Answer: B.** A chiller that cools a building is **comfort cooling**. The annual rate is **10%** once the charge is **50 lb or more**. A chiller built into a manufacturing process is industrial process refrigeration at **30%**. Type III is which card you need. It is not the leak category.
+
+**2. A 600 lb centrifugal chiller cools an office. You add 90 lb over 12 months. What is required?**
+
+- A. Nothing. 15% is under the 20% commercial-refrigeration rate
+- B. Repair. 15% is over the 10% comfort-cooling rate, and the charge is over 50 lb
+- C. Repair only if the refrigerant is R-11
+- D. Retire it the same day. There is no repair clock
+
+**Answer: B.** 90 / 600 is **15%**. An office chiller is comfort cooling, so the line is **10%**. The charge clears **50 lb**. The usual repair clock is **30 days**, unless the owner mothballs or retires the appliance. The refrigerant does not change the category.
+
+**3. A 500 lb chiller is part of a plastics line. You add 100 lb in a year. Which category applies, and does the rate trigger repair?**
+
+- A. Comfort cooling at 10%, so 20% triggers repair
+- B. Industrial process refrigeration at 30%. 20% is under 30%, so the leak-rate trigger is not met
+- C. Commercial refrigeration at 20%, and 20% is exactly a fail
+- D. Type III machines have no leak-rate rule
+
+**Answer: B.** The machine is part of manufacturing, so the category is **industrial process refrigeration**. 100 / 500 is **20%**, under **30%**. That same 20% on a building chiller would be over the comfort-cooling line. You still may not vent the 100 lb.
+
+**4. A 45 lb split cools a shop office and loses 9 lb in a year, which is 20%. Which statement is true?**
+
+- A. Comfort cooling at 10%, so 20% must be repaired under the leak-rate rule
+- B. The leak-rate program starts at 50 lb. A 45 lb system is under that floor
+- C. Every system that loses 10% or more must be retired
+- D. Under 50 lb the category switches to commercial refrigeration
+
+**Answer: B.** [40 CFR 82.157](https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.157) applies the annual rates to appliances with a full charge of **50 lb or more**. A 45 lb system is under that floor. The **20%** figure is the commercial-refrigeration rate. It does not reclassify a small comfort-cooling split, and it does not create a repair duty the rule does not impose.
+
+## What is the definition of a Type II appliance?
 
 **A medium-, high-, or very-high-pressure appliance that is not a small appliance and not motor-vehicle air conditioning.** Splits, rooftops, walk-ins, and supermarket racks are the usual machines. A factory-sealed unit with **5 lb or less** is Type I even when the refrigerant is R-410A. A passenger car is **Section 609**.
 
@@ -63,18 +123,6 @@ Type I, Type II, and Type III are the **EPA 608 types**. The card that covers ev
 An **EPA Type 1 certification** is required for anyone who **maintains, services, or repairs small appliances**. A small appliance was fully manufactured, charged, and hermetically sealed in a factory with **five pounds or less** of refrigerant. Window units, domestic refrigerators, dehumidifiers, and vending machines are the usual list.
 
 Disposing of a small appliance does not, by itself, require Type I. Opening it for service does. Field-charged equipment is never Type I, even under 5 lb.
-
-## Which leak-repair category are chillers in?
-
-Leak repair, for appliances with **50 lb or more** of refrigerant, follows how the machine is used:
-
-| Use | Annual leak rate |
-| --- | --- |
-| Comfort cooling | **10%** |
-| Commercial refrigeration | **20%** |
-| Industrial process refrigeration | **30%** |
-
-A centrifugal chiller that cools a building is **generally comfort cooling**. A chiller that is part of a manufacturing line is industrial process refrigeration. The word “chiller” does not pick the category. Low-pressure chillers are still Type III equipment; the leak category is a separate question from the certification type.
 
 ## Type I — small appliances
 
@@ -143,6 +191,11 @@ Each official section is 25 questions, **18 correct (72%)** to pass. CertReady�
 See the [EPA 608 passing score](/exams/epa-608/guides/passing-score), [EPA universal certification](/exams/epa-608/guides/universal), and [taking the exam online](/exams/epa-608/guides/certification-online). [Which one of the following requires HVAC technicians to have certification in working with refrigerants](/exams/epa-608/guides/who-needs-certification) is the Clean Air Act.`,
       faq: [
         {
+          question: "Generally, chillers belong to which EPA leak repair category?",
+          answer:
+            "Comfort cooling, at 10%, when the chiller cools a building and the charge is 50 lb or more. A chiller used in a manufacturing process is industrial process refrigeration at 30%. The category follows the use, not the word chiller. Type III is the certification type, not the leak category.",
+        },
+        {
           question: "What is the definition of a Type II appliance?",
           answer:
             "A medium-, high-, or very-high-pressure appliance that is not a small appliance and not motor-vehicle air conditioning. Splits, rooftops, walk-ins, and racks are the common cases. A factory-sealed unit with 5 lb or less is Type I. A passenger car is Section 609.",
@@ -171,11 +224,6 @@ See the [EPA 608 passing score](/exams/epa-608/guides/passing-score), [EPA unive
           question: "Type I certification is required for which equipment?",
           answer:
             "Small appliances: factory-built, factory-charged, and hermetically sealed with five pounds or less of refrigerant. That is service and repair. Disposal of a small appliance alone does not require the card.",
-        },
-        {
-          question: "Generally, chillers belong to which EPA leak repair category?",
-          answer:
-            "Comfort cooling, when the chiller cools a building. The annual leak-rate threshold there is 10% once the charge is 50 lb or more. A chiller used in a manufacturing process is industrial process refrigeration at 30%. The category follows the use, not the nameplate.",
         },
       ],
     },
@@ -256,7 +304,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 
 All CertReady items are original practice questions, not the live exam. The live exam is administered by an EPA-approved organization, not by EPA and not by CertReady.
 
-Read [what is the definition of a Type II appliance](/exams/epa-608/guides/type-1-vs-type-2) if you are still deciding how many sections to book, or [EPA universal certification](/exams/epa-608/guides/universal) and the [online exam](/exams/epa-608/guides/certification-online) guide. [Which one of the following requires HVAC technicians to have certification in working with refrigerants](/exams/epa-608/guides/who-needs-certification) is the Clean Air Act.`,
+Read [what is the definition of a Type II appliance](/exams/epa-608/guides/type-1-vs-type-2) if you are still deciding how many sections to book. [Generally, chillers belong to which EPA leak repair category](/exams/epa-608/guides/type-1-vs-type-2) is comfort cooling at 10% when the machine cools a building. The employment default is [EPA universal certification](/exams/epa-608/guides/universal). Many techs sit the [online exam](/exams/epa-608/guides/certification-online). [Which one of the following requires HVAC technicians to have certification in working with refrigerants](/exams/epa-608/guides/who-needs-certification) is the Clean Air Act.`,
       faq: [
         {
           question: "What is the EPA 608 passing score?",

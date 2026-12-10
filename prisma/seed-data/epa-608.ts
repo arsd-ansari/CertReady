@@ -970,6 +970,58 @@ const questions: SeedQuestion[] = [
     "Opening a charged system requires the card, or close and continual supervision by someone who holds it. A charge under 5 lb decides Type I versus Type II. It does not cancel the requirement. An empty room is not supervision.",
     { difficulty: "EASY", tags: ["certification"], source: "40-cfr-82-f" },
   ),
+  q(
+    T2,
+    "Generally, chillers belong to which EPA leak repair category?",
+    [
+      "Industrial process refrigeration, because a chiller is industrial equipment",
+      "Comfort cooling, when the chiller cools a building",
+      "Commercial refrigeration, because the refrigerant was bought from a supply house",
+      "No category. Type III machines are exempt from leak rates",
+    ],
+    1,
+    "A chiller that cools a building is comfort cooling. The annual leak rate is 10% once the full charge is 50 lb or more. A chiller built into a manufacturing process is industrial process refrigeration at 30%. Type III is the certification type, not the leak category.",
+    { difficulty: "EASY", tags: ["leak-repair", "chillers"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T2,
+    "A 600 lb centrifugal chiller cools an office. You add 90 lb over 12 months. What is required?",
+    [
+      "Nothing. 15% is under the 20% commercial-refrigeration rate",
+      "Repair. 15% is over the 10% comfort-cooling rate, and the charge is over 50 lb",
+      "Repair only if the refrigerant is R-11",
+      "Retire it the same day. There is no repair clock",
+    ],
+    1,
+    "90 divided by 600 is 15%. An office chiller is comfort cooling, so the line is 10%. The charge is over 50 lb, so the leak has to be repaired. The usual repair clock is 30 days, unless the owner mothballs or retires the appliance. The refrigerant does not change the category.",
+    { difficulty: "MEDIUM", tags: ["leak-repair"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T2,
+    "A 500 lb chiller is part of a plastics line. You add 100 lb in a year. Which category applies, and does the rate trigger repair?",
+    [
+      "Comfort cooling at 10%, so 20% triggers repair",
+      "Industrial process refrigeration at 30%. 20% is under 30%, so the leak-rate trigger is not met",
+      "Commercial refrigeration at 20%, and 20% is exactly a fail",
+      "Type III machines have no leak-rate rule",
+    ],
+    1,
+    "The machine is part of manufacturing, so the category is industrial process refrigeration. 100 divided by 500 is 20%, which is under the 30% line. That same 20% on a building chiller would be over the comfort-cooling line. Venting the charge is still illegal.",
+    { difficulty: "MEDIUM", tags: ["leak-repair", "industrial-process"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T2,
+    "A 45 lb split cools a shop office and loses 9 lb in a year, which is 20%. Which statement is true?",
+    [
+      "Comfort cooling at 10%, so 20% must be repaired under the leak-rate rule",
+      "The leak-rate program starts at 50 lb. A 45 lb system is under that floor",
+      "Every system that loses 10% or more must be retired",
+      "Under 50 lb the category switches to commercial refrigeration",
+    ],
+    1,
+    "The annual leak-rate categories apply to appliances with a full charge of 50 lb or more. A 45 lb system is under that floor. The 20% figure is the commercial-refrigeration rate. It does not reclassify a small comfort-cooling split.",
+    { difficulty: "MEDIUM", tags: ["leak-repair"], source: "40-cfr-82-f" },
+  ),
 ];
 
 export const epa608: SeedExam = {

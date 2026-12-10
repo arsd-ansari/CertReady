@@ -145,6 +145,11 @@ export default async function HomePage() {
           />
           <GuideLink
             href="/exams/epa-608/guides/type-1-vs-type-2"
+            title="Generally, chillers belong to which EPA leak repair category?"
+            text="Comfort cooling, at 10%, when the chiller cools a building and the charge is 50 lb or more. A manufacturing chiller is 30%."
+          />
+          <GuideLink
+            href="/exams/epa-608/guides/type-1-vs-type-2"
             title="What is the definition of a Type II appliance?"
             text="A medium-, high-, or very-high-pressure appliance, not a small appliance and not car A/C. A factory-sealed unit with 5 lb or less is Type I."
           />
