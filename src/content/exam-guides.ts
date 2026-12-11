@@ -298,7 +298,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test).
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test).
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -890,6 +890,11 @@ export const EPA_608_PRACTICE_FAQ = [
     answer:
       "A 608 certification practice test is a drill for the Section 608 card: 25 questions per section, and 18 correct passes. A Type II card is Core plus Type II, 50 questions, 18 of 25 on each. Universal is four sections, 100 questions. A score on this page does not print the card.",
   },
+  {
+    question: "practice 608 epa test",
+    answer:
+      "A practice 608 epa test is this page: 25 questions a section, and 18 correct passes. You can miss 7. The buttons under Quick answers start a set. A score here does not print the card.",
+  },
 ];
 
 export const EPA_608_PRACTICE_COPY = `## EPA 608 practice test
@@ -944,6 +949,61 @@ Start ten Core questions at [practice by section](/practice/epa-608/run?mode=CAT
 - D. Core failed, so none of the type scores count
 
 **Answer: B.** The line is **18** on each section. 20, 18, and 25 pass. **17** fails Type II. The four scores are not averaged, and a perfect Type III does not lend a point to Type II. Core passed, so the types that passed can be awarded. Universal is all four at 18. The table is the [EPA 608 passing score](/exams/epa-608/guides/passing-score).
+
+## practice 608 epa test
+
+A **practice 608 epa test** is the set on this page: **25** questions in a section, and **18 correct** passes it. You can miss **7**. The buttons under Quick answers start a set. A score here does not print the card.
+
+Core, Type I, Type II, and Type III stay four separate scores. Universal is all four. This site does not publish a PDF of the live form.
+
+The vacuum before a major repair, with recovery equipment made after November 15, 1993:
+
+| Appliance | Charge | Level |
+| --- | --- | --- |
+| R-22 | Under 200 lb | **0 in. Hg** |
+| R-22 | 200 lb or more | **10 in. Hg** |
+| Other high-pressure, such as R-410A | 200 lb or more | **15 in. Hg** |
+| Very high pressure (R-13, R-23, R-503) | Any charge | **0 in. Hg** |
+
+A system-dependent recovery bag is for an appliance with **15 lb or less**. A 40 lb split needs self-contained equipment. The line on test day is the [EPA 608 passing score](/exams/epa-608/guides/passing-score).
+
+### Four practice 608 epa test questions
+
+**1. A 220 lb R-22 rooftop needs a compressor change. The recovery machine was built in 2019. What vacuum is required before you open it?**
+
+- A. 0 in. Hg
+- B. 4 in. Hg
+- C. 10 in. Hg
+- D. 15 in. Hg
+
+**Answer: C.** R-22 at **200 lb or more**, with equipment made after November 15, 1993, is **10 in. Hg**. **0 in. Hg** is R-22 under 200 lb. **15 in. Hg** is a different high-pressure refrigerant, such as R-410A, at 200 lb or more. **4 in. Hg** is a Type I small-appliance number.
+
+**2. A 250 lb R-410A rack uses that same 2019 recovery machine before a major repair. How far do you pull it?**
+
+- A. 0 in. Hg
+- B. 10 in. Hg
+- C. 15 in. Hg
+- D. 25 mm Hg absolute
+
+**Answer: C.** R-410A is high-pressure and it is not R-22. At **200 lb or more**, post-1993 equipment, the level is **15 in. Hg**. **10 in. Hg** is the R-22 number at that charge. **25 mm Hg absolute** is a low-pressure chiller.
+
+**3. A 180 lb R-22 packaged unit, same era of recovery equipment, is opened for a major repair. Which level applies?**
+
+- A. 0 in. Hg
+- B. 10 in. Hg
+- C. 15 in. Hg
+- D. 25 mm Hg absolute
+
+**Answer: A.** R-22 under **200 lb** is **0 in. Hg**. Crossing 200 lb is what moves an R-22 job to **10 in. Hg**. A 2019 recovery machine does not deepen an under-200-pound R-22 system to 10.
+
+**4. A system-dependent recovery bag is handed to you for a 40 lb field-charged split. What is wrong?**
+
+- A. Nothing. A bag is legal on any split under 50 lb
+- B. System-dependent recovery is only for an appliance with 15 lb or less. This split needs self-contained equipment
+- C. The bag is legal once the refrigerant is R-410A
+- D. A 40 lb split is Type I, so the 90% rule replaces the bag limit
+
+**Answer: B.** Passive, system-dependent recovery stops at **15 lb**. A 40 lb field-charged split is over that line, and it is Type II, so the recovery machine has to be self-contained. The refrigerant does not move the 15 lb line.
 
 ## epa 608 practice test type 3
 

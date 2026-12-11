@@ -1022,6 +1022,43 @@ const questions: SeedQuestion[] = [
     "The annual leak-rate categories apply to appliances with a full charge of 50 lb or more. A 45 lb system is under that floor. The 20% figure is the commercial-refrigeration rate. It does not reclassify a small comfort-cooling split.",
     { difficulty: "MEDIUM", tags: ["leak-repair"], source: "40-cfr-82-f" },
   ),
+  q(
+    T2,
+    "A 220 lb R-22 rooftop needs a compressor change. The recovery machine was built in 2019. What vacuum is required before you open it?",
+    ["0 in. Hg", "4 in. Hg", "10 in. Hg", "15 in. Hg"],
+    2,
+    "R-22 at 200 lb or more, with recovery equipment made after November 15, 1993, is 10 in. Hg. 0 in. Hg is R-22 under 200 lb. 15 in. Hg is a different high-pressure refrigerant, such as R-410A, at 200 lb or more. 4 in. Hg is a Type I small-appliance number.",
+    { difficulty: "MEDIUM", tags: ["evacuation", "practice-test"], source: "epa-evacuation" },
+  ),
+  q(
+    T2,
+    "A 250 lb R-410A rack uses that same 2019 recovery machine before a major repair. How far do you pull it?",
+    ["0 in. Hg", "10 in. Hg", "15 in. Hg", "25 mm Hg absolute"],
+    2,
+    "R-410A is high-pressure and it is not R-22. At 200 lb or more, post-1993 equipment, the level is 15 in. Hg. 10 in. Hg is the R-22 number at that charge. 25 mm Hg absolute is a low-pressure chiller.",
+    { difficulty: "MEDIUM", tags: ["evacuation", "practice-test"], source: "epa-evacuation" },
+  ),
+  q(
+    T2,
+    "A 180 lb R-22 packaged unit, same era of recovery equipment, is opened for a major repair. Which level applies?",
+    ["0 in. Hg", "10 in. Hg", "15 in. Hg", "25 mm Hg absolute"],
+    0,
+    "R-22 under 200 lb is 0 in. Hg. Crossing 200 lb is what moves an R-22 job to 10 in. Hg. A 2019 recovery machine does not deepen an under-200-pound R-22 system to 10.",
+    { difficulty: "MEDIUM", tags: ["evacuation", "practice-test"], source: "epa-evacuation" },
+  ),
+  q(
+    T2,
+    "A system-dependent recovery bag is handed to you for a 40 lb field-charged split. What is wrong?",
+    [
+      "Nothing. A bag is legal on any split under 50 lb",
+      "System-dependent recovery is only for an appliance with 15 lb or less. This split needs self-contained equipment",
+      "The bag is legal once the refrigerant is R-410A",
+      "A 40 lb split is Type I, so the 90% rule replaces the bag limit",
+    ],
+    1,
+    "Passive, system-dependent recovery stops at 15 lb. A 40 lb field-charged split is over that line, and it is Type II, so the recovery machine has to be self-contained. The refrigerant does not move the 15 lb line.",
+    { difficulty: "MEDIUM", tags: ["recovery-equipment", "practice-test"], source: "epa-608-overview" },
+  ),
 ];
 
 export const epa608: SeedExam = {
