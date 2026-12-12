@@ -130,6 +130,11 @@ export default async function HomePage() {
           />
           <GuideLink
             href="/exams/epa-608/practice-test"
+            title="608 practice exams"
+            text="25 questions each, 18 to pass. Core, Type I, Type II, and Type III are separate sets. A score there does not print the card."
+          />
+          <GuideLink
+            href="/exams/epa-608/practice-test"
             title="608 certification practice test"
             text="25 questions a section, 18 to pass. A Type II card is Core plus Type II. Universal is four sections. A score here does not print the card."
           />

@@ -1059,6 +1059,53 @@ const questions: SeedQuestion[] = [
     "Passive, system-dependent recovery stops at 15 lb. A 40 lb field-charged split is over that line, and it is Type II, so the recovery machine has to be self-contained. The refrigerant does not move the 15 lb line.",
     { difficulty: "MEDIUM", tags: ["recovery-equipment", "practice-test"], source: "epa-608-overview" },
   ),
+  q(
+    C,
+    "A coworker hands you a green oxygen cylinder to pressurize a split for a leak test. What should you use instead?",
+    [
+      "The oxygen cylinder, cracked open slowly",
+      "Dry nitrogen, on a regulator that has a relief valve",
+      "Compressed shop air",
+      "Acetylene, because the flame finds the leak",
+    ],
+    1,
+    "Dry nitrogen is inert and it is dry. Oxygen or compressed air can react with refrigerant oil under pressure. Acetylene is a fuel gas, not a test gas. Do not exceed the low-side test pressure on the nameplate.",
+    { difficulty: "EASY", tags: ["safety", "leak-testing", "practice-test"], source: "epa-608-overview" },
+  ),
+  q(
+    T2,
+    "A system uses R-407C. The cylinder is upright and only the vapor valve is open. What is wrong with charging it that way?",
+    [
+      "Nothing. Vapor charging protects the compressor",
+      "R-407C is a zeotropic blend. Vapor from the cylinder fractionates it. Charge liquid, metered into the suction line",
+      "R-407C has to be mixed with R-22 before it will leave the cylinder",
+      "The blend can only be charged into the discharge line",
+    ],
+    1,
+    "The components boil at different temperatures. Vapor leaving the cylinder is richer in the more volatile part, so the blend left behind is no longer R-407C. Charge as liquid and meter it into the suction side so a slug of liquid does not reach the compressor.",
+    { difficulty: "MEDIUM", tags: ["blends", "charging", "practice-test"], source: "epa-608-overview" },
+  ),
+  q(
+    T2,
+    "The owner of a 120 lb supermarket rack asks how long to keep leak-repair invoices and the verification tests. What is the minimum?",
+    ["1 year", "3 years", "10 years", "Only until the next seasonal inspection"],
+    1,
+    "The charge is over 50 lb, so the owner keeps refrigerant additions, leak inspections, repairs, and verification tests for at least 3 years. A technician's invoices for refrigerant added follow the same three-year clock.",
+    { difficulty: "MEDIUM", tags: ["recordkeeping", "leak-repair", "practice-test"], source: "epa-leak-repair" },
+  ),
+  q(
+    T1,
+    "After you recover a household refrigerator, a solderless piercing valve is still clamped on the process tube. What should happen to that valve?",
+    [
+      "Leave it. A piercing valve is a permanent service port",
+      "Take it off after the job, or braze in a permanent fitting. The gasket leaks over time",
+      "A Schrader cap makes it legal to leave in place",
+      "It has to stay, and only on the discharge line",
+    ],
+    1,
+    "A solderless piercing valve is for the service call. The seal dries out and leaks. Remove it when you are done, or replace it with a brazed access fitting. A cap does not fix the gasket.",
+    { difficulty: "MEDIUM", tags: ["access-valves", "practice-test"], source: "epa-608-overview" },
+  ),
 ];
 
 export const epa608: SeedExam = {

@@ -298,7 +298,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test).
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass.
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -895,6 +895,11 @@ export const EPA_608_PRACTICE_FAQ = [
     answer:
       "A practice 608 epa test is this page: 25 questions a section, and 18 correct passes. You can miss 7. The buttons under Quick answers start a set. A score here does not print the card.",
   },
+  {
+    question: "608 practice exams",
+    answer:
+      "608 practice exams are the sets on this page: 25 questions each, and 18 correct passes. You can miss 7. A 608 practice exam is one of those sets. A score here does not print the card.",
+  },
 ];
 
 export const EPA_608_PRACTICE_COPY = `## EPA 608 practice test
@@ -1004,6 +1009,57 @@ A system-dependent recovery bag is for an appliance with **15 lb or less**. A 40
 - D. A 40 lb split is Type I, so the 90% rule replaces the bag limit
 
 **Answer: B.** Passive, system-dependent recovery stops at **15 lb**. A 40 lb field-charged split is over that line, and it is Type II, so the recovery machine has to be self-contained. The refrigerant does not move the 15 lb line.
+
+## 608 practice exams
+
+**608 practice exams** are the sets on this page. Each one is **25** questions, and **18 correct** passes it. You can miss **7**. A **608 practice exam** is one of those sets, sat one section at a time. **17 of 25** fails that section. A score here does not print the card.
+
+| Exam | What it drills | Questions | Pass |
+| --- | --- | --- | --- |
+| Core | Ozone, the venting rule, recovery, shipping | 25 | 18 |
+| Type I | Factory-sealed appliances with 5 lb or less | 25 | 18 |
+| Type II | High-pressure equipment that is not a small appliance | 25 | 18 |
+| Type III | Low-pressure chillers | 25 | 18 |
+
+Universal is all four of those exams, and each score stands alone. There is no average. The buttons under Quick answers start a set. The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/guides/passing-score).
+
+### Four 608 practice exams questions
+
+**1. A coworker hands you a green oxygen cylinder to pressurize a split for a leak test. What should you use instead?**
+
+- A. The oxygen cylinder, cracked open slowly
+- B. Dry nitrogen, on a regulator that has a relief valve
+- C. Compressed shop air
+- D. Acetylene, because the flame finds the leak
+
+**Answer: B.** Dry nitrogen is inert and it is dry. Oxygen or compressed air can react with refrigerant oil under pressure. Acetylene is a fuel gas, not a test gas. Do not exceed the low-side test pressure on the nameplate.
+
+**2. A system uses R-407C. The cylinder is upright and only the vapor valve is open. What is wrong with charging it that way?**
+
+- A. Nothing. Vapor charging protects the compressor
+- B. R-407C is a zeotropic blend. Vapor from the cylinder fractionates it. Charge liquid, metered into the suction line
+- C. R-407C has to be mixed with R-22 before it will leave the cylinder
+- D. The blend can only be charged into the discharge line
+
+**Answer: B.** The components boil at different temperatures. Vapor leaving the cylinder is richer in the more volatile part, so the blend left behind is no longer R-407C. Charge as liquid and meter it into the suction side so a slug of liquid does not reach the compressor.
+
+**3. The owner of a 120 lb supermarket rack asks how long to keep leak-repair invoices and the verification tests. What is the minimum?**
+
+- A. 1 year
+- B. 3 years
+- C. 10 years
+- D. Only until the next seasonal inspection
+
+**Answer: B.** The charge is over **50 lb**, so the owner keeps refrigerant additions, leak inspections, repairs, and verification tests for at least **3 years**. A technician’s invoices for refrigerant added follow the same three-year clock.
+
+**4. After you recover a household refrigerator, a solderless piercing valve is still clamped on the process tube. What should happen to that valve?**
+
+- A. Leave it. A piercing valve is a permanent service port
+- B. Take it off after the job, or braze in a permanent fitting. The gasket leaks over time
+- C. A Schrader cap makes it legal to leave in place
+- D. It has to stay, and only on the discharge line
+
+**Answer: B.** A solderless piercing valve is for the service call. The seal dries out and leaks. Remove it when you are done, or replace it with a brazed access fitting. A cap does not fix the gasket.
 
 ## epa 608 practice test type 3
 
