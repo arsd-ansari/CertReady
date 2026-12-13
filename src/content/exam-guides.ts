@@ -298,7 +298,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass.
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -900,6 +900,11 @@ export const EPA_608_PRACTICE_FAQ = [
     answer:
       "608 practice exams are the sets on this page: 25 questions each, and 18 correct passes. You can miss 7. A 608 practice exam is one of those sets. A score here does not print the card.",
   },
+  {
+    question: "608 epa certification practice test",
+    answer:
+      "A 608 epa certification practice test is this page: 25 questions a section, and 18 correct passes. You can miss 7. 17 of 25 fails that section. A score here does not print the card.",
+  },
 ];
 
 export const EPA_608_PRACTICE_COPY = `## EPA 608 practice test
@@ -1060,6 +1065,57 @@ Universal is all four of those exams, and each score stands alone. There is no a
 - D. It has to stay, and only on the discharge line
 
 **Answer: B.** A solderless piercing valve is for the service call. The seal dries out and leaks. Remove it when you are done, or replace it with a brazed access fitting. A cap does not fix the gasket.
+
+## 608 epa certification practice test
+
+A **608 epa certification practice test** is the set on this page: **25** questions in a section, and **18 correct** passes it. You can miss **7**. **17 of 25** fails that section even when the others are perfect. The buttons under Quick answers start a set. A score here does not print the card.
+
+The card those questions prepare you to sit is Core plus each type you pass, **18 of 25** on every section. Universal is four sections, **100** questions, and the scores are not averaged. Core, Type II, Type III, and Universal are closed book and proctored. An EPA-approved organization prints the card. EPA does not, and CertReady does not.
+
+| What you sit | Questions | Pass |
+| --- | --- | --- |
+| One type (Core + that type) | 50 | 18 of 25 on each |
+| Universal (Core + Type I + Type II + Type III) | 100 | 18 of 25 on each |
+
+The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/guides/passing-score). The employment default is [universal 608](/exams/epa-608/guides/universal).
+
+### Four 608 epa certification practice test questions
+
+**1. A lead says the certification deadline and the CFC venting ban are the same day. By which date did technicians have to hold Section 608 certification?**
+
+- A. July 1, 1992
+- B. November 15, 1993
+- C. November 14, 1994
+- D. November 15, 1995
+
+**Answer: C.** Technicians had to be certified by **November 14, 1994**. CFC and HCFC venting was banned on **July 1, 1992**. **November 15, 1993** is the recovery-equipment date that sets evacuation levels. **November 15, 1995** is when the venting ban reached HFCs.
+
+**2. Intentional venting of an HFC such as R-134a during service has been prohibited since:**
+
+- A. July 1, 1992
+- B. November 15, 1993
+- C. November 14, 1994
+- D. November 15, 1995
+
+**Answer: D.** The CFC and HCFC venting ban is **July 1, 1992**. The ban was extended to HFC substitutes on **November 15, 1995**. A zero ozone-depletion potential does not make venting legal. De minimis releases while you are actually recovering are the narrow exception, not a reason to dump a charge.
+
+**3. A 90 lb comfort-cooling rooftop was repaired after a 15% annual leak rate, and the unit is back at normal temperatures. When is the follow-up verification test due?**
+
+- A. Within 10 days of returning to normal operation
+- B. Within 3 years, which is also the recordkeeping clock
+- C. Only if the charge is under 50 lb
+- D. Never. The initial verification is the only test
+
+**Answer: A.** The repair itself is due within **30 days**. After the unit is back to normal operation, the follow-up verification test is due within **10 days**. Records of the repair and the tests are kept **3 years**. A 90 lb comfort-cooling unit is over the **50 lb** floor, and **15%** is over the **10%** comfort-cooling line, so the leak-rate rule applies.
+
+**4. A 160 lb R-410A rooftop uses recovery equipment made in 2019. What vacuum is required before you open it for a major repair?**
+
+- A. 0 in. Hg
+- B. 10 in. Hg
+- C. 15 in. Hg
+- D. 25 mm Hg absolute
+
+**Answer: A.** R-410A is high-pressure and it is not R-22. Under **200 lb**, with equipment made after November 15, 1993, the level is **0 in. Hg**. **15 in. Hg** is that same refrigerant at **200 lb or more**. **10 in. Hg** is R-22 at 200 lb or more. **25 mm Hg absolute** is a low-pressure chiller.
 
 ## epa 608 practice test type 3
 

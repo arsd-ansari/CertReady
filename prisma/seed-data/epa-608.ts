@@ -1106,6 +1106,43 @@ const questions: SeedQuestion[] = [
     "A solderless piercing valve is for the service call. The seal dries out and leaks. Remove it when you are done, or replace it with a brazed access fitting. A cap does not fix the gasket.",
     { difficulty: "MEDIUM", tags: ["access-valves", "practice-test"], source: "epa-608-overview" },
   ),
+  q(
+    C,
+    "A lead says the certification deadline and the CFC venting ban are the same day. By which date did technicians have to hold Section 608 certification?",
+    ["July 1, 1992", "November 15, 1993", "November 14, 1994", "November 15, 1995"],
+    2,
+    "Technicians had to be certified by November 14, 1994. CFC and HCFC venting was banned on July 1, 1992. November 15, 1993 is the recovery-equipment date that sets evacuation levels. November 15, 1995 is when the venting ban reached HFCs.",
+    { difficulty: "MEDIUM", tags: ["dates", "certification", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    C,
+    "Intentional venting of an HFC such as R-134a during service has been prohibited since:",
+    ["July 1, 1992", "November 15, 1993", "November 14, 1994", "November 15, 1995"],
+    3,
+    "The CFC and HCFC venting ban is July 1, 1992. The ban was extended to HFC substitutes on November 15, 1995. A zero ozone-depletion potential does not make venting legal. De minimis releases while you are actually recovering are the narrow exception, not a reason to dump a charge.",
+    { difficulty: "MEDIUM", tags: ["dates", "venting", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T2,
+    "A 90 lb comfort-cooling rooftop was repaired after a 15% annual leak rate, and the unit is back at normal temperatures. When is the follow-up verification test due?",
+    [
+      "Within 10 days of returning to normal operation",
+      "Within 3 years, which is also the recordkeeping clock",
+      "Only if the charge is under 50 lb",
+      "Never. The initial verification is the only test",
+    ],
+    0,
+    "The repair itself is due within 30 days. After the unit is back to normal operation, the follow-up verification test is due within 10 days. Records of the repair and the tests are kept 3 years. A 90 lb comfort-cooling unit is over the 50 lb floor, and 15% is over the 10% comfort-cooling line, so the leak-rate rule applies.",
+    { difficulty: "MEDIUM", tags: ["leak-repair", "practice-test"], source: "epa-leak-repair" },
+  ),
+  q(
+    T2,
+    "A 160 lb R-410A rooftop uses recovery equipment made in 2019. What vacuum is required before you open it for a major repair?",
+    ["0 in. Hg", "10 in. Hg", "15 in. Hg", "25 mm Hg absolute"],
+    0,
+    "R-410A is high-pressure and it is not R-22. Under 200 lb, with equipment made after November 15, 1993, the level is 0 in. Hg. 15 in. Hg is that same refrigerant at 200 lb or more. 10 in. Hg is R-22 at 200 lb or more. 25 mm Hg absolute is a low-pressure chiller.",
+    { difficulty: "MEDIUM", tags: ["evacuation", "practice-test"], source: "epa-evacuation" },
+  ),
 ];
 
 export const epa608: SeedExam = {
