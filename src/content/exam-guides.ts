@@ -298,7 +298,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -905,6 +905,11 @@ export const EPA_608_PRACTICE_FAQ = [
     answer:
       "A 608 epa certification practice test is this page: 25 questions a section, and 18 correct passes. You can miss 7. 17 of 25 fails that section. A score here does not print the card.",
   },
+  {
+    question: "608 practice test",
+    answer:
+      "A 608 practice test is this page: 25 questions a section, and 18 correct passes. You can miss 7. 17 of 25 fails that section. A score here does not print the card.",
+  },
 ];
 
 export const EPA_608_PRACTICE_COPY = `## EPA 608 practice test
@@ -1116,6 +1121,60 @@ The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/
 - D. 25 mm Hg absolute
 
 **Answer: A.** R-410A is high-pressure and it is not R-22. Under **200 lb**, with equipment made after November 15, 1993, the level is **0 in. Hg**. **15 in. Hg** is that same refrigerant at **200 lb or more**. **10 in. Hg** is R-22 at 200 lb or more. **25 mm Hg absolute** is a low-pressure chiller.
+
+## 608 practice test
+
+A **608 practice test** is the set on this page: **25** questions in a section, and **18 correct** passes it. You can miss **7**. **17 of 25** fails that section even when the others are perfect. The buttons under Quick answers start a set. A score here does not print the card.
+
+The short name is the same drill as an EPA 608 practice test. Core, Type I, Type II, and Type III stay four separate scores. Universal is all four, not an average. An EPA-approved organization prints the card. EPA does not, and CertReady does not.
+
+| What people call it | What you sit | Pass |
+| --- | --- | --- |
+| 608 practice test | One section on this page | 18 of 25 |
+| Type II card | Core + Type II | 18 of 25 on each |
+| Universal | Core + Type I + Type II + Type III | 18 of 25 on each |
+
+Three rules still show up under that short name. A disposable cylinder is not a recovery tank: recover what is left to **0 psig** before it is scrapped, and do not refill it. Virgin R-22 production and import ended **January 1, 2020**; the charge in an existing rooftop still has to be recovered, and reclaimed R-22 can still service that equipment. R-410A uses **POE** oil. Mineral oil from an R-22 drum does not mix with it.
+
+The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/guides/passing-score).
+
+### Four 608 practice test questions
+
+**1. A 25 lb disposable cylinder of R-410A still reads 30 psig after the install. What has to happen before it goes to scrap?**
+
+- A. Refill it once, then scrap it
+- B. Recover the remaining refrigerant until the cylinder is at 0 psig. Do not refill it, and do not use it as a recovery tank
+- C. Paint it gray and yellow and store recovered gas in it
+- D. Vent the rest, because a disposable cylinder is under 25 lb
+
+**Answer: B.** A disposable cylinder ships virgin refrigerant and is not refilled. Recover whatever is left until the gauge reads **0 psig**, then the metal can be scrapped. Recovered refrigerant belongs in a DOT-approved recovery cylinder, gray body and yellow top. A small leftover charge is not a reason to vent.
+
+**2. A lead says R-22 was phased out on January 1, 2020, so you can cut the line on a charged rooftop and let it go. What is true?**
+
+- A. The phaseout ended the venting ban for R-22
+- B. Virgin production and import ended. The charge still has to be recovered. Reclaimed R-22 can still service existing equipment
+- C. R-22 became legal to vent because its ozone depletion potential is lower than R-12
+- D. Only chillers kept the recovery rule after 2020
+
+**Answer: B.** **January 1, 2020** ended production and import of virgin R-22. It did not end the venting ban. Recover the charge. Reclaimed or previously produced R-22 can still be used in existing equipment. A rooftop is not exempt because it is not a chiller.
+
+**3. The shop recovery machine was built in March 1994 and has no label from an EPA-approved testing organization. May you use it on a split system?**
+
+- A. Yes. Only machines built after 2010 need a label
+- B. No. Recovery equipment manufactured after November 15, 1993 must be certified
+- C. Yes, if the refrigerant is an HFC with zero ozone depletion potential
+- D. Yes. Certification applies only to Type III machines
+
+**Answer: B.** Equipment manufactured after **November 15, 1993** has to be certified by an EPA-approved testing organization. A March 1994 machine with no label does not clear that line. The refrigerant and the certification type do not waive it.
+
+**4. A tech tops off an R-410A compressor with mineral oil from the R-22 van stock. What is wrong?**
+
+- A. Nothing. All refrigerant oils mix
+- B. R-410A uses POE oil. Mineral oil does not mix with it and will log in the evaporator
+- C. Mineral oil is required because POE oil attacks R-410A
+- D. The oil type matters only on low-pressure chillers
+
+**Answer: B.** HFC refrigerants such as R-410A and R-134a use **polyolester (POE)** oil. Mineral oil is the oil for many CFC and HCFC systems, including a lot of R-22 equipment, and it does not circulate with R-410A. POE also absorbs moisture, so a container left open is wet oil.
 
 ## epa 608 practice test type 3
 

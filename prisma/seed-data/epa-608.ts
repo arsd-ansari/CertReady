@@ -1143,6 +1143,58 @@ const questions: SeedQuestion[] = [
     "R-410A is high-pressure and it is not R-22. Under 200 lb, with equipment made after November 15, 1993, the level is 0 in. Hg. 15 in. Hg is that same refrigerant at 200 lb or more. 10 in. Hg is R-22 at 200 lb or more. 25 mm Hg absolute is a low-pressure chiller.",
     { difficulty: "MEDIUM", tags: ["evacuation", "practice-test"], source: "epa-evacuation" },
   ),
+  q(
+    C,
+    "A 25 lb disposable cylinder of R-410A still reads 30 psig after the install. What has to happen before it goes to scrap?",
+    [
+      "Refill it once, then scrap it",
+      "Recover the remaining refrigerant until the cylinder is at 0 psig. Do not refill it, and do not use it as a recovery tank",
+      "Paint it gray and yellow and store recovered gas in it",
+      "Vent the rest, because a disposable cylinder is under 25 lb",
+    ],
+    1,
+    "A disposable cylinder ships virgin refrigerant and is not refilled. Recover whatever is left until the gauge reads 0 psig, then the metal can be scrapped. Recovered refrigerant belongs in a DOT-approved recovery cylinder, gray body and yellow top. A small leftover charge is not a reason to vent.",
+    { difficulty: "MEDIUM", tags: ["cylinders", "practice-test"], source: "epa-608-overview" },
+  ),
+  q(
+    C,
+    "A lead says R-22 was phased out on January 1, 2020, so you can cut the line on a charged rooftop and let it go. What is true?",
+    [
+      "The phaseout ended the venting ban for R-22",
+      "Virgin production and import ended. The charge still has to be recovered. Reclaimed R-22 can still service existing equipment",
+      "R-22 became legal to vent because its ozone depletion potential is lower than R-12",
+      "Only chillers kept the recovery rule after 2020",
+    ],
+    1,
+    "January 1, 2020 ended production and import of virgin R-22. It did not end the venting ban. Recover the charge. Reclaimed or previously produced R-22 can still be used in existing equipment. A rooftop is not exempt because it is not a chiller.",
+    { difficulty: "MEDIUM", tags: ["regulations", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    C,
+    "The shop recovery machine was built in March 1994 and has no label from an EPA-approved testing organization. May you use it on a split system?",
+    [
+      "Yes. Only machines built after 2010 need a label",
+      "No. Recovery equipment manufactured after November 15, 1993 must be certified",
+      "Yes, if the refrigerant is an HFC with zero ozone depletion potential",
+      "Yes. Certification applies only to Type III machines",
+    ],
+    1,
+    "Equipment manufactured after November 15, 1993 has to be certified by an EPA-approved testing organization. A March 1994 machine with no label does not clear that line. The refrigerant and the certification type do not waive it.",
+    { difficulty: "MEDIUM", tags: ["recovery-equipment", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    C,
+    "A tech tops off an R-410A compressor with mineral oil from the R-22 van stock. What is wrong?",
+    [
+      "Nothing. All refrigerant oils mix",
+      "R-410A uses POE oil. Mineral oil does not mix with it and will log in the evaporator",
+      "Mineral oil is required because POE oil attacks R-410A",
+      "The oil type matters only on low-pressure chillers",
+    ],
+    1,
+    "HFC refrigerants such as R-410A and R-134a use polyolester (POE) oil. Mineral oil is the oil for many CFC and HCFC systems, including a lot of R-22 equipment, and it does not circulate with R-410A. POE also absorbs moisture, so a container left open is wet oil.",
+    { difficulty: "MEDIUM", tags: ["oil", "practice-test"], source: "epa-608-overview" },
+  ),
 ];
 
 export const epa608: SeedExam = {
