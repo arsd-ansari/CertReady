@@ -298,7 +298,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with EPA after 608, is the [608 epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -910,6 +910,11 @@ export const EPA_608_PRACTICE_FAQ = [
     answer:
       "A 608 practice test is this page: 25 questions a section, and 18 correct passes. You can miss 7. 17 of 25 fails that section. A score here does not print the card.",
   },
+  {
+    question: "608 epa practice test",
+    answer:
+      "A 608 epa practice test is this page: 25 questions a section, and 18 correct passes. You can miss 7. 17 of 25 fails that section. A score here does not print the card.",
+  },
 ];
 
 export const EPA_608_PRACTICE_COPY = `## EPA 608 practice test
@@ -1175,6 +1180,60 @@ The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/
 - D. The oil type matters only on low-pressure chillers
 
 **Answer: B.** HFC refrigerants such as R-410A and R-134a use **polyolester (POE)** oil. Mineral oil is the oil for many CFC and HCFC systems, including a lot of R-22 equipment, and it does not circulate with R-410A. POE also absorbs moisture, so a container left open is wet oil.
+
+## 608 epa practice test
+
+A **608 epa practice test** is the set on this page: **25** questions in a section, and **18 correct** passes it. You can miss **7**. **17 of 25** fails that section even when the others are perfect. The buttons under Quick answers start a set. A score here does not print the card.
+
+The word order is the same drill as an EPA 608 practice test. Core, Type I, Type II, and Type III stay four separate scores. Universal is all four, not an average. An EPA-approved organization prints the card. EPA does not, and CertReady does not.
+
+| What people call it | What you sit | Pass |
+| --- | --- | --- |
+| 608 epa practice test | One section on this page | 18 of 25 |
+| Type II card | Core + Type II | 18 of 25 on each |
+| Universal | Core + Type I + Type II + Type III | 18 of 25 on each |
+
+Three rules still show up under that word order. A field-charged appliance is never Type I, even when the charge is under **5 lb**. Mixed refrigerant from two machines does not go back into either system; it goes to reclaim. A low-pressure chiller is charged **vapor first** until the tubes are above freezing, then liquid.
+
+The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/guides/passing-score).
+
+### Four 608 epa practice test questions
+
+**1. A reach-in holds 4 lb of R-404A. The tech treats it as Type I because the charge is under 5 lb. The data plate says the unit was charged in the field. What is wrong?**
+
+- A. Nothing. Under 5 lb is always Type I
+- B. Field-charged equipment is never a small appliance. Opening it is Type II
+- C. R-404A makes every appliance Type III
+- D. Under 5 lb the venting ban does not apply
+
+**Answer: B.** A small appliance was manufactured, charged, and hermetically sealed in a factory with **5 lb or less**. A field charge fails that definition even at 4 lb. Type II is the card for that reach-in. The venting ban still applies.
+
+**2. Two recovery jobs, one R-22 and one R-410A, were pulled into the same cylinder to save a trip. What happens to that refrigerant?**
+
+- A. It can go back into the R-22 system after a filter-drier
+- B. It is mixed. It does not go back into either system. It goes to reclaim
+- C. It can go into the R-410A system because R-410A runs at higher pressure
+- D. Mixing is allowed under 15 lb
+
+**Answer: B.** Recovered refrigerant stays identified by type. A mixed cylinder is not R-22 and not R-410A. Reclaim is the path. A filter-drier does not unmix two refrigerants, and the 15 lb line is about recovery equipment, not about mixing.
+
+**3. An R-123 chiller is ready to charge. Tube water is circulating, and the saturation temperature is still 28°F. What has to happen first?**
+
+- A. Charge liquid immediately so the tubes fill faster
+- B. Charge vapor until the saturation temperature is above freezing, then add liquid
+- C. Pull 25 mm Hg absolute and then open the liquid valve
+- D. Raise the shell to 15 psig with nitrogen and then charge liquid
+
+**Answer: B.** Liquid flashed into a deep vacuum boils and can freeze the water in the tubes. Charge **vapor first** until the saturation temperature is above **32°F**, then liquid. **25 mm Hg absolute** is the evacuation level before a major repair, not a charging step. **15 psig** is the rupture-disc setting, not a charge pressure.
+
+**4. Recovery is finished and the gauges still read 4 psig. The tech cracks a fitting to “see if it is empty.” What is wrong?**
+
+- A. Nothing. 4 psig is close enough to open the system
+- B. Recover to the required level before opening. Cracking a fitting at 4 psig vents refrigerant
+- C. 4 psig is legal to vent if the refrigerant is an HFC
+- D. Opening is allowed once the recovery cylinder is warm
+
+**Answer: B.** Opening a system that still holds pressure releases refrigerant. Finish recovery to the level that appliance requires, then open it. An HFC is still illegal to vent. A warm cylinder does not mean the appliance is empty.
 
 ## epa 608 practice test type 3
 

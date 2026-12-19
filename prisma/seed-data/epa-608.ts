@@ -1195,6 +1195,58 @@ const questions: SeedQuestion[] = [
     "HFC refrigerants such as R-410A and R-134a use polyolester (POE) oil. Mineral oil is the oil for many CFC and HCFC systems, including a lot of R-22 equipment, and it does not circulate with R-410A. POE also absorbs moisture, so a container left open is wet oil.",
     { difficulty: "MEDIUM", tags: ["oil", "practice-test"], source: "epa-608-overview" },
   ),
+  q(
+    T2,
+    "A reach-in holds 4 lb of R-404A. The tech treats it as Type I because the charge is under 5 lb. The data plate says the unit was charged in the field. What is wrong?",
+    [
+      "Nothing. Under 5 lb is always Type I",
+      "Field-charged equipment is never a small appliance. Opening it is Type II",
+      "R-404A makes every appliance Type III",
+      "Under 5 lb the venting ban does not apply",
+    ],
+    1,
+    "A small appliance was manufactured, charged, and hermetically sealed in a factory with 5 lb or less. A field charge fails that definition even at 4 lb. Type II is the card for that reach-in. The venting ban still applies.",
+    { difficulty: "MEDIUM", tags: ["type-ii", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    C,
+    "Two recovery jobs, one R-22 and one R-410A, were pulled into the same cylinder to save a trip. What happens to that refrigerant?",
+    [
+      "It can go back into the R-22 system after a filter-drier",
+      "It is mixed. It does not go back into either system. It goes to reclaim",
+      "It can go into the R-410A system because R-410A runs at higher pressure",
+      "Mixing is allowed under 15 lb",
+    ],
+    1,
+    "Recovered refrigerant stays identified by type. A mixed cylinder is not R-22 and not R-410A. Reclaim is the path. A filter-drier does not unmix two refrigerants, and the 15 lb line is about recovery equipment, not about mixing.",
+    { difficulty: "MEDIUM", tags: ["recovery", "practice-test"], source: "epa-608-overview" },
+  ),
+  q(
+    T3,
+    "An R-123 chiller is ready to charge. Tube water is circulating, and the saturation temperature is still 28°F. What has to happen first?",
+    [
+      "Charge liquid immediately so the tubes fill faster",
+      "Charge vapor until the saturation temperature is above freezing, then add liquid",
+      "Pull 25 mm Hg absolute and then open the liquid valve",
+      "Raise the shell to 15 psig with nitrogen and then charge liquid",
+    ],
+    1,
+    "Liquid flashed into a deep vacuum boils and can freeze the water in the tubes. Charge vapor first until the saturation temperature is above 32°F, then liquid. 25 mm Hg absolute is the evacuation level before a major repair, not a charging step. 15 psig is the rupture-disc setting, not a charge pressure.",
+    { difficulty: "MEDIUM", tags: ["charging", "practice-test"], source: "epa-608-overview" },
+  ),
+  q(
+    C,
+    "Recovery is finished and the gauges still read 4 psig. The tech cracks a fitting to see if it is empty. What is wrong?",
+    [
+      "Nothing. 4 psig is close enough to open the system",
+      "Recover to the required level before opening. Cracking a fitting at 4 psig vents refrigerant",
+      "4 psig is legal to vent if the refrigerant is an HFC",
+      "Opening is allowed once the recovery cylinder is warm",
+    ],
+    1,
+    "Opening a system that still holds pressure releases refrigerant. Finish recovery to the level that appliance requires, then open it. An HFC is still illegal to vent. A warm cylinder does not mean the appliance is empty.",
+    { difficulty: "MEDIUM", tags: ["recovery", "practice-test"], source: "40-cfr-82-f" },
+  ),
 ];
 
 export const epa608: SeedExam = {
