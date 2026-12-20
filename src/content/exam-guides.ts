@@ -298,7 +298,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with EPA after 608, is the [608 epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with EPA after 608, is the [608 epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording for that drill is the [epa 608 practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -915,6 +915,11 @@ export const EPA_608_PRACTICE_FAQ = [
     answer:
       "A 608 epa practice test is this page: 25 questions a section, and 18 correct passes. You can miss 7. 17 of 25 fails that section. A score here does not print the card.",
   },
+  {
+    question: "epa 608 practice exam",
+    answer:
+      "An epa 608 practice exam is this page: 25 questions a section, and 18 correct passes. You can miss 7. 17 of 25 fails that section. A score here does not print the card.",
+  },
 ];
 
 export const EPA_608_PRACTICE_COPY = `## EPA 608 practice test
@@ -1234,6 +1239,60 @@ The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/
 - D. Opening is allowed once the recovery cylinder is warm
 
 **Answer: B.** Opening a system that still holds pressure releases refrigerant. Finish recovery to the level that appliance requires, then open it. An HFC is still illegal to vent. A warm cylinder does not mean the appliance is empty.
+
+## epa 608 practice exam
+
+An **epa 608 practice exam** is the set on this page: **25** questions in a section, and **18 correct** passes it. You can miss **7**. **17 of 25** fails that section even when the others are perfect. The buttons under Quick answers start a set. A score here does not print the card.
+
+The exam wording is the same drill as an EPA 608 practice test. Core, Type I, Type II, and Type III stay four separate scores. Universal is all four, not an average. An EPA-approved organization prints the card. EPA does not, and CertReady does not.
+
+| What people call it | What you sit | Pass |
+| --- | --- | --- |
+| epa 608 practice exam | One section on this page | 18 of 25 |
+| Type II card | Core + Type II | 18 of 25 on each |
+| Universal | Core + Type I + Type II + Type III | 18 of 25 on each |
+
+Three rules still show up on that exam wording. A jug of R-410A is sold to a Section 608 card, not to a driver’s license. A car air conditioner is Section 609, even when the charge is under 5 lb. A 40 lb walk-in is under the 50 lb leak-rate floor, and the venting ban still applies. A refrigerator going to scrap still has to be recovered, including when the compressor will not run.
+
+The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/guides/passing-score).
+
+### Four epa 608 practice exam questions
+
+**1. A counter clerk sells a 25 lb jug of R-410A to a buyer who shows only a driver’s license. What is wrong?**
+
+- A. Nothing. R-410A has no ozone depletion potential, so anyone may buy it
+- B. Most HFC refrigerant, including R-410A, is sold to a Section 608 certified technician. A driver’s license is not that card
+- C. The sale is legal if the jug is under 30 lb
+- D. Only CFC refrigerant is restricted. HFCs are unrestricted
+
+**Answer: B.** Since 2018 the sales restriction covers most HFC refrigerants as well as CFCs and HCFCs. R-410A is an HFC. The buyer needs the Section 608 card. Small cans of motor-vehicle refrigerant follow Section 609, not this counter sale. A practice score does not lift the restriction.
+
+**2. A tech who holds only Type I is asked to recover the refrigerant from a car air conditioner. The charge is 1.5 lb. What is true?**
+
+- A. Type I covers it, because 1.5 lb is under 5 lb
+- B. A car air conditioner is Section 609. Type I does not cover it
+- C. Any 608 card covers a car, because the refrigerant is the same
+- D. Recovery is optional under 2 lb
+
+**Answer: B.** Section 608 Type I is a factory-sealed stationary appliance with 5 lb or less. A motor vehicle air conditioner is Section 609, including a small charge. The 5 lb line does not move a car onto a Type I card.
+
+**3. A 40 lb walk-in cooler lost 8 lb of charge in a year. The owner says the leak-rate table does not apply, so the rest of the charge can be vented during the repair. What is true?**
+
+- A. Both halves are right. Under 50 lb there is no leak rule and no venting ban
+- B. The leak-rate table starts at 50 lb, so this 40 lb box is under that floor. Venting the remaining charge is still illegal
+- C. 8 of 40 is 20%, so the commercial leak rate already requires a repair, and venting is allowed after the repair
+- D. Walk-ins are exempt from recovery
+
+**Answer: B.** The annual leak-rate thresholds apply once the full charge is **50 lb or more**. A 40 lb appliance is under that floor. The venting prohibition does not have that floor. Recover the remaining charge. Do not vent it to finish the job faster.
+
+**4. A shop is scrapping a household refrigerator. The compressor is seized, and a helper wants to cut the process tube and let the charge go because the cabinet is already trash. What has to happen first?**
+
+- A. Nothing. Scrap appliances are exempt from recovery
+- B. Recover the refrigerant. A seized compressor does not make venting legal. With the compressor down, Type I recovery is 80% of the charge
+- C. Recover 90%, the same path as a running compressor
+- D. Vent it if the charge is under 5 lb
+
+**Answer: B.** Refrigerant is recovered before a small appliance is scrapped. A dead compressor changes the recovery percentage. It does not cancel recovery. On a small appliance with a compressor that will not run, recover **80%** of the charge. **90%**, or **4 in. Hg**, is the path when the compressor runs. Under **5 lb** is the Type I size line. It is not a venting exemption.
 
 ## epa 608 practice test type 3
 

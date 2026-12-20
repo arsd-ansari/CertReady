@@ -1247,6 +1247,58 @@ const questions: SeedQuestion[] = [
     "Opening a system that still holds pressure releases refrigerant. Finish recovery to the level that appliance requires, then open it. An HFC is still illegal to vent. A warm cylinder does not mean the appliance is empty.",
     { difficulty: "MEDIUM", tags: ["recovery", "practice-test"], source: "40-cfr-82-f" },
   ),
+  q(
+    C,
+    "A counter clerk sells a 25 lb jug of R-410A to a buyer who shows only a driver's license. What is wrong?",
+    [
+      "Nothing. R-410A has no ozone depletion potential, so anyone may buy it",
+      "Most HFC refrigerant, including R-410A, is sold to a Section 608 certified technician. A driver's license is not that card",
+      "The sale is legal if the jug is under 30 lb",
+      "Only CFC refrigerant is restricted. HFCs are unrestricted",
+    ],
+    1,
+    "Since 2018 the sales restriction covers most HFC refrigerants as well as CFCs and HCFCs. R-410A is an HFC. The buyer needs the Section 608 card. Small cans of motor-vehicle refrigerant follow Section 609, not this counter sale. A practice score does not lift the restriction.",
+    { difficulty: "MEDIUM", tags: ["sales-restriction", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T1,
+    "A tech who holds only Type I is asked to recover the refrigerant from a car air conditioner. The charge is 1.5 lb. What is true?",
+    [
+      "Type I covers it, because 1.5 lb is under 5 lb",
+      "A car air conditioner is Section 609. Type I does not cover it",
+      "Any 608 card covers a car, because the refrigerant is the same",
+      "Recovery is optional under 2 lb",
+    ],
+    1,
+    "Section 608 Type I is a factory-sealed stationary appliance with 5 lb or less. A motor vehicle air conditioner is Section 609, including a small charge. The 5 lb line does not move a car onto a Type I card.",
+    { difficulty: "EASY", tags: ["type-i", "practice-test"], source: "epa-608-overview" },
+  ),
+  q(
+    T2,
+    "A 40 lb walk-in cooler lost 8 lb of charge in a year. The owner says the leak-rate table does not apply, so the rest of the charge can be vented during the repair. What is true?",
+    [
+      "Both halves are right. Under 50 lb there is no leak rule and no venting ban",
+      "The leak-rate table starts at 50 lb, so this 40 lb box is under that floor. Venting the remaining charge is still illegal",
+      "8 of 40 is 20%, so the commercial leak rate already requires a repair, and venting is allowed after the repair",
+      "Walk-ins are exempt from recovery",
+    ],
+    1,
+    "The annual leak-rate thresholds apply once the full charge is 50 lb or more. A 40 lb appliance is under that floor. The venting prohibition does not have that floor. Recover the remaining charge. Do not vent it to finish the job faster.",
+    { difficulty: "MEDIUM", tags: ["leak-repair", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T1,
+    "A shop is scrapping a household refrigerator. The compressor is seized, and a helper wants to cut the process tube and let the charge go because the cabinet is already trash. What has to happen first?",
+    [
+      "Nothing. Scrap appliances are exempt from recovery",
+      "Recover the refrigerant. A seized compressor does not make venting legal. With the compressor down, Type I recovery is 80% of the charge",
+      "Recover 90%, the same path as a running compressor",
+      "Vent it if the charge is under 5 lb",
+    ],
+    1,
+    "Refrigerant is recovered before a small appliance is scrapped. A dead compressor changes the recovery percentage. It does not cancel recovery. On a small appliance with a compressor that will not run, recover 80% of the charge. 90%, or 4 in. Hg, is the path when the compressor runs. Under 5 lb is the Type I size line. It is not a venting exemption.",
+    { difficulty: "MEDIUM", tags: ["recovery", "practice-test"], source: "40-cfr-82-f" },
+  ),
 ];
 
 export const epa608: SeedExam = {
