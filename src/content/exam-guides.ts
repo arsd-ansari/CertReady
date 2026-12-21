@@ -298,7 +298,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with EPA after 608, is the [608 epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording for that drill is the [epa 608 practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with EPA after 608, is the [608 epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording for that drill is the [epa 608 practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The free set is the [free epa 608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -920,6 +920,11 @@ export const EPA_608_PRACTICE_FAQ = [
     answer:
       "An epa 608 practice exam is this page: 25 questions a section, and 18 correct passes. You can miss 7. 17 of 25 fails that section. A score here does not print the card.",
   },
+  {
+    question: "free epa 608 practice test",
+    answer:
+      "A free epa 608 practice test is this page: 25 questions a section, and 18 correct passes. You can miss 7. The free questions need no card and no account. A score here does not print the card.",
+  },
 ];
 
 export const EPA_608_PRACTICE_COPY = `## EPA 608 practice test
@@ -1293,6 +1298,60 @@ The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/
 - D. Vent it if the charge is under 5 lb
 
 **Answer: B.** Refrigerant is recovered before a small appliance is scrapped. A dead compressor changes the recovery percentage. It does not cancel recovery. On a small appliance with a compressor that will not run, recover **80%** of the charge. **90%**, or **4 in. Hg**, is the path when the compressor runs. Under **5 lb** is the Type I size line. It is not a venting exemption.
+
+## free epa 608 practice test
+
+A **free epa 608 practice test** is the set on this page. The free questions need no card and no account. Each section is **25** questions, and **18 correct** passes it. You can miss **7**. **17 of 25** fails that section. A score here does not print the card.
+
+Free means the questions on this page, each with an explanation. It does not mean a PDF of the live form, and it does not mean an official bank. Core, Type I, Type II, and Type III stay four separate scores. The buttons under Quick answers start a free set. An EPA-approved organization prints the card. EPA does not, and CertReady does not.
+
+| What you start | What it costs | Pass |
+| --- | --- | --- |
+| free epa 608 practice test | The free questions on this page | 18 of 25 |
+| One section on the proctored exam | The provider’s fee | 18 of 25 |
+| Universal | Four sections, 100 questions | 18 of 25 on each |
+
+Four rules still show up on a free set. A recovery cylinder past its hydrostatic test date does not get filled. A 12 lb appliance can use system-dependent recovery only because that path stops at **15 lb**, and a 12 lb unit is still Type II if it was charged in the field. Recovery that pulls only vapor leaves the liquid in the receiver. On a low-pressure chiller, air rushing in when you open a fitting means the low side was in a vacuum.
+
+The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/guides/passing-score).
+
+### Four free epa 608 practice test questions
+
+**1. The recovery cylinder’s hydrostatic test date was last month. The tech wants to fill it to 80% for today’s job because the paint still looks fine. What is true?**
+
+- A. An 80% fill is legal on any cylinder that holds pressure
+- B. A recovery cylinder past its hydrostatic test date is not filled. The date, not the paint, decides
+- C. The date matters only above 50 lb of refrigerant
+- D. A gray-and-yellow cylinder never needs a retest
+
+**Answer: B.** Recovery cylinders are DOT containers. Once the hydrostatic test date has passed, the cylinder is not filled, even to **80%**. Paint does not extend the date. The 50 lb line is the leak-rate floor, not a cylinder rule.
+
+**2. A 12 lb packaged unit is recovered with a system-dependent bag. The data plate says the unit was charged in the field. Which statement is true?**
+
+- A. System-dependent recovery is illegal above 5 lb
+- B. System-dependent recovery stops at 15 lb, so 12 lb can use that path. Opening a field-charged unit is still Type II
+- C. Under 15 lb the unit is Type I, so any card can open it
+- D. A recovery bag is required on every appliance under 50 lb
+
+**Answer: B.** Passive, system-dependent recovery is limited to appliances with **15 lb or less**. Twelve pounds is under that line. The Type I line is different: factory-sealed, **5 lb or less**. A field charge fails the small-appliance definition, so the card is Type II. The recovery method does not change the card.
+
+**3. Recovery on a rooftop is slow. The tech is pulling only vapor from the suction line, and the receiver still holds liquid. What should change?**
+
+- A. Keep pulling vapor. Liquid recovery is illegal on R-410A
+- B. Recover the liquid first, then finish with vapor
+- C. Heat the receiver with a torch so the liquid boils faster
+- D. Vent the receiver until the gauge reads 0 psig, then recover vapor
+
+**Answer: B.** Liquid is most of the charge. Pulling only vapor leaves that liquid in the receiver and makes the job crawl. Recover liquid first, then vapor. A torch on a receiver is not a recovery method, and venting is illegal.
+
+**4. An idle R-123 chiller is opened at a fitting, and air rushes in. What does that tell you?**
+
+- A. The machine is overcharged and the relief valve is stuck
+- B. The low side was in a vacuum. Air leaks in, which is why a purge unit exists
+- C. R-123 is stored above 15 psig, so the sound is refrigerant leaving
+- D. Air rushing in means the rupture disc has already opened
+
+**Answer: B.** A low-pressure chiller runs below atmospheric pressure on the low side. Opening it pulls air in. That inward leak is why the machine has a purge unit, and why a purge that never stops is a leak clue. The **15 psig** figure is the rupture-disc setting, not the idle pressure of R-123.
 
 ## epa 608 practice test type 3
 

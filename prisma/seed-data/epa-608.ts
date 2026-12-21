@@ -1299,6 +1299,58 @@ const questions: SeedQuestion[] = [
     "Refrigerant is recovered before a small appliance is scrapped. A dead compressor changes the recovery percentage. It does not cancel recovery. On a small appliance with a compressor that will not run, recover 80% of the charge. 90%, or 4 in. Hg, is the path when the compressor runs. Under 5 lb is the Type I size line. It is not a venting exemption.",
     { difficulty: "MEDIUM", tags: ["recovery", "practice-test"], source: "40-cfr-82-f" },
   ),
+  q(
+    C,
+    "The recovery cylinder's hydrostatic test date was last month. The tech wants to fill it to 80% for today's job because the paint still looks fine. What is true?",
+    [
+      "An 80% fill is legal on any cylinder that holds pressure",
+      "A recovery cylinder past its hydrostatic test date is not filled. The date, not the paint, decides",
+      "The date matters only above 50 lb of refrigerant",
+      "A gray-and-yellow cylinder never needs a retest",
+    ],
+    1,
+    "Recovery cylinders are DOT containers. Once the hydrostatic test date has passed, the cylinder is not filled, even to 80%. Paint does not extend the date. The 50 lb line is the leak-rate floor, not a cylinder rule.",
+    { difficulty: "MEDIUM", tags: ["cylinders", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T2,
+    "A 12 lb packaged unit is recovered with a system-dependent bag. The data plate says the unit was charged in the field. Which statement is true?",
+    [
+      "System-dependent recovery is illegal above 5 lb",
+      "System-dependent recovery stops at 15 lb, so 12 lb can use that path. Opening a field-charged unit is still Type II",
+      "Under 15 lb the unit is Type I, so any card can open it",
+      "A recovery bag is required on every appliance under 50 lb",
+    ],
+    1,
+    "Passive, system-dependent recovery is limited to appliances with 15 lb or less. Twelve pounds is under that line. The Type I line is different: factory-sealed, 5 lb or less. A field charge fails the small-appliance definition, so the card is Type II. The recovery method does not change the card.",
+    { difficulty: "MEDIUM", tags: ["recovery", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T2,
+    "Recovery on a rooftop is slow. The tech is pulling only vapor from the suction line, and the receiver still holds liquid. What should change?",
+    [
+      "Keep pulling vapor. Liquid recovery is illegal on R-410A",
+      "Recover the liquid first, then finish with vapor",
+      "Heat the receiver with a torch so the liquid boils faster",
+      "Vent the receiver until the gauge reads 0 psig, then recover vapor",
+    ],
+    1,
+    "Liquid is most of the charge. Pulling only vapor leaves that liquid in the receiver and makes the job crawl. Recover liquid first, then vapor. A torch on a receiver is not a recovery method, and venting is illegal.",
+    { difficulty: "EASY", tags: ["recovery", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T3,
+    "An idle R-123 chiller is opened at a fitting, and air rushes in. What does that tell you?",
+    [
+      "The machine is overcharged and the relief valve is stuck",
+      "The low side was in a vacuum. Air leaks in, which is why a purge unit exists",
+      "R-123 is stored above 15 psig, so the sound is refrigerant leaving",
+      "Air rushing in means the rupture disc has already opened",
+    ],
+    1,
+    "A low-pressure chiller runs below atmospheric pressure on the low side. Opening it pulls air in. That inward leak is why the machine has a purge unit, and why a purge that never stops is a leak clue. The 15 psig figure is the rupture-disc setting, not the idle pressure of R-123.",
+    { difficulty: "EASY", tags: ["type-iii", "practice-test"], source: "epa-608-overview" },
+  ),
 ];
 
 export const epa608: SeedExam = {
