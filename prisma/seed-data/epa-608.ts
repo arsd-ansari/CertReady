@@ -1351,6 +1351,58 @@ const questions: SeedQuestion[] = [
     "A low-pressure chiller runs below atmospheric pressure on the low side. Opening it pulls air in. That inward leak is why the machine has a purge unit, and why a purge that never stops is a leak clue. The 15 psig figure is the rupture-disc setting, not the idle pressure of R-123.",
     { difficulty: "EASY", tags: ["type-iii", "practice-test"], source: "epa-608-overview" },
   ),
+  q(
+    C,
+    "Recovery is finished and the manifold is still on the ports. A helper cracks the service valves and lets the hose charge hiss into the shop. What is wrong?",
+    [
+      "Nothing. Hose refrigerant is too small to count",
+      "The refrigerant still in the hoses is recovered, or the hoses use low-loss fittings. Opening the valves vents it",
+      "Venting hoses is allowed if the refrigerant is an HFC",
+      "The helper may vent the hoses once the recovery cylinder is warm",
+    ],
+    1,
+    "Refrigerant left in the hoses is still refrigerant. Recover it, or use low-loss fittings so the release stays small. Cracking the valves into the shop is venting. An HFC is still illegal to vent, and a warm cylinder does not empty the hoses.",
+    { difficulty: "MEDIUM", tags: ["recovery", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T2,
+    "A supermarket rack holds 90 lb. Over 12 months the tech adds 22 lb. The owner says the commercial line is 20%, and 22 is under 20, so no repair is due. What is true?",
+    [
+      "The owner is right. 22 lb is under 20, so the rate does not matter",
+      "22 / 90 is about 24%. Commercial refrigeration is 20% once the charge is 50 lb or more, so the leak has to be repaired",
+      "A supermarket rack is comfort cooling, so the line is 10% and 24% fails that line instead",
+      "Leak rates apply only above 200 lb",
+    ],
+    1,
+    "The rate is refrigerant added over 12 months, divided by the full charge. 22 / 90 is about 24%. A supermarket rack is commercial refrigeration, and that line is 20% once the charge is 50 lb or more. 24% is over 20%. The owner compared 22 pounds with the number 20 and skipped the division. Comfort cooling at 10% is a building chiller, not this rack.",
+    { difficulty: "MEDIUM", tags: ["leak-repair", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T1,
+    "A household refrigerator is recovered, and the valves are closed. The low-side gauge climbs from 4 in. Hg back toward 0 psig while the unit sits. What should the tech do?",
+    [
+      "Open the system. 4 in. Hg was reached once, so the appliance is empty",
+      "Wait and recover again. The climb means refrigerant is still boiling out of the oil",
+      "Add nitrogen until the gauge reads 10 psig, then open it",
+      "Vent the remaining vapor. A small appliance under 5 lb may be opened at any pressure",
+    ],
+    1,
+    "Oil holds refrigerant. After the machine stops, that refrigerant boils out and the gauge rises. Wait and recover again until the reading holds. Reaching 4 in. Hg for a moment is not the end of the job if the pressure comes back. Under 5 lb is the Type I size line. It is not permission to vent.",
+    { difficulty: "MEDIUM", tags: ["recovery", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T3,
+    "A tech who holds only Type III is sent to recover a rooftop because a 608 card is a 608 card. What is wrong?",
+    [
+      "Nothing. Any Section 608 card covers every stationary appliance",
+      "Type III is low-pressure chillers. A rooftop is high-pressure Type II equipment, and Type III does not cover it",
+      "A rooftop is Type I if the charge is under 50 lb",
+      "Rooftops are Section 609, so no 608 card applies",
+    ],
+    1,
+    "Type III is the low-pressure card: R-11, R-123, and similar chillers. A rooftop is a high-pressure appliance, so the card is Type II or Universal. The 50 lb line is the leak-rate floor, not a Type I size line. Section 609 is motor-vehicle air conditioning, not a rooftop.",
+    { difficulty: "EASY", tags: ["certification", "practice-test"], source: "epa-608-overview" },
+  ),
 ];
 
 export const epa608: SeedExam = {

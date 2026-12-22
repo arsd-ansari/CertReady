@@ -298,7 +298,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with EPA after 608, is the [608 epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording for that drill is the [epa 608 practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The free set is the [free epa 608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with EPA after 608, is the [608 epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording for that drill is the [epa 608 practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The free set is the [free epa 608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The question wording for that drill is the [epa 608 practice questions](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -925,6 +925,11 @@ export const EPA_608_PRACTICE_FAQ = [
     answer:
       "A free epa 608 practice test is this page: 25 questions a section, and 18 correct passes. You can miss 7. The free questions need no card and no account. A score here does not print the card.",
   },
+  {
+    question: "epa 608 practice questions",
+    answer:
+      "epa 608 practice questions are the sets on this page: 25 questions a section, and 18 correct passes. You can miss 7. They are original questions, not the live exam. A score here does not print the card.",
+  },
 ];
 
 export const EPA_608_PRACTICE_COPY = `## EPA 608 practice test
@@ -1352,6 +1357,60 @@ The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/
 - D. Air rushing in means the rupture disc has already opened
 
 **Answer: B.** A low-pressure chiller runs below atmospheric pressure on the low side. Opening it pulls air in. That inward leak is why the machine has a purge unit, and why a purge that never stops is a leak clue. The **15 psig** figure is the rupture-disc setting, not the idle pressure of R-123.
+
+## epa 608 practice questions
+
+**epa 608 practice questions** are the sets on this page. Each section is **25** questions, and **18 correct** passes it. You can miss **7**. **17 of 25** fails that section. The items are original. They are not the live form, not an ESCO bank, and not a PDF of official answers. A score here does not print the card.
+
+People type that phrase when they want the questions, not a course outline. The buttons under Quick answers start a set. Core, Type I, Type II, and Type III stay four separate scores. Universal is all four. An EPA-approved organization prints the card. EPA does not, and CertReady does not.
+
+| What people ask for | What this page gives | Pass |
+| --- | --- | --- |
+| epa 608 practice questions | Original questions, with the answer after you mark one | 18 of 25 |
+| One section on the proctored exam | The provider’s booklet | 18 of 25 |
+| Universal | Four sections, 100 questions | 18 of 25 on each |
+
+Four rules still show up in those questions. Refrigerant left in the hoses is recovered, not hissed into the shop. A 90 lb supermarket rack that takes 22 lb in a year is over the 20% commercial leak rate. A gauge that climbs after recovery means refrigerant is still leaving the oil. A Type III card does not open a rooftop.
+
+The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/guides/passing-score).
+
+### Four epa 608 practice questions
+
+**1. Recovery is finished and the manifold is still on the ports. A helper cracks the service valves and lets the hose charge hiss into the shop. What is wrong?**
+
+- A. Nothing. Hose refrigerant is too small to count
+- B. The refrigerant still in the hoses is recovered, or the hoses use low-loss fittings. Opening the valves vents it
+- C. Venting hoses is allowed if the refrigerant is an HFC
+- D. The helper may vent the hoses once the recovery cylinder is warm
+
+**Answer: B.** Refrigerant left in the hoses is still refrigerant. Recover it, or use low-loss fittings so the release stays small. Cracking the valves into the shop is venting. An HFC is still illegal to vent, and a warm cylinder does not empty the hoses.
+
+**2. A supermarket rack holds 90 lb. Over 12 months the tech adds 22 lb. The owner says the commercial line is 20%, and 22 is under 20, so no repair is due. What is true?**
+
+- A. The owner is right. 22 lb is under 20, so the rate does not matter
+- B. 22 / 90 is about 24%. Commercial refrigeration is 20% once the charge is 50 lb or more, so the leak has to be repaired
+- C. A supermarket rack is comfort cooling, so the line is 10% and 24% fails that line instead
+- D. Leak rates apply only above 200 lb
+
+**Answer: B.** The rate is refrigerant added over 12 months, divided by the full charge. 22 / 90 is about **24%**. A supermarket rack is commercial refrigeration, and that line is **20%** once the charge is **50 lb or more**. 24% is over 20%. The owner compared 22 pounds with the number 20 and skipped the division. Comfort cooling at 10% is a building chiller, not this rack.
+
+**3. A household refrigerator is recovered, and the valves are closed. The low-side gauge climbs from 4 in. Hg back toward 0 psig while the unit sits. What should the tech do?**
+
+- A. Open the system. 4 in. Hg was reached once, so the appliance is empty
+- B. Wait and recover again. The climb means refrigerant is still boiling out of the oil
+- C. Add nitrogen until the gauge reads 10 psig, then open it
+- D. Vent the remaining vapor. A small appliance under 5 lb may be opened at any pressure
+
+**Answer: B.** Oil holds refrigerant. After the machine stops, that refrigerant boils out and the gauge rises. Wait and recover again until the reading holds. Reaching **4 in. Hg** for a moment is not the end of the job if the pressure comes back. Under **5 lb** is the Type I size line. It is not permission to vent.
+
+**4. A tech who holds only Type III is sent to recover a rooftop because a 608 card is a 608 card. What is wrong?**
+
+- A. Nothing. Any Section 608 card covers every stationary appliance
+- B. Type III is low-pressure chillers. A rooftop is high-pressure Type II equipment, and Type III does not cover it
+- C. A rooftop is Type I if the charge is under 50 lb
+- D. Rooftops are Section 609, so no 608 card applies
+
+**Answer: B.** Type III is the low-pressure card: R-11, R-123, and similar chillers. A rooftop is a high-pressure appliance, so the card is Type II or Universal. The 50 lb line is the leak-rate floor, not a Type I size line. Section 609 is motor-vehicle air conditioning, not a rooftop.
 
 ## epa 608 practice test type 3
 
