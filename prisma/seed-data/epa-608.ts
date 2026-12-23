@@ -1403,6 +1403,58 @@ const questions: SeedQuestion[] = [
     "Type III is the low-pressure card: R-11, R-123, and similar chillers. A rooftop is a high-pressure appliance, so the card is Type II or Universal. The 50 lb line is the leak-rate floor, not a Type I size line. Section 609 is motor-vehicle air conditioning, not a rooftop.",
     { difficulty: "EASY", tags: ["certification", "practice-test"], source: "epa-608-overview" },
   ),
+  q(
+    C,
+    "The nitrogen cart is empty. A helper wheels over a green oxygen cylinder to pressure-test a split. What should the tech do?",
+    [
+      "Use the oxygen, cracked open slowly",
+      "Stop. Leak-test pressure is dry nitrogen on a regulator with a relief valve. Oxygen can react with refrigerant oil",
+      "Use shop air if the gauge stays under 50 psig",
+      "Skip the leak test and charge the system",
+    ],
+    1,
+    "Dry nitrogen is inert. Oxygen or compressed air can react with refrigerant oil under pressure and add moisture. A slow crack of the oxygen valve does not make that safe. Shop air is not a substitute, and charging a system that was never leak-tested skips the check.",
+    { difficulty: "EASY", tags: ["safety", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T1,
+    "A household freezer holds 3 lb of R-134a, and the compressor is running. The Type I recovery requirement is at least:",
+    [
+      "80% of the charge",
+      "90% of the charge, or 4 in. Hg vacuum",
+      "25 mm Hg absolute",
+      "0 psig, then vent the rest",
+    ],
+    1,
+    "A running compressor on a small appliance is the 90% path, or 4 in. Hg. 80% is the path when the compressor will not run. 25 mm Hg absolute is a Type III evacuation number. Venting the rest is illegal. Under 5 lb is the Type I size line. It is not permission to leave refrigerant in the cabinet.",
+    { difficulty: "EASY", tags: ["recovery", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T2,
+    "A 3-ton split was charged on the roof with 7 lb of R-410A. A helper says 7 lb is close to 5, so a Type I card is enough to open it. What is true?",
+    [
+      "The helper is right. Under 10 lb is Type I",
+      "The split was charged in the field, and 7 lb is over 5 lb. Opening it is Type II",
+      "R-410A makes every appliance Type III",
+      "Under 15 lb the venting ban does not apply",
+    ],
+    1,
+    "A small appliance was manufactured, charged, and hermetically sealed in a factory with 5 lb or less. This split fails both the factory seal and the 5 lb line. Type II is the card. The 15 lb figure is the system-dependent recovery limit, not a certification type, and the venting ban still applies.",
+    { difficulty: "MEDIUM", tags: ["certification", "practice-test"], source: "epa-608-overview" },
+  ),
+  q(
+    T3,
+    "A nitrogen leak test on an idle R-123 chiller reaches 12 psig and is still climbing. What should the tech do?",
+    [
+      "Keep going to 25 psig so the leak is easier to hear",
+      "Stop. A low-pressure chiller leak test stays at or below 10 psig. The rupture disc opens at 15 psig",
+      "Raise the shell to 15 psig, because that is the rupture-disc setting",
+      "Switch to oxygen. Nitrogen is illegal on Type III machines",
+    ],
+    1,
+    "Stay at or below 10 psig. The rupture disc is typically set at 15 psig, so 12 psig is already past the leak-test cap and close to lifting the disc. The disc setting is not a target pressure. Oxygen is never the test gas.",
+    { difficulty: "MEDIUM", tags: ["type-iii", "practice-test"], source: "40-cfr-82-f" },
+  ),
 ];
 
 export const epa608: SeedExam = {

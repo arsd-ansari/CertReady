@@ -298,7 +298,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with EPA after 608, is the [608 epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording for that drill is the [epa 608 practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The free set is the [free epa 608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The question wording for that drill is the [epa 608 practice questions](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with EPA after 608, is the [608 epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording for that drill is the [epa 608 practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The free set is the [free epa 608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The question wording for that drill is the [epa 608 practice questions](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same free set, with free after 608, is the [epa 608 free practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -930,6 +930,11 @@ export const EPA_608_PRACTICE_FAQ = [
     answer:
       "epa 608 practice questions are the sets on this page: 25 questions a section, and 18 correct passes. You can miss 7. They are original questions, not the live exam. A score here does not print the card.",
   },
+  {
+    question: "epa 608 free practice test",
+    answer:
+      "An epa 608 free practice test is this page: 25 questions a section, and 18 correct passes. You can miss 7. The free questions need no card and no account. A score here does not print the card.",
+  },
 ];
 
 export const EPA_608_PRACTICE_COPY = `## EPA 608 practice test
@@ -1411,6 +1416,60 @@ The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/
 - D. Rooftops are Section 609, so no 608 card applies
 
 **Answer: B.** Type III is the low-pressure card: R-11, R-123, and similar chillers. A rooftop is a high-pressure appliance, so the card is Type II or Universal. The 50 lb line is the leak-rate floor, not a Type I size line. Section 609 is motor-vehicle air conditioning, not a rooftop.
+
+## epa 608 free practice test
+
+An **epa 608 free practice test** is the set on this page. Each section is **25** questions, and **18 correct** passes it. You can miss **7**. **17 of 25** fails that section. The free questions need no card and no account. A score here does not print the card.
+
+Free means the questions on this page, each with an explanation after you mark one. It does not mean a PDF of the live form, and it does not mean an official bank. Core, Type I, Type II, and Type III stay four separate scores. Universal is all four. The buttons under Quick answers start a free set. An EPA-approved organization prints the card. EPA does not, and CertReady does not.
+
+| What people type | What this page gives | Pass |
+| --- | --- | --- |
+| epa 608 free practice test | The free questions on this page | 18 of 25 |
+| One section on the proctored exam | The provider’s booklet | 18 of 25 |
+| Universal | Four sections, 100 questions | 18 of 25 on each |
+
+Four rules still show up on that free set. Leak-test pressure is dry nitrogen, never oxygen. A factory-sealed freezer with 3 lb and a running compressor is recovered to 90%, or 4 in. Hg. A field-charged split is Type II even when the charge is modest. A low-pressure chiller leak test stays at or below 10 psig.
+
+The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/guides/passing-score).
+
+### Four epa 608 free practice test questions
+
+**1. The nitrogen cart is empty. A helper wheels over a green oxygen cylinder to pressure-test a split. What should the tech do?**
+
+- A. Use the oxygen, cracked open slowly
+- B. Stop. Leak-test pressure is dry nitrogen on a regulator with a relief valve. Oxygen can react with refrigerant oil
+- C. Use shop air if the gauge stays under 50 psig
+- D. Skip the leak test and charge the system
+
+**Answer: B.** Dry nitrogen is inert. Oxygen or compressed air can react with refrigerant oil under pressure and add moisture. A slow crack of the oxygen valve does not make that safe. Shop air is not a substitute, and charging a system that was never leak-tested skips the check.
+
+**2. A household freezer holds 3 lb of R-134a, and the compressor is running. The Type I recovery requirement is at least:**
+
+- A. 80% of the charge
+- B. 90% of the charge, or 4 in. Hg vacuum
+- C. 25 mm Hg absolute
+- D. 0 psig, then vent the rest
+
+**Answer: B.** A running compressor on a small appliance is the **90%** path, or **4 in. Hg**. **80%** is the path when the compressor will not run. **25 mm Hg absolute** is a Type III evacuation number. Venting the rest is illegal. Under **5 lb** is the Type I size line. It is not permission to leave refrigerant in the cabinet.
+
+**3. A 3-ton split was charged on the roof with 7 lb of R-410A. A helper says 7 lb is close to 5, so a Type I card is enough to open it. What is true?**
+
+- A. The helper is right. Under 10 lb is Type I
+- B. The split was charged in the field, and 7 lb is over 5 lb. Opening it is Type II
+- C. R-410A makes every appliance Type III
+- D. Under 15 lb the venting ban does not apply
+
+**Answer: B.** A small appliance was manufactured, charged, and hermetically sealed in a factory with **5 lb or less**. This split fails both the factory seal and the 5 lb line. Type II is the card. The **15 lb** figure is the system-dependent recovery limit, not a certification type, and the venting ban still applies.
+
+**4. A nitrogen leak test on an idle R-123 chiller reaches 12 psig and is still climbing. What should the tech do?**
+
+- A. Keep going to 25 psig so the leak is easier to hear
+- B. Stop. A low-pressure chiller leak test stays at or below 10 psig. The rupture disc opens at 15 psig
+- C. Raise the shell to 15 psig, because that is the rupture-disc setting
+- D. Switch to oxygen. Nitrogen is illegal on Type III machines
+
+**Answer: B.** Stay at or below **10 psig**. The rupture disc is typically set at **15 psig**, so 12 psig is already past the leak-test cap and close to lifting the disc. The disc setting is not a target pressure. Oxygen is never the test gas.
 
 ## epa 608 practice test type 3
 
