@@ -298,7 +298,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with EPA after 608, is the [608 epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording for that drill is the [epa 608 practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The free set is the [free epa 608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The question wording for that drill is the [epa 608 practice questions](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same free set, with free after 608, is the [epa 608 free practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with EPA after 608, is the [608 epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording for that drill is the [epa 608 practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The free set is the [free epa 608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The question wording for that drill is the [epa 608 practice questions](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same free set, with free after 608, is the [epa 608 free practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The sitting those drills are for is the [epa 608 test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -935,6 +935,11 @@ export const EPA_608_PRACTICE_FAQ = [
     answer:
       "An epa 608 free practice test is this page: 25 questions a section, and 18 correct passes. You can miss 7. The free questions need no card and no account. A score here does not print the card.",
   },
+  {
+    question: "epa 608 test",
+    answer:
+      "An epa 608 test is the proctored Section 608 exam: 25 questions a section, and 18 correct passes. You can miss 7. This page is the practice for that test. A score here does not print the card.",
+  },
 ];
 
 export const EPA_608_PRACTICE_COPY = `## EPA 608 practice test
@@ -1470,6 +1475,60 @@ The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/
 - D. Switch to oxygen. Nitrogen is illegal on Type III machines
 
 **Answer: B.** Stay at or below **10 psig**. The rupture disc is typically set at **15 psig**, so 12 psig is already past the leak-test cap and close to lifting the disc. The disc setting is not a target pressure. Oxygen is never the test gas.
+
+## epa 608 test
+
+An **epa 608 test** is the proctored Section 608 exam. This page is the practice for that test, not the sitting that prints the card. Each section is **25** questions, and **18 correct** passes it. You can miss **7**. **17 of 25** fails that section. Core is on every card. Type I, Type II, and Type III follow the machine. Universal is all four.
+
+People type epa 608 test when they want the exam itself. The buttons under Quick answers start a practice set. An EPA-approved organization gives the real test. EPA does not, and CertReady does not. Motor-vehicle air conditioning is Section 609, a different test.
+
+| What people type | What this page is | Pass |
+| --- | --- | --- |
+| epa 608 test | Practice for the proctored Section 608 exam | 18 of 25 |
+| One section on that exam | The provider’s booklet | 18 of 25 |
+| Universal | Four sections, 100 questions | 18 of 25 on each |
+
+Four rules still show up on that test. Refrigerant that will change owners is reclaimed to AHRI 700. A factory-sealed dehumidifier with 4 lb is Type I even on R-410A. A 70 lb comfort-cooling split that takes 9 lb in a year is over the 10% line. An evacuated R-123 chiller is charged with vapor first.
+
+The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/guides/passing-score).
+
+### Four epa 608 test questions
+
+**1. A shop recovered 18 lb of R-22 from one customer’s rooftop, filtered the oil out on site, and wants to sell that cylinder to a different contractor. What has to happen first?**
+
+- A. Nothing. Filtering the oil is enough to sell it
+- B. The refrigerant is reclaimed to AHRI 700 and chemically verified before it changes owners
+- C. It can be sold if the cylinder is filled only to 80%
+- D. A Type I card is enough, because 18 lb is under 50 lb
+
+**Answer: B.** Recycling is on-site cleaning for reuse in equipment owned by the same person. A sale to a new owner needs reclaiming to **AHRI 700**. The **80%** fill is a cylinder rule. The **50 lb** line is the leak-rate floor, not a sales rule.
+
+**2. A factory-sealed dehumidifier holds 4 lb of R-410A. A helper says R-410A is high pressure, so the card is Type II. What is true?**
+
+- A. The helper is right. Any high-pressure refrigerant is Type II
+- B. The unit was factory-sealed with 4 lb, so opening it is Type I
+- C. Dehumidifiers are Type III because they pull water from air
+- D. Under 5 lb no card is required
+
+**Answer: B.** Type I is factory-manufactured, factory-charged, hermetically sealed, **5 lb or less**. The refrigerant name does not move a sealed 4 lb dehumidifier to Type II. Type II is equipment that is not a small appliance. Under **5 lb** does not cancel the card.
+
+**3. A 70 lb split cools an office. Over 12 months the tech adds 9 lb. The owner says 9 is under 10, so the 10% comfort-cooling line is not crossed. What is true?**
+
+- A. The owner is right. 9 lb is under 10
+- B. 9 / 70 is about 13%. Comfort cooling is 10% once the charge is 50 lb or more, so the leak has to be repaired
+- C. An office split is commercial refrigeration, so the line is 20% and 13% is fine
+- D. Leak rates apply only to chillers
+
+**Answer: B.** The rate is pounds added divided by the full charge. 9 / 70 is about **13%**, over **10%**. Comparing 9 pounds with the number 10 skips the division. An office split is comfort cooling, not commercial refrigeration. The charge clears **50 lb**, so the leak has to be repaired.
+
+**4. An R-123 chiller is sitting at 25 mm Hg absolute after a major repair. The tech wants to dump liquid into the evaporator to finish faster. What should happen?**
+
+- A. Dump the liquid. The vacuum will pull it in
+- B. Charge vapor first until the water in the tubes cannot freeze, then liquid
+- C. Charge liquid first, because vapor charging is only for Type II
+- D. Break the vacuum with oxygen, then add liquid
+
+**Answer: B.** Liquid flashed into a deep vacuum boils and can freeze the water in the tubes. Charge vapor first until the saturation temperature is above **32°F**, then liquid. **25 mm Hg absolute** is the evacuation level, not a reason to skip vapor charging. Oxygen is never the gas.
 
 ## epa 608 practice test type 3
 

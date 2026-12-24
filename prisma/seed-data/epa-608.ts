@@ -1455,6 +1455,58 @@ const questions: SeedQuestion[] = [
     "Stay at or below 10 psig. The rupture disc is typically set at 15 psig, so 12 psig is already past the leak-test cap and close to lifting the disc. The disc setting is not a target pressure. Oxygen is never the test gas.",
     { difficulty: "MEDIUM", tags: ["type-iii", "practice-test"], source: "40-cfr-82-f" },
   ),
+  q(
+    C,
+    "A shop recovered 18 lb of R-22 from one customer's rooftop, filtered the oil out on site, and wants to sell that cylinder to a different contractor. What has to happen first?",
+    [
+      "Nothing. Filtering the oil is enough to sell it",
+      "The refrigerant is reclaimed to AHRI 700 and chemically verified before it changes owners",
+      "It can be sold if the cylinder is filled only to 80%",
+      "A Type I card is enough, because 18 lb is under 50 lb",
+    ],
+    1,
+    "Recycling is on-site cleaning for reuse in equipment owned by the same person. A sale to a new owner needs reclaiming to AHRI 700. The 80% fill is a cylinder rule. The 50 lb line is the leak-rate floor, not a sales rule.",
+    { difficulty: "MEDIUM", tags: ["recovery", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T1,
+    "A factory-sealed dehumidifier holds 4 lb of R-410A. A helper says R-410A is high pressure, so the card is Type II. What is true?",
+    [
+      "The helper is right. Any high-pressure refrigerant is Type II",
+      "The unit was factory-sealed with 4 lb, so opening it is Type I",
+      "Dehumidifiers are Type III because they pull water from air",
+      "Under 5 lb no card is required",
+    ],
+    1,
+    "Type I is factory-manufactured, factory-charged, hermetically sealed, 5 lb or less. The refrigerant name does not move a sealed 4 lb dehumidifier to Type II. Type II is equipment that is not a small appliance. Under 5 lb does not cancel the card.",
+    { difficulty: "EASY", tags: ["certification", "practice-test"], source: "epa-608-overview" },
+  ),
+  q(
+    T2,
+    "A 70 lb split cools an office. Over 12 months the tech adds 9 lb. The owner says 9 is under 10, so the 10% comfort-cooling line is not crossed. What is true?",
+    [
+      "The owner is right. 9 lb is under 10",
+      "9 / 70 is about 13%. Comfort cooling is 10% once the charge is 50 lb or more, so the leak has to be repaired",
+      "An office split is commercial refrigeration, so the line is 20% and 13% is fine",
+      "Leak rates apply only to chillers",
+    ],
+    1,
+    "The rate is pounds added divided by the full charge. 9 / 70 is about 13%, over 10%. Comparing 9 pounds with the number 10 skips the division. An office split is comfort cooling, not commercial refrigeration. The charge clears 50 lb, so the leak has to be repaired.",
+    { difficulty: "MEDIUM", tags: ["leak-repair", "practice-test"], source: "epa-leak-repair" },
+  ),
+  q(
+    T3,
+    "An R-123 chiller is sitting at 25 mm Hg absolute after a major repair. The tech wants to dump liquid into the evaporator to finish faster. What should happen?",
+    [
+      "Dump the liquid. The vacuum will pull it in",
+      "Charge vapor first until the water in the tubes cannot freeze, then liquid",
+      "Charge liquid first, because vapor charging is only for Type II",
+      "Break the vacuum with oxygen, then add liquid",
+    ],
+    1,
+    "Liquid flashed into a deep vacuum boils and can freeze the water in the tubes. Charge vapor first until the saturation temperature is above 32°F, then liquid. 25 mm Hg absolute is the evacuation level, not a reason to skip vapor charging. Oxygen is never the gas.",
+    { difficulty: "MEDIUM", tags: ["charging", "practice-test"], source: "40-cfr-82-f" },
+  ),
 ];
 
 export const epa608: SeedExam = {
