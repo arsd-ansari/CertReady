@@ -175,6 +175,11 @@ export default async function HomePage() {
           />
           <GuideLink
             href="/exams/epa-608/practice-test"
+            title="epa practice test"
+            text="Section 608 practice: 25 questions a section, 18 to pass. Section 609 is a different test. A score there does not print the card."
+          />
+          <GuideLink
+            href="/exams/epa-608/practice-test"
             title="608 certification practice test"
             text="25 questions a section, 18 to pass. A Type II card is Core plus Type II. Universal is four sections. A score here does not print the card."
           />

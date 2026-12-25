@@ -1507,6 +1507,58 @@ const questions: SeedQuestion[] = [
     "Liquid flashed into a deep vacuum boils and can freeze the water in the tubes. Charge vapor first until the saturation temperature is above 32°F, then liquid. 25 mm Hg absolute is the evacuation level, not a reason to skip vapor charging. Oxygen is never the gas.",
     { difficulty: "MEDIUM", tags: ["charging", "practice-test"], source: "40-cfr-82-f" },
   ),
+  q(
+    C,
+    "A helper says R-410A can be vented because it has no chlorine and an ozone-depletion potential of zero. What is true?",
+    [
+      "The helper is right. Zero ODP means the venting ban does not apply",
+      "R-410A still may not be vented. Zero ODP does not cancel the venting ban",
+      "Only CFCs are covered. HFCs can be vented after recovery of half the charge",
+      "R-410A can be vented if the appliance is under 5 lb",
+    ],
+    1,
+    "Ozone-depletion potential and the venting ban are different rules. R-410A is an HFC with zero ODP, and it is still illegal to vent. The 5 lb line decides Type I versus Type II. It is not permission to release the charge.",
+    { difficulty: "EASY", tags: ["recovery", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T1,
+    "A factory-sealed drinking fountain holds 12 ounces of R-134a. The compressor will not start. The Type I recovery requirement is at least:",
+    [
+      "90% of the charge, or 4 in. Hg vacuum",
+      "80% of the charge",
+      "25 mm Hg absolute",
+      "0 psig, then vent the rest",
+    ],
+    1,
+    "A compressor that will not run is the 80% path. 90%, or 4 in. Hg, is the path when the compressor runs. 25 mm Hg absolute is a Type III evacuation number. Venting the rest is illegal. Under 5 lb is the Type I size line. It is not permission to leave the charge in the cabinet.",
+    { difficulty: "EASY", tags: ["recovery", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T2,
+    "A 60 lb rooftop cools a retail store. Over 12 months the tech adds 8 lb. The owner says 8 is under 10, so the 10% comfort-cooling line is not crossed. What is true?",
+    [
+      "The owner is right. 8 lb is under 10",
+      "8 / 60 is about 13%. Comfort cooling is 10% once the charge is 50 lb or more, so the leak has to be repaired",
+      "A store rooftop is commercial refrigeration, so the line is 20% and 13% is fine",
+      "Leak rates apply only to chillers",
+    ],
+    1,
+    "The rate is pounds added divided by the full charge. 8 / 60 is about 13%, over 10%. Comparing 8 pounds with the number 10 skips the division. A store rooftop that cools the building is comfort cooling, not commercial refrigeration. The charge clears 50 lb, so the leak has to be repaired.",
+    { difficulty: "MEDIUM", tags: ["leak-repair", "practice-test"], source: "epa-leak-repair" },
+  ),
+  q(
+    T3,
+    "After a major repair, an R-123 chiller is pulled to 25 mm Hg absolute. Overnight the pressure rises and stops near 0 psig. What does that rise mean?",
+    [
+      "Moisture only, because the rise stopped before it passed 0 psig",
+      "A leak. A rise that stops near atmospheric pressure means air entered the vacuum",
+      "The rupture disc opened. The disc is set at 0 psig",
+      "Normal. Type III machines sit at 0 psig when they are idle",
+    ],
+    1,
+    "A small rise that stops below atmospheric pressure can be moisture boiling off. A rise that continues to about 0 psig means air entered, so the machine has a leak. The rupture disc is typically set at 15 psig, not at 0. An idle low-pressure chiller is not supposed to climb from a deep vacuum to atmospheric pressure.",
+    { difficulty: "MEDIUM", tags: ["type-iii", "practice-test"], source: "40-cfr-82-f" },
+  ),
 ];
 
 export const epa608: SeedExam = {
