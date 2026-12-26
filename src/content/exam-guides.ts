@@ -298,7 +298,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with EPA after 608, is the [608 epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording for that drill is the [epa 608 practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The free set is the [free epa 608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The question wording for that drill is the [epa 608 practice questions](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same free set, with free after 608, is the [epa 608 free practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The sitting those drills are for is the [epa 608 test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The shorter search for that same drill is the [epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with EPA after 608, is the [608 epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording for that drill is the [epa 608 practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The free set is the [free epa 608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The question wording for that drill is the [epa 608 practice questions](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same free set, with free after 608, is the [epa 608 free practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The sitting those drills are for is the [epa 608 test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The shorter search for that same drill is the [epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording with 608 first is the [608 epa practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -945,6 +945,11 @@ export const EPA_608_PRACTICE_FAQ = [
     answer:
       "An epa practice test on this page is the Section 608 drill: 25 questions a section, and 18 correct passes. You can miss 7. Motor-vehicle air conditioning is Section 609, a different test. A score here does not print the card.",
   },
+  {
+    question: "608 epa practice exam",
+    answer:
+      "A 608 epa practice exam is this page: 25 questions a section, and 18 correct passes. You can miss 7. 17 of 25 fails that section. A score here does not print the card.",
+  },
 ];
 
 export const EPA_608_PRACTICE_COPY = `## EPA 608 practice test
@@ -1588,6 +1593,60 @@ The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/
 - D. Normal. Type III machines sit at 0 psig when they are idle
 
 **Answer: B.** A small rise that stops below atmospheric pressure can be moisture boiling off. A rise that continues to about **0 psig** means air entered, so the machine has a leak. The rupture disc is typically set at **15 psig**, not at 0. An idle low-pressure chiller is not supposed to climb from a deep vacuum to atmospheric pressure.
+
+## 608 epa practice exam
+
+A **608 epa practice exam** is the set on this page: **25** questions in a section, and **18 correct** passes it. You can miss **7**. **17 of 25** fails that section even when the others are perfect. The buttons under Quick answers start a set. A score here does not print the card.
+
+People type 608 epa practice exam when they want the Section 608 drill with the number first. It is the same sitting as an EPA 608 practice test. Core, Type I, Type II, and Type III stay four separate scores. Universal is all four, not an average. An EPA-approved organization prints the card. EPA does not, and CertReady does not.
+
+| What people type | What this page is | Pass |
+| --- | --- | --- |
+| 608 epa practice exam | One section on this page | 18 of 25 |
+| Type II card | Core + Type II | 18 of 25 on each |
+| Universal | Core + Type I + Type II + Type III | 18 of 25 on each |
+
+Four rules still decide that exam. Refrigerant cleaned on site with a filter-drier is recycled, and it may go back only into equipment of the same owner. A factory-sealed window unit with **3 lb** of R-410A stays Type I. A **100 lb** supermarket rack that takes **22 lb** in a year is over the **20%** commercial-refrigeration line. A low-pressure chiller leak test stays at or below **10 psig**.
+
+The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/guides/passing-score).
+
+### Four 608 epa practice exam questions
+
+**1. A shop recovers R-22 from a customer's rooftop, cleans it on site with oil separation and a filter-drier, and wants to sell that refrigerant to a different shop. What is true?**
+
+- A. On-site cleaning is reclaim, so the sale is allowed
+- B. That refrigerant was recycled. Recycled refrigerant may return only to equipment of the same owner. A sale to a new owner needs reclaim to AHRI 700
+- C. Any cleaned refrigerant can change owners if the cylinder is gray and yellow
+- D. R-22 can be sold after recovery with no cleaning
+
+**Answer: B.** Recycling is oil separation and filtration, usually on site. Reclaiming is reprocessing to **AHRI 700** and verifying it with a chemical analysis. Only reclaimed refrigerant can change ownership. The cylinder color does not replace that rule.
+
+**2. A window unit left the factory sealed with 3 lb of R-410A. A tech opens it to replace a starting capacitor. Which card covers that opening?**
+
+- A. Type II, because R-410A is a high-pressure refrigerant
+- B. Type I. The unit was factory sealed with 5 lb or less, so the refrigerant name does not move it to Type II
+- C. Type III, because a window unit is a small chiller
+- D. Section 609, because the unit plugs into a wall
+
+**Answer: B.** Type I is factory-sealed equipment with **5 lb or less**. R-410A being high-pressure does not override the factory seal and the charge. A field-charged split on R-410A would be Type II. A window unit is not a chiller and it is not motor-vehicle air conditioning.
+
+**3. A 100 lb supermarket rack holds refrigerant for the cases. Over 12 months the tech adds 22 lb. Which statement is true?**
+
+- A. 22% is under 30%, so no repair is required
+- B. 22 / 100 is 22%. Commercial refrigeration is 20% once the charge is 50 lb or more, so the leak has to be repaired
+- C. A supermarket rack is comfort cooling, so the line is 10% and 22% fails for that reason only
+- D. Leak rates apply only above 200 lb
+
+**Answer: B.** The rate is pounds added divided by the full charge. **22 / 100** is **22%**. A rack that cools cases is commercial refrigeration, so the line is **20%**, not 10% and not 30%. The charge clears **50 lb**, so the leak has to be repaired. **200 lb** is an evacuation-table number, not the leak-rate floor.
+
+**4. A tech wants to leak-test a low-pressure chiller at 12 psig so a small leak shows faster. What is true?**
+
+- A. 12 psig is fine. The rupture disc opens at 15 psig, so anything under 15 is safe
+- B. Stay at or below 10 psig. 12 psig is already past the leak-test cap and close to the disc
+- C. Low-pressure chillers are leak-tested at 25 mm Hg absolute
+- D. Any pressure under 50 psig is allowed on Type III
+
+**Answer: B.** The Type III leak test stays at or below about **10 psig**. The rupture disc typically opens at **15 psig**. Using 12 psig to "see the leak faster" risks lifting the disc and dumping the charge. **25 mm Hg absolute** is the evacuation level before a major repair, not a leak-test pressure.
 
 ## epa 608 practice test type 3
 

@@ -1559,6 +1559,58 @@ const questions: SeedQuestion[] = [
     "A small rise that stops below atmospheric pressure can be moisture boiling off. A rise that continues to about 0 psig means air entered, so the machine has a leak. The rupture disc is typically set at 15 psig, not at 0. An idle low-pressure chiller is not supposed to climb from a deep vacuum to atmospheric pressure.",
     { difficulty: "MEDIUM", tags: ["type-iii", "practice-test"], source: "40-cfr-82-f" },
   ),
+  q(
+    C,
+    "A shop recovers R-22 from a customer's rooftop, cleans it on site with oil separation and a filter-drier, and wants to sell that refrigerant to a different shop. What is true?",
+    [
+      "On-site cleaning is reclaim, so the sale is allowed",
+      "That refrigerant was recycled. Recycled refrigerant may return only to equipment of the same owner. A sale to a new owner needs reclaim to AHRI 700",
+      "Any cleaned refrigerant can change owners if the cylinder is gray and yellow",
+      "R-22 can be sold after recovery with no cleaning",
+    ],
+    1,
+    "Recycling is oil separation and filtration, usually on site. Reclaiming is reprocessing to AHRI 700 and verifying it with a chemical analysis. Only reclaimed refrigerant can change ownership. The cylinder color does not replace that rule.",
+    { difficulty: "MEDIUM", tags: ["recovery", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T1,
+    "A window unit left the factory sealed with 3 lb of R-410A. A tech opens it to replace a starting capacitor. Which card covers that opening?",
+    [
+      "Type II, because R-410A is a high-pressure refrigerant",
+      "Type I. The unit was factory sealed with 5 lb or less, so the refrigerant name does not move it to Type II",
+      "Type III, because a window unit is a small chiller",
+      "Section 609, because the unit plugs into a wall",
+    ],
+    1,
+    "Type I is factory-sealed equipment with 5 lb or less. R-410A being high-pressure does not override the factory seal and the charge. A field-charged split on R-410A would be Type II. A window unit is not a chiller and it is not motor-vehicle air conditioning.",
+    { difficulty: "EASY", tags: ["type-i", "practice-test"], source: "epa-608-overview" },
+  ),
+  q(
+    T2,
+    "A 100 lb supermarket rack holds refrigerant for the cases. Over 12 months the tech adds 22 lb. Which statement is true?",
+    [
+      "22% is under 30%, so no repair is required",
+      "22 / 100 is 22%. Commercial refrigeration is 20% once the charge is 50 lb or more, so the leak has to be repaired",
+      "A supermarket rack is comfort cooling, so the line is 10% and 22% fails for that reason only",
+      "Leak rates apply only above 200 lb",
+    ],
+    1,
+    "The rate is pounds added divided by the full charge. 22 / 100 is 22%. A rack that cools cases is commercial refrigeration, so the line is 20%, not 10% and not 30%. The charge clears 50 lb, so the leak has to be repaired. 200 lb is an evacuation-table number, not the leak-rate floor.",
+    { difficulty: "MEDIUM", tags: ["leak-repair", "practice-test"], source: "epa-leak-repair" },
+  ),
+  q(
+    T3,
+    "A tech wants to leak-test a low-pressure chiller at 12 psig so a small leak shows faster. What is true?",
+    [
+      "12 psig is fine. The rupture disc opens at 15 psig, so anything under 15 is safe",
+      "Stay at or below 10 psig. 12 psig is already past the leak-test cap and close to the disc",
+      "Low-pressure chillers are leak-tested at 25 mm Hg absolute",
+      "Any pressure under 50 psig is allowed on Type III",
+    ],
+    1,
+    "The Type III leak test stays at or below about 10 psig. The rupture disc typically opens at 15 psig. Using 12 psig to see the leak faster risks lifting the disc and dumping the charge. 25 mm Hg absolute is the evacuation level before a major repair, not a leak-test pressure.",
+    { difficulty: "MEDIUM", tags: ["type-iii", "practice-test"], source: "40-cfr-82-f" },
+  ),
 ];
 
 export const epa608: SeedExam = {
