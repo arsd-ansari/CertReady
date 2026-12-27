@@ -1611,6 +1611,58 @@ const questions: SeedQuestion[] = [
     "The Type III leak test stays at or below about 10 psig. The rupture disc typically opens at 15 psig. Using 12 psig to see the leak faster risks lifting the disc and dumping the charge. 25 mm Hg absolute is the evacuation level before a major repair, not a leak-test pressure.",
     { difficulty: "MEDIUM", tags: ["type-iii", "practice-test"], source: "40-cfr-82-f" },
   ),
+  q(
+    C,
+    "A tech keeps recovering into a cylinder that has already reached 90% of its water capacity, because the rooftop still has a few ounces left. What is true?",
+    [
+      "90% is fine if the cylinder is gray and yellow",
+      "Stop at 80%. The rest of the cylinder is vapor space, and 90% is already past the fill line",
+      "Fill to 100% so the leftover ounces are not vented",
+      "The 80% line applies only above 50 lb of refrigerant",
+    ],
+    1,
+    "A recovery cylinder stops at 80% of its water capacity. The remaining space is for expansion when the shop warms up. Paint color does not raise the limit, and the 50 lb line is the leak-rate floor, not a cylinder rule.",
+    { difficulty: "EASY", tags: ["recovery", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T1,
+    "A vending machine left the factory sealed with 1.5 lb of R-134a. The compressor will not start. The Type I recovery requirement is at least:",
+    [
+      "90% of the charge, or 4 in. Hg vacuum",
+      "80% of the charge",
+      "25 mm Hg absolute",
+      "Nothing. Under 5 lb the leftover charge may stay in the cabinet",
+    ],
+    1,
+    "A compressor that will not run is the 80% path. 90%, or 4 in. Hg, is the path when the compressor runs. 25 mm Hg absolute is a Type III evacuation number. Under 5 lb is the Type I size line. It is not permission to leave the charge in the cabinet.",
+    { difficulty: "MEDIUM", tags: ["type-i", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T2,
+    "A 75 lb R-410A split cools a dental office. Over 12 months the tech adds 9 lb. Which statement is true?",
+    [
+      "9 lb is under 10, so the 10% comfort-cooling line is not crossed",
+      "9 / 75 is 12%. Comfort cooling is 10% once the charge is 50 lb or more, so the leak has to be repaired",
+      "A dental office is commercial refrigeration, so the line is 20% and 12% is fine",
+      "Leak rates apply only to chillers",
+    ],
+    1,
+    "The rate is pounds added divided by the full charge. 9 / 75 is 12%, over 10%. Comparing 9 pounds with the number 10 skips the division. An office split is comfort cooling, not commercial refrigeration. The charge clears 50 lb, so the leak has to be repaired.",
+    { difficulty: "MEDIUM", tags: ["leak-repair", "practice-test"], source: "epa-leak-repair" },
+  ),
+  q(
+    T3,
+    "An R-123 chiller has been evacuated for a major repair. The tech wants to dump liquid in first so the charge goes faster. What is true?",
+    [
+      "Liquid first is correct. Vapor charging is only for Type II splits",
+      "Charge vapor first until the saturation temperature is above 32°F, then liquid. Liquid into a deep vacuum can freeze the water in the tubes",
+      "Charge liquid first, then pull 25 mm Hg absolute again",
+      "Any order is fine if the recovery machine was made after November 15, 1993",
+    ],
+    1,
+    "Liquid flashed into a deep vacuum boils and can freeze the water in the tubes. Charge vapor first until the saturation temperature is above 32°F, then liquid. 25 mm Hg absolute is the evacuation level, not a reason to skip vapor charging.",
+    { difficulty: "MEDIUM", tags: ["type-iii", "practice-test"], source: "40-cfr-82-f" },
+  ),
 ];
 
 export const epa608: SeedExam = {
