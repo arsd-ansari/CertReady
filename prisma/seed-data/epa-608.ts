@@ -1663,6 +1663,58 @@ const questions: SeedQuestion[] = [
     "Liquid flashed into a deep vacuum boils and can freeze the water in the tubes. Charge vapor first until the saturation temperature is above 32°F, then liquid. 25 mm Hg absolute is the evacuation level, not a reason to skip vapor charging.",
     { difficulty: "MEDIUM", tags: ["type-iii", "practice-test"], source: "40-cfr-82-f" },
   ),
+  q(
+    C,
+    "The nitrogen cylinder is empty, so a tech wants to leak-test a split with shop air at 120 psig. What is true?",
+    [
+      "Shop air is fine if the regulator is set under the nameplate",
+      "Stop. Leak-test pressure is dry nitrogen. Shop air adds moisture and can react with the oil",
+      "Shop air is required on R-410A, because nitrogen condenses",
+      "Any gas is fine under 50 lb of charge",
+    ],
+    1,
+    "Dry nitrogen is the leak-test gas. Oxygen and compressed air can react with refrigerant oil under pressure, and shop air carries moisture. The 50 lb line is the leak-rate floor, not permission to skip nitrogen. Stay at or below the low-side test pressure on the nameplate.",
+    { difficulty: "EASY", tags: ["safety", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T1,
+    "A hotel PTAC left the factory sealed with 3 lb of R-22. The compressor runs. The Type I recovery requirement is at least:",
+    [
+      "80% of the charge, because the cabinet is under 5 lb",
+      "90% of the charge, or 4 in. Hg vacuum",
+      "25 mm Hg absolute",
+      "Nothing. A running compressor means the charge can stay in the unit",
+    ],
+    1,
+    "A compressor that runs is the 90% path, or 4 in. Hg. 80% is the path when the compressor will not run. 25 mm Hg absolute is a Type III evacuation number. Under 5 lb is the Type I size line. It is not permission to leave the charge in the cabinet.",
+    { difficulty: "MEDIUM", tags: ["type-i", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T2,
+    "A 120 lb R-410A rooftop is opened for a major repair. The recovery machine was made in 2018. The evacuation level is:",
+    [
+      "15 in. Hg, because R-410A always uses the deep number",
+      "0 in. Hg. Other high-pressure refrigerant under 200 lb stops at atmospheric pressure",
+      "10 in. Hg, the R-22 number at 200 lb or more",
+      "25 mm Hg absolute",
+    ],
+    1,
+    "R-410A is high-pressure and it is not R-22. Under 200 lb, with equipment made after November 15, 1993, the level is 0 in. Hg. 15 in. Hg is that same refrigerant at 200 lb or more. 10 in. Hg is R-22 at 200 lb or more. 25 mm Hg absolute is a low-pressure chiller.",
+    { difficulty: "MEDIUM", tags: ["evacuation", "practice-test"], source: "epa-evacuation" },
+  ),
+  q(
+    T3,
+    "After a tube repair, the purge unit on an R-123 chiller runs every few minutes all day. What does that run time mean?",
+    [
+      "The purge is doing its weekly oil change",
+      "Air is leaking in. A low-pressure machine runs in a vacuum, so a purge that never rests is a leak",
+      "The rupture disc is set too low",
+      "Purge run time is normal until the shell reaches 15 psig",
+    ],
+    1,
+    "The low side of an R-123 chiller sits below atmospheric pressure, so a leak draws air in. The purge exists to remove that air. A unit that runs all day is a leak clue, not a maintenance cycle. 15 psig is the rupture-disc setting, not the idle pressure of the chiller.",
+    { difficulty: "MEDIUM", tags: ["type-iii", "practice-test"], source: "40-cfr-82-f" },
+  ),
 ];
 
 export const epa608: SeedExam = {
