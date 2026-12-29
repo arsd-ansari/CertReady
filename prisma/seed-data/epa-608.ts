@@ -1715,6 +1715,58 @@ const questions: SeedQuestion[] = [
     "The low side of an R-123 chiller sits below atmospheric pressure, so a leak draws air in. The purge exists to remove that air. A unit that runs all day is a leak clue, not a maintenance cycle. 15 psig is the rupture-disc setting, not the idle pressure of the chiller.",
     { difficulty: "MEDIUM", tags: ["type-iii", "practice-test"], source: "40-cfr-82-f" },
   ),
+  q(
+    C,
+    "The recovery cylinder is at 80% and the hydrostatic date is still good. The shop left the refrigerant label blank because everyone knows the cylinder holds R-22. What is still required before that cylinder leaves?",
+    [
+      "Nothing. 80% and a current test date are the only shipping rules",
+      "Label it with the refrigerant contents. A current date and an 80% fill do not replace the label",
+      "Paint the cylinder green so the shop can tell it is R-22",
+      "Empty it to 50% so an unlabeled cylinder is safer to move",
+    ],
+    1,
+    "A recovery cylinder that leaves the shop is labeled with the refrigerant contents. DOT rules also call for the hazard class. The gray-and-yellow paint identifies a recovery cylinder. It does not name the refrigerant inside. 80% is the fill limit, not a substitute for the label.",
+    { difficulty: "EASY", tags: ["recovery", "practice-test"], source: "epa-608-overview" },
+  ),
+  q(
+    T1,
+    "A dorm refrigerator left the factory sealed with 5 ounces of R-134a. The compressor runs. Before the sealed system is opened, recovery must reach at least:",
+    [
+      "80% of the charge, because 5 ounces is a tiny cabinet",
+      "90% of the charge, or 4 in. Hg vacuum",
+      "25 mm Hg absolute",
+      "Nothing. A running compressor means the charge can stay in the cabinet",
+    ],
+    1,
+    "A compressor that runs is the 90% path, or 4 in. Hg. 80% is the path when the compressor will not run. 25 mm Hg absolute is a Type III evacuation number. Five ounces is under the 5 lb Type I size line. It is not permission to leave the charge in the cabinet.",
+    { difficulty: "MEDIUM", tags: ["type-i", "practice-test"], source: "40-cfr-82-f" },
+  ),
+  q(
+    T2,
+    "A 150 lb process cooler is part of a manufacturing line. Over 12 months the tech adds 48 lb. Which statement is true?",
+    [
+      "48 lb is under 50, so the leak-rate rule does not apply",
+      "48 / 150 is 32%. Industrial process refrigeration is 30% once the charge is 50 lb or more, so the leak has to be repaired",
+      "A manufacturing line is comfort cooling, so the line is 10% and 32% fails for that reason only",
+      "Industrial process refrigeration has no leak-rate line",
+    ],
+    1,
+    "The rate is pounds added divided by the full charge. 48 / 150 is 32%. The use is industrial process refrigeration, so the line is 30% once the charge is 50 lb or more. Comparing 48 pounds with the number 50 skips the division. Comfort cooling at 10% is a building chiller, not this process cooler.",
+    { difficulty: "MEDIUM", tags: ["leak-repair", "practice-test"], source: "epa-leak-repair" },
+  ),
+  q(
+    T3,
+    "A nitrogen leak test on an idle R-123 chiller is held at 8 psig. Which statement is true?",
+    [
+      "Stop. Any pressure above 0 psig opens the rupture disc",
+      "8 psig is at or below the 10 psig leak-test cap. The rupture disc opens at 15 psig",
+      "8 psig is too low. The test has to reach 15 psig to prove the shell",
+      "Nitrogen is illegal on a chiller. The test gas is oxygen",
+    ],
+    1,
+    "The Type III leak test stays at or below 10 psig. 8 psig is under that cap. The rupture disc typically opens at 15 psig, so 8 is not a disc test. Oxygen is never the test gas. 25 mm Hg absolute is the evacuation level before a major repair, not a leak-test pressure.",
+    { difficulty: "MEDIUM", tags: ["type-iii", "practice-test"], source: "40-cfr-82-f" },
+  ),
 ];
 
 export const epa608: SeedExam = {

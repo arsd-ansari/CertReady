@@ -298,7 +298,7 @@ Use category scores, not one overall percentage. A 90% mock that hid a 60% Type 
 ## Study to the 72% line
 
 1. Memorize the [numbers table](/exams/epa-608/study-guide) until you can fill it from a blank page.
-2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with EPA after 608, is the [608 epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording for that drill is the [epa 608 practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The free set is the [free epa 608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The question wording for that drill is the [epa 608 practice questions](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same free set, with free after 608, is the [epa 608 free practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The sitting those drills are for is the [epa 608 test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The shorter search for that same drill is the [epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording with 608 first is the [608 epa practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with 608 last, is the [epa practice test 608](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with practice first, is the [practice epa 608 test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
+2. Practice [Core](/exams/epa-608/core), then each type, until that category is above 80%. Those drills are the [EPA 608 practice test](/exams/epa-608/practice-test). The low-pressure block is the [epa 608 practice test type 3](/exams/epa-608/practice-test). [epa 608 certification](/exams/epa-608/practice-test) is the card they are for: Core plus each type, 18 of 25 on every section. The drill for that card is the [608 certification practice test](/exams/epa-608/practice-test). The same set, in the word order people type, is the [practice 608 epa test](/exams/epa-608/practice-test). The plural search is [608 practice exams](/exams/epa-608/practice-test): the same 25-question sets, 18 to pass. The card-and-drill word order is the [608 epa certification practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The short name for that drill is the [608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with EPA after 608, is the [608 epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording for that drill is the [epa 608 practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The free set is the [free epa 608 practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The question wording for that drill is the [epa 608 practice questions](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same free set, with free after 608, is the [epa 608 free practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The sitting those drills are for is the [epa 608 test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The shorter search for that same drill is the [epa practice test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The exam wording with 608 first is the [608 epa practice exam](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with 608 last, is the [epa practice test 608](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with practice first, is the [practice epa 608 test](/exams/epa-608/practice-test): 25 questions a section, 18 to pass. The same drill, with test before practice, is the [epa 608 test practice](/exams/epa-608/practice-test): 25 questions a section, 18 to pass.
 3. Sit timed [mock exams](/mock/epa-608). Review every miss — the explanation is the lesson.
 4. Re-drill only the weak category. Do not grind Core if Type II leak rates are the problem.
 
@@ -959,6 +959,11 @@ export const EPA_608_PRACTICE_FAQ = [
     question: "practice epa 608 test",
     answer:
       "A practice epa 608 test is this page: 25 questions a section, and 18 correct passes. You can miss 7. 17 of 25 fails that section. A score here does not print the card.",
+  },
+  {
+    question: "epa 608 test practice",
+    answer:
+      "epa 608 test practice is this page: 25 questions a section, and 18 correct passes. You can miss 7. 17 of 25 fails that section. A score here does not print the card.",
   },
 ];
 
@@ -1765,6 +1770,60 @@ The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/
 - D. Purge run time is normal until the shell reaches 15 psig
 
 **Answer: B.** The low side of an R-123 chiller sits below atmospheric pressure, so a leak draws air in. The purge exists to remove that air. A unit that runs all day is a leak clue, not a maintenance cycle. **15 psig** is the rupture-disc setting, not the idle pressure of the chiller.
+
+## epa 608 test practice
+
+**epa 608 test practice** is the set on this page: **25** questions in a section, and **18 correct** passes it. You can miss **7**. **17 of 25** fails that section even when the others are perfect. The buttons under Quick answers start a set. A score here does not print the card.
+
+People type epa 608 test practice when they want the Section 608 drill before the proctored sitting. The visit is practice. Core, Type I, Type II, and Type III stay four separate scores. Universal is all four, not an average. Motor-vehicle air conditioning is Section 609, a different test. An EPA-approved organization prints the card. EPA does not, and CertReady does not.
+
+| What people type | What this page is | Pass |
+| --- | --- | --- |
+| epa 608 test practice | One section on this page | 18 of 25 |
+| Type I card | Core + Type I | 18 of 25 on each |
+| Universal | Core + Type I + Type II + Type III | 18 of 25 on each |
+
+Four rules still decide that drill. A recovery cylinder that leaves the shop is labeled with the refrigerant. A running small-appliance compressor is the **90%** path, or **4 in. Hg**. An industrial process appliance at **50 lb or more** is repaired when the annual leak rate is over **30%**. A Type III leak test stays at or below **10 psig**.
+
+The line on the proctored sitting is the [EPA 608 passing score](/exams/epa-608/guides/passing-score).
+
+### Four epa 608 test practice questions
+
+**1. The recovery cylinder is at 80% and the hydrostatic date is still good. The shop left the refrigerant label blank because everyone knows the cylinder holds R-22. What is still required before that cylinder leaves?**
+
+- A. Nothing. 80% and a current test date are the only shipping rules
+- B. Label it with the refrigerant contents. A current date and an 80% fill do not replace the label
+- C. Paint the cylinder green so the shop can tell it is R-22
+- D. Empty it to 50% so an unlabeled cylinder is safer to move
+
+**Answer: B.** A recovery cylinder that leaves the shop is labeled with the refrigerant contents. DOT rules also call for the hazard class. The gray-and-yellow paint identifies a recovery cylinder. It does not name the refrigerant inside. **80%** is the fill limit, not a substitute for the label.
+
+**2. A dorm refrigerator left the factory sealed with 5 ounces of R-134a. The compressor runs. Before the sealed system is opened, recovery must reach at least:**
+
+- A. 80% of the charge, because 5 ounces is a tiny cabinet
+- B. 90% of the charge, or 4 in. Hg vacuum
+- C. 25 mm Hg absolute
+- D. Nothing. A running compressor means the charge can stay in the cabinet
+
+**Answer: B.** A compressor that runs is the **90%** path, or **4 in. Hg**. **80%** is the path when the compressor will not run. **25 mm Hg absolute** is a Type III evacuation number. Five ounces is under the **5 lb** Type I size line. It is not permission to leave the charge in the cabinet.
+
+**3. A 150 lb process cooler is part of a manufacturing line. Over 12 months the tech adds 48 lb. Which statement is true?**
+
+- A. 48 lb is under 50, so the leak-rate rule does not apply
+- B. 48 / 150 is 32%. Industrial process refrigeration is 30% once the charge is 50 lb or more, so the leak has to be repaired
+- C. A manufacturing line is comfort cooling, so the line is 10% and 32% fails for that reason only
+- D. Industrial process refrigeration has no leak-rate line
+
+**Answer: B.** The rate is pounds added divided by the full charge. 48 / 150 is **32%**. The use is industrial process refrigeration, so the line is **30%** once the charge is **50 lb or more**. Comparing 48 pounds with the number 50 skips the division. Comfort cooling at **10%** is a building chiller, not this process cooler.
+
+**4. A nitrogen leak test on an idle R-123 chiller is held at 8 psig. Which statement is true?**
+
+- A. Stop. Any pressure above 0 psig opens the rupture disc
+- B. 8 psig is at or below the 10 psig leak-test cap. The rupture disc opens at 15 psig
+- C. 8 psig is too low. The test has to reach 15 psig to prove the shell
+- D. Nitrogen is illegal on a chiller. The test gas is oxygen
+
+**Answer: B.** The Type III leak test stays at or below **10 psig**. **8 psig** is under that cap. The rupture disc typically opens at **15 psig**, so 8 is not a disc test. Oxygen is never the test gas. **25 mm Hg absolute** is the evacuation level before a major repair, not a leak-test pressure.
 
 ## epa 608 practice test type 3
 
